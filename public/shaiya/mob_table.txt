@@ -1,0 +1,4024 @@
+0|Mob_Ape_01|0|Monstruo Maligno
+1|Mob_Wolf_04|38|Pequeno Lobo Encadenado
+2|Mob_Inst_15|38|Larva Venenosa Podrida
+3|Mob_Pexie_05|39|Pixie Maga Alta Destructora
+4|Mob_Bull_01|40|Bisonte Terra-Escabroso
+5|Mob_Bull_05|40|Bisonte Espino Puntacuerno
+6|Mob_Inst_16|41|Larvametalica Tierra Cadaver
+7|Mob_Undead2_01|41|Sacerdote MeolloRancio Selune
+8|Mob_Wolf_09|42|Lobo Ojorrabioso Comehombres
+9|Mob_Bull_09|42|Bisonte Cuernorrabioso
+10|Mob_Pexie_04|42|Pixie Maga Alta Confundida
+11|Mob_Tatoram|42|Leopardo a Manchas
+12|Mob_Pexie_03|43|Gran Pixie Deslumbrante
+13|Mob_Inst_18|43|Larva Obrera Escabrosa
+14|Mob_Rend_10|43|Lander Fornido
+15|Mob_Spdr_08|43|Arana Aracne Sangrerroja
+16|Mob_Jagu_10|43|Leopardo Vagabundo a Manchas
+17|Mob_Jagu_11|43|Leopardo Comehombres a Man...
+18|Mob_Wolf_07|44|Loboatacador Thornhair
+19|Mob_Bull_10|44|Bisonte Cuerno Espinado Es...
+20|Mob_Inst_12|44|Larva Soldado Escabroso
+21|Mob_Nepen_01|44|Ortiga Agua Venenosa
+22|Mob_Arachne_03|44|Aracne Sangrerroja
+23|Mob_Arachne_15|44|Arana Aracne SangreRoja
+24|Mob_Orc3|45|Cazador Orco Clan Luzroja
+25|Mob_Wolf_06|45|Lobo Sanguiloco
+26|Mob_Arachne_17|45|Luchador Aracne SangreRoja
+27|Mob_Arachne_10|45|Cazador Aracne
+28|Mob_Arachne_08|45|Luchador Aracne
+29|Mob_Jagu_11|45|Pequeno Leopardo Moteado
+30|Mob_Jagu_10|45|Gran Leopardo a Manchas
+31|Mob_Nepen_01|46|Ortiga Latigo Filoso
+32|Mob_Sylph|46|Lander Vagabundo
+33|Mob_Grudge_01|46|Mujer Muerta Terrabase
+34|Mob_Zomb_05|46|Cadaver Podrido Terrabase
+35|Mob_Wolf_07|47|Lobo Atacante Colmillovene...
+36|Mob_Viper_05|47|Vibora Chupasangre
+37|Mob_Ape_01|55|Monstruo Experto
+40|Mob_Nig_001|50|Guerrero Fortisimo Bajo Ni...
+41|Mob_Guard04|52|Guerrera Fortisima Alto Ni...
+42|Mob_Armsm_005|50|Guerrero Bajo Nivel Del Va...
+43|Mob_Guard03|52|Guerrero Bajo Nivel Del Va...
+44|Mob_Guard02|60|Guadia Real Fortisima Karis
+45|Mob_Armsm_005|60|Berserker Del Valuarte Raigo
+50|Sepulcher_new_N|62|Reliquia de Entis
+51|Sepulcher_new_N|62|Reliquia Remecion
+52|Sepulcher_new_N|62|Reliquia Flagrans
+53|Sepulcher_new_N|62|Reliquia Heres
+54|Sepulcher_new_N|62|Reliquia Lucifera
+55|Sepulcher_new_N|62|Reliquia Inferus
+60|Mob_pig|15|No me Hieras Chanchito
+61|Mob_pig|25|No me Hieras Chanchito
+62|Mob_pig|35|No me Hieras Chanchito
+63|Sepulcher_new_L|65|Idus Medius
+64|Sepulcher_new_F|65|Idus Medius
+65|Mob_Nig_001|56|Soldado Guardian Idus
+66|Mob_Armsm_005|56|Soldado Guardian Altar
+67|Sepulcher_new_N|65|Reliquia Medius
+68|Mob_Orc1|56|Soldado de Guardian Reliquia
+69|Gstone_new_L_fire|50|Polo de Idus Llameante
+70|Gstone_new_L_water|50|Polo de Idus Acuatico
+71|Gstone_new_L_earth|50|Polo de Idus de Gaia
+72|Gstone_new_L_wind|50|Polo de Idus de Brisa
+73|Gstone_new_F_fire|50|Polo de Altar Llameante
+74|Gstone_new_F_water|50|Polo de Altar Acuatico
+75|Gstone_new_F_earth|50|Polo de Altar de Gaia
+76|Gstone_new_F_wind|50|Polo de Altar de Brisa
+77|Gstone_new_N_fire|50|Polo de Reliquia Llameante
+78|Gstone_new_N_water|50|Polo de Reliquia Acuatica
+79|Gstone_new_N_earth|50|Polo de Reliquia de Gaia
+80|Gstone_new_N_wind|50|Polo de Reliquia de Brisa
+81|Mob_Wolf_04|38|Lobo del Yermo
+82|Mob_Witch_01|39|Bruja Fronteriza
+83|Mob_Arachne_01|40|Aracne del Yermo
+84|Mob_Loka1_01|41|Roca Fronteriza
+85|Mob_Wolf_11|42|Lobo Medius
+86|Mob_Witch_02|43|Lobo Medius
+87|Mob_Arachne_04|44|Aracne Medius
+88|Mob_Loka1_01|45|Roca Medius
+89|Mob_Wolf_10|46|Lobo de Ereon
+90|Mob_Witch_03|47|Bruja de Ereon
+91|Mob_Arachne_20|48|Aracne de Ereon
+92|Mob_Loka1_01|49|Roca de Ereon
+100|Mob_Elk_01|1|Antilope Salvaje
+101|Mob_Wolf_01|3|Lobito del Bosque Rafaga
+103|Mob_Boar_01|6|Jabali Salvaje
+104|Mob_Dwarf3|8|Espadachin Enano
+105|Mob_Wolf_01|9|Espadachin Enano
+106|Mob_Boar_05|9|Jabali Campestre Triturador
+107|Mob_Dwarf3|9|Guardia Keiroter
+108|Mob_Bear_01|10|Oso Marron Camposalvaje
+109|Mob_Gbln_01|10|Duende Esapdachin Picapiedra
+110|Mob_Wolf_01|10|Lobo Camada Mandibula
+113|Mob_Bear_01|11|Osote Marron del del Bosqu...
+114|Mob_Wolf_01|11|Lobo Canino de Camada
+117|Mob_Wolf_01|11|Lobazo Fantasma Bosque Cor...
+118|Mob_Dwarf4|12|Luchador Keiroter
+119|Mob_Orc1|12|Orco Luchador Gimaxe
+120|Mob_Wolf_01|12|Jefe Lobo de la Camada
+121|Mob_Wolf_01|12|Lobo del Bosque Rafaga
+122|Mob_Toad_01|12|Sapo Campesino
+123|Mob_Leopardess_01|12|Persecutora Leoparda
+124|Mob_Grudge_01|12|Fantasma Llorona
+125|Mob_Grudge_03|12|Fantasma Terruna Sangrelac...
+126|Mob_Zomb_06|12|Zombi de Veneno Oxidado
+128|Mob_Elk_01|12|Jefe Antilope
+129|Mob_Boar_04|12|Jefe Antilope
+130|Mob_Bear_01|13|Osote Sordo
+132|Mob_Bear_01|14|Osote Marron Vagabundo
+133|Mob_Leopardess_01|14|Leoparda Guerrera
+134|Mob_Watm1|14|Luchador Raboespada Sealakel
+136|Mob_Toad_02|15|Sapo Cornwell
+137|Mob_Watm3|15|Combatiente Raboespada Sea...
+138|Mob_Elk_01|15|Antilope Cornudo Bosque Co...
+139|Mob_Bear_01|16|Oso Marron Bosque Cornwell
+140|Mob_Shaiyawood_01|16|Hada de Madera Marchita
+141|Mob_Shaiyawood_03|17|Hada Latigo de Rama
+142|Mob_zomb_08|17|Zombi Vagabundo
+143|Mob_Elk_01|17|Antilope Cuerno Rocoso
+144|Mob_Rend_02|20|Jefe Ogro
+145|Mob_Grudge_04|20|Fantasma Cloron
+146|Mob_Grudge_06|20|Espiritu Maligno Cloron
+150|Sepulcher_new_F|62|Altar de Entis
+151|Sepulcher_new_F|62|Altar Remecion
+152|Sepulcher_new_F|62|Altar Flagrans
+153|Sepulcher_new_F|62|Altar Heres
+154|Sepulcher_new_F|62|Altar Lucifera
+155|Sepulcher_new_F|62|Altar Inferus
+156|Mob_mouse|1|Rata Gris Colalarga
+157|Mob_mouse|1|Rata Gris OjoRubi
+158|Mob_mouse|1|Raton Mina Iluminada
+159|Mob_mouse|1|Raton Mina de Furia
+160|Mob_Jagu_10|47|Leopardo a Rayas del Yermo
+161|Mob_Bear_09|48|Oso Marron Fronterizo
+162|Mob_Pexie_01|49|Pixie del Yermo
+163|Mob_Leopardess_01|50|Leoparda Fronteriza
+164|Mob_Undine|58|Ondina Vagabunda Medius
+165|Mob_Bear_09|58|Oso Marron Medius
+166|Mob_Pexie_01|58|Pixie Medius
+167|Mob_Leopardess_01|58|Leoparda Medius
+168|Mob_Undine|58|Ondina Vagabunda Ereon
+169|Mob_Bear_09|58|Oso Marron Ereon
+170|Mob_Pexie_01|58|Pixie Ereon
+171|Mob_Leopardess_01|58|Leoparda Ereon
+190|Mob_Firedragon_01|66|Smoug
+191|Mob_Firedragon_02|60|Esponjoso
+192|TreasureBox_01|1|Monstruo Maligno192
+196|Mob_DIKE_F|70|Monstruo Maligno196
+197|Mob_DIKE_L|70|Monstruo Maligno197
+198|Mob_DIKE_F_NU|70|Monstruo Maligno198
+199|Mob_DIKE_L_NU|70|Monstruo Maligno199
+200|Mob_Inst_01|1|Larva Obrera
+202|Mob_Inst_02|6|Larva Venenosa
+203|Mob_Spdr_02|6|Arana a Manchas Venenosa
+204|Mob_Gbln_02|7|Duende Persecutor Picapiedra
+207|Mob_Kobolt_03|8|Capitan Roca Triangular Ko...
+208|Mob_Gbln_04|8|Duende Chaman Picapiedra
+209|Mob_Zomb_06|8|Zombi Putrefacterra
+210|Mob_Spdr_01|8|Arana Atacante Cazadora
+211|Mob_Wolf_01|8|Lobo Gris Mandibula
+212|Mob_Grudge_01|9|Fantasma Enfermizo
+213|Mob_Zomb_01|9|Cadaver Vagabundo
+214|Mob_Jagu_01|9|Puma Negro Escabroso
+215|Mob_Toad_03|9|Sapo Gigantezco Carnivoro
+216|Mob_Arachne_02|10|Patrullero Aracne
+217|Mob_Jagu_01|10|Puma Negra Condenamuertes
+218|Mob_Spdr_01|11|Arana Atacante aspera
+219|Mob_Arachne_01|12|Asesino Aracne
+220|Mob_Boar_01|12|Melenudo Jabali Salvaje
+221|Mob_chick02|12|Gallus Pico de Ave Envenenado
+222|Mob_chick01|12|Gallus Pico de Ave Cuchill...
+223|Mob_Succubus|13|Sucubo Aliento Frio
+224|Mob_chick02|13|Gallus Chupasangre
+225|Mob_Inst_02|13|Larva de Veneno Potente
+226|Mob_HellTooth1|13|Vigilante Canino Lunarroja
+227|Mob_Viper_02|14|Guardian Diabolico Vibora
+228|Mob_Toad_03|14|Ranita Pantanal Cuervo
+229|Mob_Toad_02|15|Ranota Pantanal Cuervo
+230|Mob_HellTooth2|15|Cazador Canino Lunarroja
+231|Mob_Witch_05|18|Alabador del Antiguo Dios
+232|Mob_Witch_04|18|Alabador del Antiguo Dios
+233|Mob_Mare_01|19|Soldado Emboscador Pesadilla
+234|Mob_Bear_02|19|Oso Gris Pantanal Cuervo
+235|Mob_Bear_02|19|Oso Gris Pantanocaso
+236|Mob_Viper_01|20|Orador Vibora
+237|Mob_Viper_10|20|Maga Vibora de las Tinieblas
+238|Mob_Mare_01|20|Soldado de Ataque Pesadilla
+239|Mob_HellTooth2|20|Atendiente Canino Condenam...
+240|Mob_Mare_01|20|Soldado Supresor Pesadilla
+250|Sepulcher_new_L|62|Idus Entis
+251|Sepulcher_new_L|62|Idus Remecion
+252|Sepulcher_new_L|62|Idus Flagrans
+253|Sepulcher_new_L|62|Idus Heres
+254|Sepulcher_new_L|62|Idus Lucifera
+255|Sepulcher_new_L|62|Idus Inferus
+256|Mob_Trol1_santa|10|Duendon Rizado
+257|Mob_Trol1_santa|30|Duendon Moe
+258|Mob_Trol1_santa|45|Duenon Noel
+260|Mob_Jagu_08|47|Leopardo Negro del Yermo
+261|Mob_Bear_10|48|Oso Gris Fronterizo
+262|Mob_Succubus|49|Sucubo del Yermo
+263|Mob_Mare_01|50|Pesadilla Fronteriza
+264|Mob_Undine|58|Ondina Medius
+265|Mob_Bear_10|58|Oso Gris Medius
+266|Mob_Succubus|58|Sucubo Medius
+267|Mob_Mare_01|58|Pesadilla Medius
+268|Mob_Undine|58|Ondina Ereon
+269|Mob_Bear_10|58|Oso Gris Ereon
+270|Mob_Succubus|58|Sucubo de Ereon
+271|Mob_Mare_01|58|Pesadilla de Ereon
+300|Mob_Fox_01|22|Zorro Grande Fedion
+301|Mob_Toad_03|22|Rana Venenosa de Fedion
+302|Mob_Fox_01|23|Zorro Pies FedionNegro
+303|Mob_Dwarf1|23|Duende Obrero Picapiedra
+304|Mob_Toad_03|23|Rana Enveneada Fedion Fatal
+305|Mob_Watm1|23|Desquiciado Sealakel Fedion
+306|Mob_Fox_01|23|Zorro Colilarga de Fedion
+308|Mob_Leopardess_01|24|Persecutora Leoparda Fedion
+309|Mob_Leopardess_01|24|Cazadora Leoparda de Fedion
+310|Mob_Bear_07|24|Oso Marron Fedion Ojo Rabioso
+311|Mob_Wolf_04|24|Lobo de Fedion
+312|Mob_Leopardess_01|25|Carnicera Leoparda Fedion
+313|Mob_Gargyle|25|Ave Lila
+314|Mob_Harpy|26|Harpia de Sairefons
+315|Mob_Inst_03|26|Larva Sairefons
+316|Mob_Ape_03|27|Monote Wilieseu
+317|Mob_Orc2|28|Orco Ladronzuelo Grimaxe
+318|Mob_Trol3|28|Entrenador de Monos Wilieoseu
+319|Mob_Dwarf4|28|Duende Explorador Picapiedra
+320|Mob_Watm3|29|Sacerdote Raboespada Sealakel
+321|Mob_undead1_02|29|Duende Geomancer Piedradura
+322|Mob_Bear_04|29|Oso Marron Maitreyense
+323|Mob_Watm1|30|Cazador Raboespada Sealakel
+324|Mob_ThiefEgirl_01|31|Acechador Barbanegra
+325|Mob_Bear_04|31|Oso Colorado Montanes
+326|Mob_ThiefEman_01|31|Esclavo Barbanegra
+327|Mob_ThiefHgirl_01|32|Grumete Barbanegra
+328|Mob_Pirate_03|32|Espadachin Barbanegra
+329|Mob_Jagu_03|32|Leopardito Arboledo Escarcha
+330|Mob_Tatoram|32|Leopardo a Manchas Arboled...
+331|Mob_Pirate_02|33|Tercer Oficial Barbanegra
+332|Mob_Jagu_10|33|Gran Leopardo Arboledo Esc...
+333|Mob_Kobolt_01|33|Saqueador Arboledo Escarcha
+334|Mob_Elk_05|33|Gazela Arboledo Escarcha
+335|Mob_Boar_02|33|Jabali Salvaje Arboledo Es...
+336|Mob_Bull_01|33|Bisonte Arboledo Escarcha
+337|Mob_ThiefHman_01|34|Segundo Oficial Barbanegra
+338|Mob_Nepen_01|34|Ortiga Maitreyense
+339|Mob_Pirate_01|35|Capitan Barbanegra
+340|Mob_Golem1|35|Golem Arboledo Escarcha
+341|Mob_Leopardess_01|35|Leoparda Arboledo Escarcha
+342|Mob_Harpy|35|Harpia Guerrera Wilieoseu
+343|Mob_Harpy|35|Maga Harpia Wilieoseu
+344|Mob_Wolf_09|35|Gran Lobo Gris Wiliesieu
+345|Mob_Bear_05|35|Oso Marron Grangarra Wilie...
+346|Mob_Orc1|36|Guardian de arboles Wilieoseu
+347|Mob_Orc2|36|Vigilante de arboles Wilie...
+349|Mob_Watm2|37|Requeridor Sealakel Bosque...
+350|Mob_IronGolem1|37|Golem de Bronce Elaste
+351|Mob_undead1_02|37|Gigantezca Arana Maitreyense
+352|Mob_Orc3|37|Atacante Lobo Sangrienta
+353|Mob_Orc3|37|Atacante de Santuario Mait...
+354|Mob_Orc4|37|Guardia Real de Santuario ...
+355|Mob_Gargyle|39|Guardia Real de Santuario ...
+356|Mob_Beholder|39|Observador Maitreyense
+357|Mob_Wyvern|45|Guiverno Maitrayense
+358|Mob_Orc2|37|Palcum
+359|Mob_Orc4|37|Dratan
+360|Mob_Elk_03|25|Venado Crillruf
+400|Mob_Toad_02|22|Rana del Arboledo Araky
+401|Mob_gbln_34|25|Sacerdote Duende Pica Plat...
+402|Mob_Zomb_06|26|Zombi Bruma Venenosa Keura...
+403|Mob_Sylph|26|Cazador Duende Pica Plateada
+404|Mob_Kobolt_02|27|Cazador Roca Triangular Ko...
+405|Mob_Jagu_04|28|Gran Leopardo Negro Keuraijen
+406|Mob_HellTooth3|30|Lider Canino Piedra Demoniaca
+407|Mob_Elk_02|30|Gran Antilope Keuraijen
+408|Mob_Bull_01|30|Gran Antilope Keuraijen
+409|Mob_Boar_04|31|Jabali Salvaje Comehombres...
+410|Mob_Inst_03|31|Larva Gigaliana
+411|Mob_Bull_06|31|Bisonte de Gigas
+412|Mob_Toad_04|32|Rana Gigantesca del Pantan...
+413|Mob_Wolf_06|34|Lobo Gris Dragonico
+414|Mob_Wolf_09|35|Lobo Mandibuloso Dragonico
+415|Mob_Bear_04|35|Gran Oso Marron Keuraijen
+416|Mob_undead1_02|35|Gigantezca Arana Keuraijen
+417|Mob_zomb_08|36|Perro Zombi Envenenado
+418|Mob_Leak|36|Arrebatador Sangriento
+419|Mob_Wyvern|36|Drakonta de Ala Grande
+420|Mob_Undead7_01|36|Guerrero Dragoncolmillo
+421|Mob_Undead1_01|36|Luchadero Dragoncolmillo
+422|Mob_HellTooth2|36|Encargado Canino PiedraDem...
+423|Mob_Succubus|36|Sucubo de Espiritu Soberano
+424|Mob_Beholder|36|Guardabosques Observador
+425|Mob_Watm1|37|Guerrero Siclido
+426|Mob_Watm3|37|Luchador Siclido
+427|Mob_Ghost|37|Fantasma Oscuro Chupasangre
+428|Mob_Homun1|37|Mutante Humano Venenoso
+429|Mob_Ghost|37|Espiritu Fantasma de Ruina
+430|Mob_Golem1|37|Golem PiedraDemoniaca
+431|Mob_Beholder|37|Golem de Piedra Observador
+432|Mob_Watm2|38|Citador Siclido
+433|Mob_Watm2|38|Sacerdote Siclido
+434|Mob_demr1|25|Lobazo Fantasma
+460|Mob_erial_02|60|Monstruo Maligno460
+461|Mob_erial_02|60|Monstruo Maligno461
+462|Mob_erial_02|60|Monstruo Maligno462
+463|Mob_erial_02|60|Monstruo Maligno463
+464|Mob_erial_02|60|Monstruo Maligno464
+465|Mob_erial_02|60|Monstruo Maligno465
+466|Mob_Ape_01|60|Monstruo Maligno466
+501|Mob_gbln_51|38|Duende Guerrero EstacaCobre
+503|Mob_gbln_52|38|Duende Saqueador EstacaCobre
+504|Mob_gbln_54|39|Duende Sacerdote EstacaCobre
+505|Mob_Watm1|39|Cazador Sumatra Sealakel
+506|Mob_Watm3|39|Cazador Sumatra Sealakel
+508|Mob_Watm1|39|Vigilante Sumatra Sealakel
+509|Mob_Watm3|39|Persecutor Sumatra Sealakel
+510|Mob_Harpy|39|Guerrero Harpia Viento Cuc...
+512|Mob_Watm2|40|Sacerdote Sumatra Sealakel
+513|Mob_Watm3|40|Luchador Fortacho Sumatra ...
+514|Mob_Tatoram|40|Tatoramo OjoChico
+515|Mob_Harpy|40|Requeridor Harpia Viento C...
+516|Mob_Tatoram|41|Asesino Alientoscuro
+517|Mob_gbln_31|41|Persecutor Alientoscuro
+518|Mob_gbln_12|41|Ladron Alientoscuro
+519|Mob_gbln_32|41|Carterista Alientoscuro
+520|Mob_Harpy|41|Harpis del Viento Sud
+521|Mob_Dwarf1|41|Obrero Enano Piedrahumada
+522|Mob_Dwarf1|41|Obrero Enano Manonegra
+523|Mob_Orc1|41|Soldado Legionario Orco Wa...
+524|Mob_Orc3|41|Orco Patrullero WarEdge
+525|Mob_Harpy|42|Harpia del Viento Noreste
+526|Mob_Harpy|42|Harpia del Viento Oeste
+527|Mob_Dwarf3|42|Vigilante Noche Piedrahumada
+528|Mob_Dwarf2|42|Amo Habil Enano Piedrahumada
+529|Mob_Dwarf3|42|Vigilante Nocturno Enano M...
+530|Mob_Orc4|42|Lider del Escuadron Orco W...
+531|Mob_gbln_32|42|Contrabandista Alientoscuro
+532|Mob_Dwarf2|42|Amo Experto Enano Manonegra
+533|Mob_Tatoram|43|Bigeye Tatoramo
+534|Mob_Toad_01|43|Rana Aguaclara
+535|Mob_Toad_02|43|Rana Devoradora
+536|Mob_Dwarf4|43|Supervisor Enano Piedrahumada
+537|Mob_Inst_02|43|Larva Grande Cuernorrama
+538|Mob_Dwarf4|43|Supervisor Enano Manonegra
+539|Mob_Beholder|44|Guardia Harpia
+540|Mob_Harpy|44|Hechicera Harpia de Viento
+541|Mob_Arachne_07|44|Guerrero Mistico Terra Inf...
+542|Mob_Arachne_09|44|Luchador Mistico Terra Inf...
+543|Mob_Arachne_08|44|Capturador Mistico Terra I...
+544|Mob_Mare_01|44|Cazador Escarabajo Pesadilla
+545|Mob_gbln_34|45|Sepulturero Alientoscuro
+546|Mob_Orc1|45|Guardia Nocturno Orco WarEdge
+547|Mob_Arachne_10|45|Vigilante Aracne Terra Inf...
+548|Mob_Sylph|46|Asaltante Alientoscuro
+549|Mob_gbln_35|46|Guardia de Montana Aliento...
+550|Mob_Orc4|46|Orco Guerrero WarEdge
+551|Mob_Orc3|46|Orco Arquero WarEdge
+552|Mob_humf1|46|Patrullero de Lipiluss
+553|Mob_Dwarf1|46|Excavador Enano Manonegra
+554|Mob_Dwarf1|46|Excavador Enano Piedrahumada
+555|Mob_gbln_31|47|Asaltante Alientoscuro
+556|Mob_gbln_12|47|Bandido Alientoscuro
+557|Mob_Orc2|47|Orco Chaman WarEdge
+558|Mob_elmm1|47|Guerrero Clase Baja de Lip...
+559|Mob_Dwarf2|47|Explorador Enano Manonegra
+560|Mob_Dwarf2|47|Explorador Enano Piedrahumada
+561|Mob_demf1|47|Guerrero Bajo Nivel Primomum
+562|Mob_demr1|47|Primomum High Class Warrior
+563|Mob_gbln_15|48|Capataz Alientoscuro
+564|Mob_elmr1|48|Guerrero Clase Alta de Lip...
+565|Mob_dewf1|48|Comandante Delegado Primomun
+566|Mob_Rend_06|49|Lander Adellia
+567|Mob_Golem1|49|Golem de Piedra Adellia
+568|Mob_Destroyer|49|Guardia Campomuerto
+569|Mob_Beholder|49|Vigilante de Almas Campomu...
+570|Mob_elwm1|49|Lider de Brigada Lipilus
+571|Mob_Viper_02|49|Tor Vibora Aquilus
+572|Mob_Succubus|49|Tor Sucubo Aquirus
+573|Mob_Beholder|49|Tor Observador Aquilus
+574|Mob_Wyvern|50|Drakontas Campomuerto
+575|Mob_IronGolem1|50|Tor Golem Fierro Aquilus
+576|Mob_dewr1|50|Lider Brigada Primomum
+577|Mob_Watm3|42|Spisus
+578|Mob_Dwarf4|45|Piedra Ardiente Serin
+579|Mob_Dwarf4|43|Piedra Ardiente Proll
+580|Mob_demr1|50|Comandante Crotum
+581|Mob_IronGolem1|51|Moraz
+582|TreasureBox_01|1|Baul Clan WarEdge
+583|Mob_Orc2|50|KibaTul
+600|Mob_gbln_52|38|Vigilante Duende Serraniquel
+602|Mob_Arachne_11|38|Guerrero Aracne Merudes
+604|Mob_gbln_54|39|Sacerdote Duende Serraniquel
+606|Mob_Arachne_13|39|Luchador Aracne Merudes
+607|Mob_chick02|39|Gallus Merudes
+608|Mob_gbln_64|40|Chaman Duende Serraniquel
+609|Mob_gbln_53|40|Cazador Duende Serraniquel
+610|Mob_Watm1|40|Guerrero Vagabundo Sealakel
+611|Mob_elwr1|40|Observador Elfo Hecates
+613|Mob_Watm1|41|Cazador Sealakel MetinNis
+614|Mob_Watm3|41|Guerrero Sealakel Metinis
+615|Mob_Watm2|41|Citador Sealakel Metinis
+616|Mob_elmr1|41|Persecutor Elfo Hecates
+617|Mob_elmm1|41|Soldado Elfo de Clase Alta...
+618|Mob_Watm2|42|Chaman Sealakel Metinis
+619|Mob_Guard02|42|Comandante Delegado Elfo H...
+620|Mob_Rend_01|42|Lander Pequeno de Fuerte A...
+621|Mob_Succubus|42|Circubus Genetico
+622|Mob_Harpy|42|Arena Engrulle Harpia
+623|Mob_Watm2|43|Sacerdote Sealakel Metinis
+624|Mob_Guard04|43|Comandante Delegado Elfo H...
+625|Mob_Trol3|43|Lander Grande de Fuerte Arena
+626|Mob_Mare_01|43|Pesadilla Genetica
+627|Mob_Viper_09|43|Vibora Genetica
+628|Mob_Harpy|43|Arena Engrulle Harpia Cort...
+629|Mob_Watm2|43|Citador de Clase Alta Meti...
+630|Mob_Golem1|44|Golem de Piedrita Adeurian
+631|Mob_Golem1|45|Golem de Piedrota Adeurian
+632|Mob_Homun1|45|Zombie de Mutacion Genetica
+633|Mob_Zomb_01|45|Zombi de Veneno Brumoso Ge...
+634|Mob_elmr1|45|Elfo Ranger Spinterr
+635|Mob_Beholder|46|Golem Vigilante Adeurian
+636|Mob_Witch_05|46|Alquimista Genetico
+637|Mob_Harpy|46|Harpia del Viento Oeste Ka...
+638|Mob_elwr1|46|Elfo Arquero Spinterr
+639|Mob_elmr1|46|Elfo Vigilante Spinterr
+640|Mob_elwr1|46|Elfo Francotirador Spinterr
+641|Mob_huwf1|46|Guardia Futeisys
+642|Mob_humf1|46|Observador Futeisys
+643|Mob_Tatoram|47|Tatoramo Roca Triangular
+644|Mob_Kobolt_02|47|Guerrero Clase Baja Roca T...
+645|Mob_Kobolt_03|47|Guerrero Clase Alta Roca T...
+646|Mob_Harpy|47|Harpia del Viento Noreste ...
+647|Mob_Harpy|47|Viento BrizaSuave Kalado
+648|Mob_Shaiyawood_01|47|Elfo del Arboledo Kalado
+649|Mob_Viper_03|47|Vibora Nigromante Aurizen
+650|Mob_Viper_07|47|Vibora Magica Aurizen
+651|Mob_Viper_12|47|Vibora Hechicera Aurizen
+652|Mob_Beholder|47|Vigilante de Ruina Aurizen
+653|Mob_Jagu_08|47|Gigante Leopardo Negro de ...
+654|Mob_Kobolt_01|47|Obrero Kobolt Shabelkeburn
+655|Mob_Kobolt_02|47|Guardia Kobolt Shabelkeburn
+656|Mob_Guard02|47|Elfo Caballero Spinterr de...
+657|Mob_elmm1|47|Elfo Nigromante Spinterr
+658|Mob_humf1|47|Caballero de Clase Baja Fu...
+659|Mob_Kobolt_02|48|Entrenador Roca Triangular...
+660|Mob_Undead2_01|48|Liche Lanzallamas
+661|Mob_Gbln_04|48|Duendon Lanzallamas
+662|Mob_Tatoram|48|Tatoramo de Kalado
+663|Mob_elwr1|48|Guardia Daga Sangrienta
+664|Mob_Gbln_01|48|Saqueador Daga Sangrienta
+665|Mob_elmr1|48|Asesino Daga Sangrienta
+666|Mob_Kobolt_03|48|Guardia de Ruina Aurizen
+667|Mob_Guard04|48|Elfo Caballero Spinterr de...
+668|Mob_elwm1|48|Elfo Mago Spinterr
+669|Mob_Guard02|48|Lider de Brigada Elfa Spin...
+670|Mob_huwf1|48|Caballero de Alto Nivel Fu...
+671|Mob_Watm3|49|Citador Guardian MetinNis
+672|Mob_HellTooth3|49|Destructor de Ruina Aurizen
+673|Mob_Rend_07|49|Lander Gigante de Ruina Au...
+674|Mob_Gargyle|49|Gargola Ruina Aurizen
+675|Mob_Wyvern|50|Guardian Guiverno de Llamas
+676|Mob_Destroyer|50|Soldado Infernal
+677|Mob_Hydra|50|Hidra de Rio Whittard
+678|Mob_Hydra|50|Espiritu Guardian MetinNis
+679|Mob_IronGolem1|50|Duende de Acero de Ruina A...
+680|Mob_Nig_001|49|Cheyenne
+681|Mob_Watm3|45|Cureren
+682|Mob_elmm1|51|Tamias Kalreion
+683|Mob_humf1|49|Anciano Keiroter
+684|Mob_Gargyle|51|Ruzrat
+685|Mob_IronGolem1|51|Osmum
+686|Mob_Viper_11|48|Lazsh
+687|Mob_Viper_04|48|Hazsh
+688|Mob_Ghost_01|47|Pueblo Fantasma Whittard
+689|Mob_vimm1|45|Acre Traidor
+700|Mob_Elk_05|15|Antilope Grancuerno Espinozo
+701|Mob_Viper_11|14|Vibora Satanica
+702|Mob_Undead7_01|15|Heroe Calavera Bandera Roja
+706|Gstone_new_F_wind|30|Heroe Calavera Bandera Roja
+707|Gstone_new_F_fire|30|Altar Definiana
+710|Sepulcher_new_N|16|Reliquia Proelium
+711|Sepulcher_new_F|16|Altar Proelium
+712|Sepulcher_new_L|16|Idus Proelium
+713|Mob_Orc1|10|Reliquia Garrison
+714|Mob_Armsm_005|10|Altar Garrison
+715|Mob_Nig_001|10|Idus Garrison
+716|Sepulcher_new_N|32|Reliquia Cantabiliano
+717|Sepulcher_new_F|32|Altar Cantabiliano
+718|Sepulcher_new_L|32|Idus Cantabiliano
+719|Mob_Orc1|25|Reliquia Protector
+720|Mob_Armsm_005|30|Altar Protector
+721|Mob_Nig_001|30|Idus Protector
+722|Mob_Undead7_01|15|Guerrero Calavera
+723|Mob_Undead7_01|15|Luchador Calavera
+724|Mob_Viper_02|15|Vibora Negra
+725|Mob_Viper_02|15|Vibora de Tinieblas
+728|Mob_Nig_001|20|Vigilante Proelium
+729|Mob_Armsm_005|20|Vigilante Proelium
+730|Mob_Undead1_01|39|Luchador Esqueleto
+731|Mob_Zomb_03|39|Cadaver Coagulo Podrido
+732|Mob_Grudge_01|40|Fantasma del Patibulo
+733|Mob_Grudge_07|40|Fantasma Dominatriz Llorona
+734|Mob_Zomb_04|41|Putrefacto Cadaver Pustoxico
+735|Mob_Undead7_01|41|Gladiador Esqueleto
+736|Mob_Undead2_01|41|Mago Malvado Esqueleto
+737|Mob_Loka1_01|47|Loca
+738|Mob_Undead5_01|50|Liche
+760|Mob_Undead1_01|18|Guerrero Esqueleto
+761|Mob_Grudge_04|18|Guardia Espiritu
+762|Mob_Grudge_03|19|Elfo Sangre Roja
+763|Mob_Grudge_01|19|Alma de la Ruina de Cornwell
+764|Mob_zomb_10|20|Vagabundo Subterraneo
+765|Mob_Undead7_01|20|Soldado Esqueleto
+766|Mob_Undead2_01|20|Mago Esqueleto
+767|Mob_Loka1_01|22|Loca Guardia de Sepultura
+768|Mob_Asmo_01|25|Asmo
+769|TreasureBox_03|1|Caja Misteriosa
+770|Mob_Asmo_01|25|Asmo
+771|Mob_Undead1_01|0|Guerrero Esqueleto
+772|Mob_Grudge_04|0|Guardia Espiritu
+773|Mob_Grudge_03|0|Elfo Sangre Roja
+774|Mob_Grudge_01|0|Alma de la Ruina de Cornwell
+775|Mob_zomb_10|0|Vagabundo Subterraneo
+776|Mob_Undead7_01|0|Soldado Esqueleto
+777|Mob_Undead2_01|0|Mago Esqueleto
+778|Mob_Loka1_01|0|Loca Guardia de Sepultura
+779|Mob_Asmo_01|0|Asmo
+781|Mob_Potal_Guard_01|0|Reliquia Atroz
+790|Mob_Undead1_01|18|Guerrero Esqueleto
+791|Mob_Witch_06|18|Chaman Neblina Oscura
+792|Mob_gbln_12|19|GuardianSepulcro de Duende
+793|Mob_undead1_02|19|Chaman Duende
+794|Mob_zomb_10|20|Vagabundo Subterraneo
+795|Mob_Undead7_01|20|Soldado Esqueleto
+796|Mob_Undead2_01|20|Mago Esqueleto
+797|Mob_Loka1_01|22|Kargo Guardia Esqueleto
+798|Mob_Undead3_01|25|Caballero
+799|Mob_Undead3_01|25|Caballero
+800|Mob_Undead1_01|0|Guerrero Esqueleto
+801|Mob_Witch_06|0|Chaman Neblina Oscura
+802|Mob_gbln_12|0|GuardianSepulcro de Duende
+803|Mob_undead1_02|0|Chaman Duende
+804|Mob_zomb_10|0|Vagabundo Subterraneo
+805|Mob_Undead7_01|0|Soldado Esqueleto
+806|Mob_Undead2_01|0|Mago Esqueleto
+807|Mob_Loka1_01|0|Kargo Guardia Esqueleto
+808|Mob_Undead3_01|0|Caballero
+820|Mob_Spdr_04|50|Gigantezca Arana Subterranea
+821|Mob_gbln_75|50|Duende Guerrero Subterraneo
+822|Mob_Succubus|50|Mago Sumatra Sealakel
+823|Mob_Undead1_01|51|Caballero Esqueleto
+824|Mob_Mare_01|51|Guerrero Pesadilla
+825|Mob_Undead2_01|51|Mago Maligno Asta Negra
+826|Mob_Loka1_01|53|Guerrero Enloquecido Rocagos
+827|Mob_Undead3_02|57|Caballero de Sangre Negra
+828|Mob_Undead5_01|57|Soberano de Magia Negra
+829|Mob_Homun1|53|Soldado Neprites
+830|Mob_Witch_01|53|Sacerdote Neprites
+831|Mob_Watm1|54|Soldado Uelion
+832|Mob_Watm2|54|Luchador Uelion
+833|Mob_Witch_04|55|Alquimista Lupes
+834|Mob_Undead7_01|55|Vigilante Lupes
+835|Mob_HellTooth3|60|Kimuraku
+850|Mob_Undead1_01|40|Guardian Calavera Cloron
+851|Mob_Grudge_04|40|Guardian Espiritu Cloron
+852|Mob_Grudge_03|41|Elfo Rojo Cloron
+853|Mob_Grudge_07|41|Fantasma Viento Colorado
+854|Mob_zomb_11|42|Vagabundo Infernal
+855|Mob_Undead7_01|42|Soldado Calavera Cloron
+856|Mob_Undead2_01|42|Mago Calavera Cloron
+857|Mob_Loka1_01|46|Moltan Lunatico
+858|Mob_Asmo_02|51|Encarnacion Asmodeo
+859|Mob_Dwarf2|44|Ejecutor Enano
+860|Mob_Dwarf3|44|Vigilante Enano
+861|Mob_Dwarf4|45|Capitan Vigilante Enano
+862|Mob_Ghost|45|Aparicion Encapuchada Hier...
+863|Mob_Leak|46|Malefico Mutante Venenoso ...
+864|Mob_Homun1|46|Humano Demonico Ejecutor
+865|Mob_Arachne_19|48|Soldado de Tinieblas Aracne
+866|Mob_Ghost|48|Alma Chantajista
+867|Mob_Leak|49|Manoso Chupasangre Mandibula
+868|Mob_Homun1|49|Soldado Mutante Humano
+869|Mob_Ghost|50|Hechicero Infierno Oscuro
+870|Mob_Mare_01|56|Luchador Pesadilla
+871|Mob_HellTooth1|60|Cloron
+872|Mob_Dragon04|68|Cloron
+873|Mob_Ifrit|59|Vigilante Cloron
+874|Mob_Witch_01|59|Guardian Cloron
+875|Mob_Leak1_01|59|Monstruo Rotton Cloron
+880|Mob_Undead1_01|40|Vigilante Craneostil
+881|Mob_Grudge_04|40|Espiritu Guardia Argilla
+882|Mob_Grudge_03|41|Duende Rojo Argilla
+883|Mob_Grudge_07|41|Fantasma Brisa Sangrienta
+884|Mob_zomb_11|42|Vagabundo Subterraneo
+885|Mob_Undead7_01|42|Soldado Craneostil
+886|Mob_Undead2_01|42|Mago Craneostil
+887|Mob_Loka1_01|46|Picador Molcan
+888|Mob_Asmo_01|51|Asmodeo
+889|Mob_Kobolt_01|44|Ejecutor Kobolt
+890|Mob_Kobolt_02|44|Guardia Kobolt
+891|Mob_Kobolt_03|45|Capitan Vigilante Kobolt
+892|Mob_Ghost|45|Aparicion Encapuchada Hier...
+893|Mob_Leak|46|Manoso Mutante Chupasangre
+894|Mob_Homun1|46|Mutante Humano
+895|Mob_Arachne_19|48|Soldado Infernal Aracne
+896|Mob_Ghost|48|Alma Verdugo
+897|Mob_Leak|49|Malvada Mano Sanguijuela A...
+898|Mob_Homun1|49|Soldado Mutante Humano
+899|Mob_Ghost|50|Diablo Clase Baja Infernal
+900|Mob_Mare_01|56|Luchador Pesadilla
+901|Mob_HellTooth2|60|Fantasma
+902|Mob_SDragon|68|Dragon Fantasma
+903|Mob_Loka1_01|59|Vigilante Fantasma
+904|Mob_Sylph|59|Guardia Fantasma
+905|Mob_Ghost_01|59|Monstruo Fantasma Podrido
+910|Mob_undead1_02|39|Tarantula Maitrayense
+911|Mob_Dwarf1|39|Esclavominero Maitreyense
+912|Mob_Leak|39|Obrero Vampirico Maitreyense
+913|Mob_Wolf_09|40|Lobo Gris Maitreyense
+914|Mob_Homun1|40|Esclavo Humano Mutante
+915|Mob_Succubus|40|Guardian Maitreyense
+916|Mob_Orc1|41|Guerrero Clase Baja Maitre...
+917|Mob_Orc1|41|Aventurero Maitreyense
+918|Mob_Spdr_04|41|Arana de Santuario Maitrey...
+919|Mob_Golem1|42|Golem de Piedra Maitreyense
+920|Mob_Orc1|42|Guerrero Peludo Maitreyense
+921|Mob_Orc2|42|Chaman Maitreyense
+922|Mob_IronGolem1|43|Golem Broncineo Maitreyense
+923|Mob_Watm2|43|Sacerdote Sealakel Maitrey...
+924|Mob_Rend_03|43|Lander Esclavo Maitreyense
+925|Mob_Watm2|44|Santuario Sealakel Maitray...
+926|Mob_Watm1|44|Luchador Sealakel Maitreyense
+927|Mob_Orc4|44|Guardian de Santuario Mait...
+928|Mob_Loka1_01|45|Soldado Craneal Maitreyense
+929|Mob_Orc4|45|Luchador de Santuario Mait...
+930|Mob_IronGolem1|45|Golem de Acero Maitreyense
+931|Mob_Undead5_01|46|Gran Chaman Maitreyense
+932|Mob_Undead3_02|46|Gran General Maitreyense
+933|Mob_Asmo_01|46|Gran Heroe Maitreyense
+934|Mob_Orc4|50|Penumbra Salvaje Ankylul
+935|Mob_Orc3|47|Duendon Lamultan Alebrestado
+936|Mob_Orc3|47|Elfo Nervio Azman
+940|Mob_Gargyle|39|Gargola Guardia de Sepultura
+941|Mob_Leak|39|Mutante Vail
+942|Mob_Homun1|39|Criatura extraordinaria
+943|Mob_Arachne_01|40|Aracne Vampirico
+944|Mob_Grudge_05|40|Sacerdote Vampirico
+945|Mob_Harpy|40|Harpia Sangruinaria
+946|Mob_Trol3|41|Duende Satanico
+947|Mob_Kobolt_01|41|Malvado Soldado Kobolt
+948|Mob_Kobolt_02|41|Malvado Soldado de Ataque ...
+949|Mob_Leak|42|Blasfemo Vail
+950|Mob_zomb_08|42|Zombi Aidion
+951|Mob_Succubus|42|Demonio Aidion
+952|Mob_Harpy|43|Harpia Astaroth
+953|Mob_zomb_09|43|Zombie Astaroth
+954|Mob_Succubus|43|Sucubo Astaroth
+955|Mob_Beholder|44|Alma Acechadora
+956|Mob_Ghost|44|Alma Atacante
+957|Mob_Homun1|44|Gigante Pus Sangriento
+958|Mob_Undead2_01|45|Liche Satanico
+959|Mob_Beholder|45|Supervisor de Sepultura
+960|Mob_Viper_05|45|Vibora Aidion
+961|Mob_Viper_02|46|Vibora Astaroth
+962|Mob_Beholder|46|Observador Aidion
+963|Mob_Undead5_01|46|Guardia Astaroth
+964|Mob_astaroth_01|50|Astaroth
+970|Mob_Viper_06|50|Vibora Elemental
+971|Mob_Shaiyawood_02|50|Hada de Madera Elemental
+972|Mob_Nepen_01|51|Ortiga Elemental
+973|Mob_Watm1|53|Guardia Sealakel Elemental
+974|Mob_Watm2|53|Nigromante Sealakel Elemental
+975|Mob_Watm3|53|Soldado Elite Sealakel Ele...
+976|Mob_Mare_01|53|Pesadilla Elemental
+977|Mob_Succubus|53|Sucubo Elemental
+978|Mob_Ghost|53|Fantasma Elemental
+979|Mob_Golem1|53|Golem de Piedra Elemental
+980|Mob_Inst_12|53|Larva de Piedra Elemental ...
+981|Mob_Rend_04|53|Lander de Barro Elemental
+982|Mob_Undead2_01|53|Mago Calavera Elemental
+983|Mob_Beholder|53|Observador Ojirrojo Elemental
+984|Mob_gbln_54|53|Mago-Duende Elemental
+985|Mob_Pexie_04|53|Pixie Elemental
+986|Mob_chick02|53|Gallus Elemental
+987|Mob_Jagu_11|53|Leopardo a Manchas Elemental
+988|Mob_Naiad|60|Nayade
+989|Mob_Arcane|60|Arcano
+990|Mob_Phoenx|60|Fenix
+991|Mob_Sylph|60|Erial
+992|Mob_Golem1|60|Ories
+1000|Mob_Spdr_06|50|Arana Caos Ruber
+1001|Mob_Leak|50|Vampiro Caos Ruber
+1002|Mob_Zomb_06|50|Zombi Caos Ruber
+1003|Mob_Homun1|51|Cadaver Vail Pus Sangriento
+1004|Mob_Gargyle2|51|Estatua Guardiana
+1005|Mob_Mare_01|51|Guardian Pesadilla
+1006|Mob_Succubus|52|Circubus Caos Ruber
+1007|Mob_Leak|52|Caos Vampirico
+1008|Mob_Homun1|52|Homunculo Vampirico
+1009|Mob_Undead7_01|53|Guerrero Calavera Caos Cla...
+1010|Mob_Undead1_01|53|Guerrero Calavera Caos Alt...
+1011|Mob_Undead2_01|53|Mago Calavera Caos
+1012|Mob_Loka1_01|54|Comandante Calavera Caos
+1013|Mob_Mare_01|54|Pesadilla Caos
+1014|Mob_Spdr_09|54|Gigantezca Arana Caos Ruber
+1015|Mob_Viper_07|55|Vibora Mago
+1016|Mob_IronGolem1|55|Golem Ferroso Mago
+1017|Mob_Golem1|55|Golem de Piedra Mago
+1018|Mob_Beholder|55|Obervador Mago
+1019|Mob_WereTiger_01|60|Primogenito del Mago
+1020|Mob_WereBear_01|60|Segundo Hijo de Mago
+1021|Mob_Werewolf_01|60|Tercer Hijo de Mago
+1022|Mob_Mago_01|62|Reina Vampira Mago
+1030|Mob_Fox_w01|20|Zorro Blanco Ares
+1031|Mob_Bear_08|20|Oso Gris Ares
+1032|Mob_Kobolt1_w01|21|Guardian Kobolt Juntamontes
+1033|Mob_Dwarf1|21|Excavador Enano Piedrahumada
+1034|Mob_Kobolt3_w01|23|Patrullero Kobolt Juntamontes
+1035|Mob_Dwarf2|23|Vigilante Enano Piedrahumada
+1036|Mob_Kobolt2_w01|25|Luchador Kobolt Juntamontes
+1037|Mob_Dwarf4|25|Herrero Enano Piedrahumada
+1038|Mob_Trol1|27|Duendon PiedraInfernal
+1039|Mob_Trol3|27|Duendon Guardian PiedraInf...
+1040|Mob_Pexie_06|28|Pixie Eltanin
+1041|Mob_Viper_03|28|Vibora Eltanin
+1042|Mob_Wywern2|30|Medico Ojo de Drago
+1043|Mob_Ghost_01|30|Espiritu Malefico Drago
+1056|Gstone_new_L_fire|40|Idus Blesian
+1057|Gstone_new_F_fire|40|Altar Trineton
+1058|Mob_Nig_001|40|Guardian Cantabiliano
+1059|Mob_Armsm_005|40|Cantabilian Guard
+1060|Mob_Spdr_06|25|Arana Dorada del Templo Paros
+1061|Mob_Inst_08|26|Larva Templo de Paros
+1062|Mob_Leak|26|Vampiro Azul del Templo Paros
+1063|Mob_dewf1|27|Guerrero Clase Baja Trineton
+1064|Mob_viwr1|27|Luchador Uelion
+1065|Mob_demf1|28|Guerrero Alto Rango Trineton
+1066|Mob_viwm1|28|Comandante Trineton
+1067|Mob_undead2_02|29|Mago Negro del Templo Paros
+1068|Mob_undead7_02|29|Soldado Demoniaco del Temp...
+1069|Mob_Sylph|30|Paros Corrupto
+1090|Mob_Pixie_02|25|Arana Jade Verdoso Rapioru
+1091|Mob_Wolf_03|26|Lobo Rapioru
+1092|Mob_Leak1_01|26|Vampiro Rapioru
+1093|Mob_humf1|27|Gladiador Blesian
+1094|Mob_huwf1|27|Lancero Blesian
+1095|Mob_huwm1|28|Mago Blesian
+1096|Mob_elmr1|28|Comandante Blesian
+1097|Mob_Undead2_01|29|Sacerdote de Reproduccion ...
+1098|Mob_undead1_02|29|Rapioru Reproduction Guardian
+1099|Mob_Sylph|30|Rapioru Duplicado
+1120|Mob_Dwarf1|30|Obrero Excavador Senechio
+1121|Mob_Shaiyawood_06|32|Hada de Madera Senechio
+1122|Mob_Succubus|31|Succubo Senechio
+1123|Mob_Pexie_01|33|Pixie Senechio
+1124|Mob_Witch_06|34|Bruja Senechio
+1125|Mob_Gnome|35|Gnomo Senechio
+1126|Mob_Undine|35|Ondina Senechio
+1127|Mob_Ifrit|36|Ifrit Senechio
+1128|Mob_Baslk|36|Basilisco Senechio
+1129|Mob_Demonic|38|Ajuha
+1150|Mob_Watm2|30|Sacerdote Sealakel Kalamus
+1151|Mob_Tatoram|31|Tatoramo Kalamus
+1152|Mob_Golem1|32|Golem de Piedra Kalamus
+1153|Mob_Zomb_07|33|Zombie Kalamus
+1154|Mob_Gargyle|34|Gargola Kalamus
+1155|Mob_Gnome|35|Gnomo Kalamus
+1156|Mob_Undine|35|Ondina Kalamus
+1157|Mob_Ifrit|36|Ifrit Kalamus
+1158|Mob_Baslk|36|Basilisco Kalamus
+1159|Mob_IronGolem1|38|Elkid
+1180|Mob_Gnome|55|Liberador de Caverna
+1181|Mob_Salamd|55|Salamandra
+1182|Mob_Gnome|56|Guardian de Caverna Gnomo
+1183|Mob_Salamd|56|Salamandra Grancuerno
+1184|Mob_Baslk|56|Basilisco Escamado Azul
+1185|Mob_Golem1|56|Golem de Caverna Rocosa
+1186|Mob_Leak1_01|57|Parasito Drake
+1187|Mob_Ifrit|57|Ifrit Infernal
+1188|Mob_Destroyer|58|Balock
+1189|Mob_Hydra|58|Drake Terrestre
+1220|Mob_Kobolt1_w01|55|Obrero Aurizen Kobolt
+1221|Mob_Kobolt2_w01|55|Martillero Aurizen Kobolt
+1222|Mob_Trol1|56|Duendon Esclavo de Aurizen
+1223|Mob_Kobolt3_w01|55|Luchador Aurizen Kobolt
+1224|Mob_Trol1|56|Duendon Soldado de Aurizen
+1225|Mob_Trol2|56|Duendon Luchador de Aurizen
+1226|Mob_HellTooth2|57|Guardian de Esclavos Aurizen
+1227|Mob_Trol2|57|Duendon Guardian de Aurizen
+1228|Mob_Trol3|57|Duendon Combatiente Aurizen
+1229|Mob_HellTooth1|58|Comandante en Jefe Aurizen
+1230|Mob_HellTooth3|58|Comandante de Combate Aurizen
+1250|TreasureBox_01|60|Arca del Tesoro
+1251|TreasureBox_02|60|Rara Arca del Tesoro
+1252|TreasureBox_03|60|Arca del Tesoro de Caelum
+1253|Mob_Scor_Air|62|Vortex Infernal
+1254|Mob_Scor_Earth|62|Vortex Acuatico
+1255|Mob_Scor_Fire|62|Vortex Electrico
+1256|Mob_Scor_Water|62|Vortex Terrestre
+1257|Mob_matem_01|61|Caballero Angel Caelum
+1258|Mob_matew_01|61|Dama Angel Caelum
+1259|Mob_erial_01|67|Serafin
+1260|Mob_matem_01|61|Caballero Angel Caelum
+1261|Mob_matew_01|61|Dama Angel Caelum
+1262|Mob_Scor_Air|62|Vortex Infernal
+1263|Mob_Scor_Earth|62|Vortex Acuatico
+1264|Mob_Scor_Fire|62|Vortex Electrico
+1265|Mob_Scor_Water|62|Vortex Terrestre
+1300|Mob_Ape_02|50|Mono Verde Skuleron
+1301|Mob_Inst_03|50|Larva Lengua Larga Skuleron
+1302|Mob_Wolf_08|50|Lobo Skuleron
+1303|Mob_Wolf_06|51|Lobo Comehombres Skuleron
+1304|Mob_Wolf_11|51|Lobo Fierro Skuleron
+1305|Mob_Gnome|51|Gnomo Orejon Skuleron
+1306|Mob_Boar_04|51|Jabali Salvaje Comehombres...
+1307|Mob_Bull_03|51|Jabali Salvaje Skuleron
+1308|Mob_Bear_08|52|Oso de Medialuna Skuleron
+1309|Mob_Bull_06|52|Bisonte Oscuro Comehombre
+1310|Mob_Bear_06|52|Oso Oscuro Comehombres
+1311|Mob_Bear_09|52|Oso Fierro Skuleron
+1312|Mob_Inst_15|52|Larva Skuleron
+1313|Mob_Spdr_09|52|Arana Rayas Blancas Skuleron
+1314|Mob_Spdr_10|52|Arana Dorada Skuleron
+1315|Mob_Jagu_13|52|Tigrazo Canino
+1316|Mob_Salamd|52|Lagarto Entrado en Carnes ...
+1317|Mob_Inst_08|52|Larva Verde con Grandes Te...
+1318|Mob_Jagu_06|53|Tigre de Mirros
+1319|Mob_Jagu_14|53|Tigre Pelirrojo de Mirros
+1320|Mob_Tatoram|53|Leopardo de Mirros
+1321|Mob_Harpy|53|Harpia Gran Ala de Mirros
+1322|Mob_Grudge_02|53|Oreade de Mirros
+1323|Mob_Leak1_01|53|Espiritu Simbionte de Mirros
+1324|Mob_Nepen_01|53|Mujer Maligna Comeinsectos
+1325|Mob_Leopardess_02|53|Leoparda Lanza Oscura
+1326|Mob_Boar_04|53|Jabali Salvaje Gigantezo C...
+1327|Mob_Trol2|54|Duendon Guardia de Mirros
+1328|Mob_Trol3|54|Duendon Luchador de Mirros
+1329|Mob_Golem1|54|Golem de Mirros
+1330|Mob_HellTooth2|54|Conquistador Canino de Mirros
+1331|Mob_HellTooth3|54|Lider Canino de Mirros
+1332|Mob_Gargyle2|54|Parasito Canino de Mirros
+1333|Mob_Armsm_005|54|Conquistador Comemuertos S...
+1334|Mob_demf1|54|Luchador Comemuertos Skuleron
+1335|Mob_Pixie_02|54|Pixie Alazul Ellyuteion
+1336|Mob_Baslk|54|Basilisco Ellyuteion
+1337|Mob_Undine|54|Ondina Ellyuteion
+1338|Mob_Ape_04|55|Mono Gran Cuerno Pelirrojo
+1339|Mob_Bear_04|55|Oso Marron Pelirrojo
+1340|Mob_Rend_08|55|Lander Fortifero Ignorante
+1341|Mob_viwm1|55|Hechicero Vail Skuleron
+1342|Mob_viwr1|55|Combatiente Vail Skuleron
+1343|Mob_vimm1|55|Citador Vail Skuleron
+1344|Mob_vimr1|55|Lider Vail Skuleron
+1345|Mob_Guard01|55|Luchador Vail Skuleron
+1346|Mob_Viper_03|55|Vibora Hechicera Oscura Cl...
+1347|Mob_Viper_07|55|Citadora Vibora PiHunts
+1348|Mob_dewf1|55|Guerrero Comemuertos Skuleron
+1349|Mob_Inst_19|55|Larva Mancha Roja Tenazas
+1350|Mob_Rend_06|55|Lander Piedravolcanica
+1351|Mob_Pexie_04|55|Pixie Alaverde Ellyuteion
+1352|Mob_Viper_04|55|Vibora Ellyuteion
+1353|Mob_Wywern2|55|Drago Ellyuteion
+1354|Mob_IronGolem1|56|Golem Acerado Skuleron
+1355|Mob_Bear_05|54|Gran Oso Furioso
+1356|Mob_Inst_19|54|Larva Colorada Con Punza V...
+1357|Mob_Golem1|55|Golem Pedroso Skuleron
+1358|Mob_Viper_11|57|Estratega Vibora Clan PiHunts
+1359|Mob_Viper_12|57|Comandante Vibora Clan PiH...
+1360|Mob_Gargyle|57|Patrullero Gargola Clan Pi...
+1361|Mob_Ifrit|57|Lider Ifrit Clan PiHunts
+1362|Mob_dewr1|56|Comandante Comemuertos Sku...
+1363|Mob_demr1|56|Arquero Comemuertos Skuleron
+1364|Mob_Wyvern|57|Guiverno Patrullero Haras
+1365|Mob_Ifrit|57|Comandante Ifrit Haras
+1366|Mob_Destroyer|57|Comandante Cocodrilo Haras
+1367|Mob_Demonic|57|Lider Gimis Haras
+1400|Mob_Elk_08|50|Viejo Antilope Astenes
+1401|Mob_Boar_07|50|Jabali Fierrosalvaje Astenes
+1402|Mob_Spdr_08|51|Roja Arana Loba Astenes
+1403|Mob_Spdr_09|51|Arana Blanca a Rayas Astenes
+1404|Mob_Wolf_10|52|Lobo Ferroso Astenes
+1405|Mob_Bull_08|52|Bisonte Ferroso Astenes
+1406|Mob_Inst_09|52|Larva Multicolor Pinzon
+1407|Mob_Bear_09|53|Furioso Oso Marronfierro
+1408|Mob_Viper_06|53|Cazador Vibora Hungkerr
+1409|Mob_Viper_07|54|Vibora Hechicera Hungkerr
+1410|Mob_Succubus_09|55|Sucubo Caotico Hungkerr
+1411|Mob_Succubus_10|55|Sucubo Malefico Hungkerr
+1412|Mob_Succubus_11|55|Sucubo Maldito Hungkerr
+1413|Mob_Pexie_05|56|Pixie Malefica Hungkerr
+1414|Mob_Pexie_06|55|Pixie Caotica Hungkerr
+1415|Mob_Pexie_03|56|Pixie Maldita Hungkerr
+1416|Mob_gbln_71|52|Guerrero Duende Clan Prove
+1417|Mob_gbln_72|52|Vigilante Duende Clan Prove
+1418|Mob_gbln_74|53|Lider Duende Clan Prove
+1419|Mob_gbln_75|53|Lider Duende Clan Prove
+1420|Mob_Ape_03|51|Mono Blanco Astenes
+1421|Mob_Bear_08|51|Oso Brioso de Medialuna As...
+1422|Mob_Ape_02|53|Mono Verde Astenes
+1423|Mob_Gnome|53|Emplazador de Hojas de Pas...
+1424|Mob_Orc1|53|Orco Guerrero de Naluncas
+1425|Mob_Orc2|54|Orco Hechicero de Naluncas
+1426|Mob_Orc3|55|Orco Capitan Arquero de Na...
+1427|Mob_Orc4|55|Orco Lider de Naluncas
+1428|Mob_Homun1|55|Orco Soldado Mutante de Na...
+1429|Mob_Tatoram|53|Mutante a Manchas de Naluncas
+1430|Mob_Jagu_10|54|Mutante Rayablanca de Nalu...
+1431|Mob_Succubus_06|53|Filosa Cuchilla Sucubo Cru...
+1432|Mob_Viper_06|53|Vibora de Crusian
+1433|Mob_Bear_07|54|Oso Negro OjoRubi
+1434|Mob_Bear_06|55|Contagioso Oso Marron Antrax
+1435|Mob_Arachne_02|54|Aracne Crusiana
+1436|Mob_Bear_04|54|Oso Marron Crusiano
+1437|Mob_Leopardess_05|55|Arquero Pentapies Sepultura
+1438|Mob_Leopardess_03|54|Lancero Pentapies Clan Sep...
+1439|Mob_Mare_04|56|Guerrero Pentapies Clan Se...
+1440|Mob_Mare_07|56|Capitan Pentapies Clan Sep...
+1442|Mob_huwf1|56|Lancero Humano Astenes
+1443|Mob_humm1|55|Mago Humano Astenes
+1444|Mob_humf1|54|Luchador Humano Astenes
+1445|Mob_Nig_001|54|Patrullero Humano Astenes
+1446|Mob_Dwarf1|55|Minero Fuerte de Crusian
+1447|Mob_Dwarf2|55|Brusco Minero Crusiano
+1448|Mob_Dwarf3|56|Minero Barbon de Crusian
+1449|Mob_Dwarf4|56|Minero Perdido de Crusian
+1450|Mob_huwm1|56|Comandante Humano Astenes
+1451|Mob_Leak|56|Espiritu Maligno Endia
+1452|Mob_IronGolem1|56|Golem Ferroso Espiritu Mal...
+1453|Mob_Golem1|57|Golem de Piedra Espiritu M...
+1454|Mob_Demonic|57|Emperador Espiritu Maligno...
+1455|Mob_Gargyle2|56|Gargola Espiritu Maligno E...
+1456|Mob_Ghost|56|Mago de Espiritu Maligno E...
+1457|Mob_Guard02|56|Duende Observador Astenes
+1458|Mob_elmr1|56|Duende Guerrero Astenes
+1459|Mob_elwr1|57|Duende Arquero Astenes
+1460|Mob_elwm1|57|Duende Mago Astenes
+1461|Mob_elmm1|57|Duende Comandante Astenes
+1462|Mob_Guard04|57|Duende Lider Astenes
+1500|Mob_Arachne_07|54|Combatiente Aracne Karision
+1501|Mob_Inst_12|55|Larva Pinzas Karision
+1502|Mob_Inst_03|55|Larva Venenosa Desertica K...
+1503|Mob_Arachne_08|54|Luchador Aracne Karision
+1504|Mob_Inst_08|55|Larva Pinzona Karision
+1505|Mob_scorbm_01|55|Escorpion Obrero Piperr
+1506|Mob_scorbm_01|56|Lautursi Clan Piperr
+1507|Mob_scorbw_01|56|Tation Clan Piperr
+1508|Mob_scorbm_01|55|Obrero Escorpion Capsiwoo
+1509|Mob_scorbm_01|56|Clan Capsiwoo Sidolk
+1510|Mob_scorbw_01|56|Clan Capsiwoo Laosha
+1511|Mob_scorbm_01|55|Obrero Escorpion Alimoss
+1512|Mob_scorbm_01|56|Alimoss Clan Perpic
+1513|Mob_scorbw_01|56|Alimoss Clan Tiennya
+1514|Mob_Grudge_05|56|Recluso Ruina Orisha
+1515|Mob_Witch_04|56|Evangelista Ruina de Orisha
+1516|Mob_Witch_02|56|Chaman Ruina Orisha
+1517|Mob_Witch_06|56|Gran Mago Ruina Orisha
+1518|Mob_scorbw_01|57|Sacerdotiza Mayor Belidans
+1519|Mob_scorbm_01|57|Shultan Talat Alimoss
+1520|Mob_scorbm_01|57|Sacerdote Mayor Doorumnan ...
+1521|Mob_scorbw_01|57|Shultana de Capsiwoo
+1522|Mob_scorbw_01|57|Sacerdotiza Mayor Iona Cra...
+1523|Mob_scorbm_01|57|Shultan Saladis Piper
+1524|Mob_scorbm_01|55|Guardian Escorpion Alimoss
+1525|Mob_scorbm_01|55|Escorpion Guardian Capsiwoo
+1526|Mob_scorbm_01|55|Escorpion Guardian Piperr
+1540|Mob_scorp_01|56|Oruga Obrera Erucan
+1541|Mob_scorp_02|56|Oruga Soldado Erucan
+1542|Mob_scorbm_01|57|Garemi del Clan Erucan
+1543|Mob_scorbw_01|56|Eremi del Clan Erucan
+1544|Mob_scorbm_01|56|Apisus Clan Pylas
+1545|Mob_scorbw_01|57|Apisus Clan Loyiore
+1546|Mob_Viper_08|58|Mago Vibora Apisus
+1547|Mob_Viper_11|58|Comandante Vibora Apisus
+1548|Mob_scorp_02|57|Criador de Escorpiones Des...
+1549|Mob_scorp_03|57|Reproductor de Escorpiones...
+1550|Mob_sphinx_02|58|Comfirmista de Idus Esfinge
+1551|Mob_sphinx_01|58|Gobernante Absoluto de Idu...
+1552|Mob_Zomb_03|57|Cadaver Desierto Destello
+1553|Mob_Nepen_01|57|Infierno Desierto Destello
+1554|Mob_Leak1_01|57|Monstruo Desort Idus
+1555|Mob_scorbw_01|55|Escorpion Patrullero Erucan
+1556|Mob_scorbm_01|55|Escorpion Obrero Erucan
+1557|Mob_scorbw_01|55|Escorpion de Patrulla Apisus
+1558|Mob_scorbm_01|55|Escorpion Obrero Apisus
+1559|Mob_scorbw_01|58|Calif Atemis Erucan
+1560|Mob_scorbm_01|58|Campeon Keratis
+1561|Mob_scorbw_01|58|Calif Lacryma Apisus
+1562|Mob_scorbm_01|58|Campeon Hyodoras
+1563|Mob_scorbw_01|58|Turusicer Kipella Prophet
+1600|Mob_croc1_01|54|Terrtier Bandilus
+1601|Mob_croc1_02|55|Terrtier Serus
+1602|Mob_croc2_03|56|Terrtier Kilaus
+1603|Mob_veloc_01|54|Terrtier Tiarusas
+1604|Mob_veloc_02|54|Terrtier Direyasas
+1605|Mob_croc1_03|54|Lupino de Lacerrtier
+1606|Mob_croc1_01|55|Dino de Lacerrtier
+1607|Mob_croc2_02|56|Raspano de Lacerrtier
+1608|Mob_veloc_02|54|Bairasas de Lacerrtier
+1609|Mob_veloc_03|54|Luparishsas de Lacerrtier
+1610|Mob_sphinx_01|57|Primer Acertijo
+1611|Mob_sphinx_02|57|Segundo Acertijo
+1612|Mob_sphinx_02|57|Tercer Ridler
+1613|Mob_sphinx_01|57|Fuerza Enigmatica
+1614|Mob_Mare_04|56|Nefenblare Tiamatt
+1615|Mob_Leopardess_02|56|Nefenslasher Tiamatt
+1616|Mob_Leopardess_05|56|Nefenargo Tiamatt
+1617|Mob_Trol1|56|Duendon Luchador Miedoscuro
+1618|Mob_Trol2|57|Duendon Gladiador Miedoscuro
+1619|Mob_Trol1|56|Duendon Guerrero Miedoscuro
+1620|Mob_Trol3|57|Duendon Comandante Miedoscuro
+1621|Mob_HellTooth1_1|56|Luchador Canino Brumardiente
+1622|Mob_HellTooth2_1|57|Arquero Canino Brumardiente
+1623|Mob_HellTooth2_2|56|Guerrero Canino Brumardiente
+1624|Mob_HellTooth3|57|Comandante Canino Brumardi...
+1625|Mob_Shaiyawood_03|55|Espiritu del Establo Erde
+1626|Mob_Shaiyawood_04|55|Aparicion del Establo Erde
+1627|Mob_Tatoram|56|Tatoramo del Establo Erde
+1628|Mob_Salamd01|56|Kersos del Establo Erde
+1629|Mob_cro3_01|56|Mukam
+1630|Mob_cro3_02|56|Ssendo
+1631|Mob_cro3_03|56|Rakhan
+1632|Mob_croc3_01|56|Coontam
+1633|Mob_croc3_02|56|Lantul
+1634|Mob_croc3_03|56|Atan
+1635|Mob_Trol3_1|58|Zululu
+1636|Mob_Trol2_1|58|Lapalu
+1637|Mob_Trol3_1|58|Pantanu
+1638|Mob_Firedragon_02|58|Viduras
+1639|Mob_Firedragon_02|58|Brando
+1640|Mob_Firedragon_02|58|Quantaro
+1641|Mob_Firedragon_02|58|Heraqul
+1642|Mob_Potal_Guard_01|57|Duendon Espiritu Miedoscuro
+1700|Mob_Dragoner03|66|Criptico Uno
+1701|Mob_Dragon01|66|Paridalis
+1702|Mob_Mago_01|67|Blizabeth Eathory
+1703|Mob_Phoenx|67|La Llama Alcarian
+1704|Mob_Imp02|66|Deinos El Sueno
+1705|Mob_Dragoner01|67|Kirhiross
+1706|Mob_Dragoner02|66|Nantarios
+1707|Mob_Imp_01|61|Diablillo Criptico
+1708|Mob_Cnmon02|61|Demonio Espiritu de Bestia
+1709|Mob_Wyvern|61|Dragon Muerto Criptico
+1710|Mob_Dragon02|62|Parrdallitus
+1711|Mob_Hatch_02|62|Nene Dragon Paridalis
+1712|Mob_Wyvern3|63|Furioso Alcarian
+1713|Mob_Golem1|63|Demonio Guardian de Almas
+1714|Mob_Phoenx|67|La Llama Alcarian
+1715|Mob_Hatch_02|62|Cria Paridalis
+1716|Mob_Firedragon_01|67|Criptico El Inmortal
+1717|Mob_Bull_04|60|Caja Extrana
+1730|Mob_Ape_01|58|Monstruo Maligno1730
+1731|Mob_Ape_01|58|Monstruo Maligno1731
+1732|Mob_Ape_01|58|Monstruo Maligno1732
+1734|Mob_Ape_01|58|Monstruo Maligno1734
+1735|Mob_Ape_01|58|Monstruo Maligno1735
+1736|Mob_Ape_01|58|Monstruo Maligno1736
+1738|Mob_Ape_01|29|Monstruo Maligno1738
+1739|Mob_Ape_01|29|Monstruo Maligno1739
+1740|Mob_Ape_01|29|Monstruo Maligno1740
+1742|Mob_Ape_01|29|Monstruo Maligno1742
+1743|Mob_Ape_01|29|Monstruo Maligno1743
+1744|Mob_Ape_01|29|Monstruo Maligno1744
+1746|Mob_Ape_01|15|Monstruo Maligno1746
+1747|Mob_Ape_01|15|Monstruo Maligno1747
+1748|Mob_Ape_01|15|Monstruo Maligno1748
+1750|Mob_Ape_01|15|Monstruo Maligno1750
+1751|Mob_Ape_01|15|Monstruo Maligno1751
+1752|Mob_Ape_01|15|Monstruo Maligno1752
+1770|Mob_Ape_01|0|Arbitro Corrupto
+1771|Mob_Ape_01|0|Arbitro Corrupto
+1772|Mob_Ape_01|0|Arbitro Corrupto
+1800|Mob_Arachne_09|66|Criptico Uno
+1801|Mob_Dragon01|66|Paridalis
+1802|Mob_Mago_01|67|Blizabeth Eathory
+1803|Mob_Phoenx|67|La Llama Alcarian
+1804|Mob_Imp02|66|Deinos El Sueno
+1805|Mob_Dragoner01|67|Kirhiross
+1806|Mob_Dragoner02|66|Nantarios
+1807|Mob_Imp_01|61|Diablillo Criptico
+1808|Mob_Cnmon02|61|Demonio Espiritu de Bestia
+1809|Mob_Wyvern|61|Dragon Muerto Criptico
+1810|Mob_Dragon02|62|Parrdallitus
+1811|Mob_Hatch_02|62|Cria Dragon Paridalis
+1812|Mob_Wyvern3|63|Fanatico Alcarian
+1813|Mob_Golem1|63|Demonio Guardian de Almas
+1814|Mob_Phoenx|67|La Llama Alcarian
+1815|Mob_Hatch_02|62|Cria Dragon Paridalis
+1816|Mob_Firedragon_01|67|Criptico El Inmortal
+1850|Mob_Pret_01|65|Viejo Sausal
+1851|Mob_Lord_01|64|Eifilos
+1852|Mob_general_01|63|Pantera
+1853|Mob_Naiad|34|Silvanus
+1854|Mob_ThiefEman_01|33|Kailion
+1855|Mob_Sylph|18|Sirvana
+1856|Mob_Shaiyawood_03|16|Driade Sirvana
+1857|Mob_Nepen_01|17|Mandragora Sirvana
+1858|Mob_ThiefEgirl_01|32|Guardian Kalion
+1859|Mob_ThiefHgirl_01|32|Persecutor Kalion
+1860|Mob_Guard04|33|Arquero Silvanus
+1861|Mob_Guard02|33|Centinela Silvanus
+1862|Mob_Orc4_1|61|Pantera Zelote
+1863|Mob_Orc2_1|60|Chaman Pantera
+1864|Mob_astaroth_01|59|Guerrero Pantera
+1865|Mob_Arachne_03|61|Arquero Pantera
+1875|Mob_WereTiger_01|17|Monstruo Maligno1875
+1876|Mob_Ape_01|32|Monstruo Maligno1876
+1877|Mob_Ape_01|62|Monstruo Maligno1877
+1890|Mob_Daksha|63|Monstruo Maligno1890
+1891|Mob_Winterer|63|Monstruo Maligno1891
+1892|Mob_Bawii|63|Monstruo Maligno1892
+1893|Mob_veloc_02|63|Monstruo Maligno1893
+1894|Mob_Daksha|17|Monstruo Maligno1894
+1895|Mob_Winterer|17|Monstruo Maligno1895
+1896|Mob_Bawii|32|Monstruo Maligno1896
+1897|Mob_veloc_02|32|Monstruo Maligno1897
+1898|Mob_Ape_01|62|Monstruo Maligno1898
+1899|Mob_Ape_01|62|Monstruo Maligno1899
+1900|Mob_Ape_01|17|Oso Marron
+1901|Mob_Ape_01|17|Oso Rosado
+1902|Mob_Ape_01|32|Panda
+1903|Mob_Ape_01|32|Oso Americano
+1904|Mob_Ape_01|62|Oso Polar
+1905|Mob_Ape_01|62|Oso Perezoso
+1918|TreasureBox_01|1|Monstruo Maligno1918
+1919|TreasureBox_02|1|Monstruo Maligno1919
+1920|Mob_Trol1_santa|17|Duendon Claus
+1921|Mob_Trol1_santa|32|Duendon Claus
+1922|Mob_Trol1_santa|62|Duendon Claus
+1923|Mob_Trol1_santa|10|Duendon Disfrazado de Santa
+1924|Mob_Trol1_santa|21|Duendon Disfrazado de Santa
+1925|Mob_Trol1_santa|41|Duendon Disfrazado de Santa
+1926|Mob_NewYearCow|17|Buey de Oro
+1927|Mob_NewYearCow|17|Buey de Oro
+1928|Mob_NewYearCow|32|Buey de Oro
+1929|Mob_NewYearCow|32|Buey de Oro
+1930|Mob_NewYearCow|62|Buey de Oro
+1931|Mob_NewYearCow|62|Buey de Oro
+1932|Mob_Ape_01|17|Monstruo Maligno1932
+1933|Mob_Ape_01|17|Monstruo Maligno1933
+1934|Mob_Ape_01|17|Monstruo Maligno1934
+1935|Mob_Ape_01|17|Monstruo Maligno1935
+1936|Mob_Ape_01|32|Monstruo Maligno1936
+1937|Mob_Ape_01|32|Monstruo Maligno1937
+1938|Mob_Ape_01|32|Monstruo Maligno1938
+1939|Mob_Ape_01|32|Monstruo Maligno1939
+1940|Mob_Ape_01|15|Monstruo Maligno1940
+1961|Mob_Mouse_Gold|48|Monstruo Maligno1961
+1962|Mob_mouse|48|Monstruo Maligno1962
+1963|Mob_Mouse_Gold|25|Monstruo Maligno1963
+1964|Mob_mouse|25|Monstruo Maligno1964
+1965|Mob_Mouse_Gold|15|Monstruo Maligno1965
+1966|Mob_mouse|15|Monstruo Maligno1966
+1967|TreasureBox_01|1|Caja de Oro
+1968|Mob_Pig_02|15|Cerdo de Oro
+1970|TreasureBox_01|58|Baul Sellado de Tesoros de...
+1971|TreasureBox_01|58|Baul Sellado de Tesoros de...
+1972|TreasureBox_01|60|Baul Sellado de Tesoros de...
+1974|Mob_Pret_01|61|Espejismo Helado
+1975|Mob_Lord_01|61|Haruhion
+1977|Mob_Dragon_06|65|Espejismo Helado
+1978|Mob_Dragon_05|65|Haruhion
+1980|Mob_Hatch_01|59|Cria Helada
+1981|Mob_Hydra|59|Dragon Helado Cerebrus
+1983|Mob_Destroyer|59|Guerrero Dragoncolmillo He...
+1985|Mob_Wywern2|59|Espejismo Helado Menor
+1986|Mob_Nepen_01|59|Simbionte Helado
+1987|Mob_Beholder_01|50|Soldado Autodestructor Helado
+1990|Mob_Hatch_02|59|Cria Haruhion
+1991|Mob_Hydra|59|Haruhion Doble Sangre
+1992|Mob_Beholder|50|Soldado AutoDestructivo Ha...
+1993|Mob_Destroyer|59|Guerrero Colmillo de Drago...
+1994|Mob_Wyvern|59|Haruhion Menor
+1995|Mob_Nepen_01|59|Simbionte Harushion
+2000|Mob_Wolf_09|41|Lobo Vagabundo Arruinado
+2001|Mob_Undead7_01|41|Guerrero MeolloRancio Selune
+2002|Mob_Orc1|42|Luchador Orco Clan LuzRoja
+2003|Mob_Orc2|42|Chaman Orco Clan LuzRoja
+2004|Mob_Undead2_01|42|Mago MeolloRancio Selune
+2005|Mob_Orc4|43|Cazador Orco Clan LuzRoja
+2006|Mob_Loka1_01|43|Comandante MeolloRancio Se...
+2007|Mob_Orc1|45|Pendenciero Orco LuzRoja
+2008|Mob_Ape_01|1|Monito Ladron
+2009|Mob_Ape_01|2|Mono Ladron
+2010|Mob_Ape_01|2|Mono arbol Sombrio
+2011|Mob_Fox_01|2|Zorro
+2012|Mob_Elk_01|3|Antilope Escabroso
+2013|Mob_Elk_01|3|Antilope del Bosque Rafaga
+2014|Mob_Wolf_01|3|Lobo Colmillomocho
+2015|Mob_Boar_06|4|Jabali
+2016|Mob_Boar_07|4|Jabali del Bosque Rafaga
+2017|Mob_Boar_03|5|Cerdo Ladron
+2018|Mob_Fox_01|6|Zorro Ojobulboso
+2019|Mob_Watm1|6|Guerrero de Disco Sealakel
+2020|Mob_Watm2|6|Mago de Disco Sealakel
+2021|Mob_Watm2|7|Notificador de Disco Sealakel
+2022|Mob_Watm3|7|Heroe de Disco Sealakel
+2023|Mob_Dwarf1|7|Bandido Enano
+2024|Mob_Gbln_02|8|Duende Centinela Picapiedra
+2025|Mob_Shaiyawood_05|8|Hada de Madera del Bosque ...
+2026|Mob_Shaiyawood_04|8|Guardianes de arboles del ...
+2027|Mob_Dwarf1|9|Obrero Karaiter
+2028|Mob_Gbln_02|9|Duende Persecutor Picapiedra
+2029|Mob_Gbln_04|9|Duende Chaman Picapiedra
+2030|Mob_Bear_01|9|Oso Marron del Bosque Rafaga
+2031|Mob_Dwarf2|10|Amo Experto Kairater
+2032|Mob_Dwarf1|10|Minero Kariater
+2033|Mob_Bear_01|11|Oso Marron Guardia Forestal
+2034|Mob_Orc1|12|Orco Guerrero Grimaxe
+2035|Mob_Orc2|13|Orco Chaman Grimaxe
+2036|Mob_Grudge_08|13|Gran Arbol Caza Fantasmas
+2037|Mob_Elk_01|16|Antilope Cornudo Cuchilla ...
+2038|Mob_gbln_25|16|Duende Cloron
+2039|Mob_gbln_23|17|Patrullero Cloron
+2040|Mob_Rend_01|18|Ogro Cazador
+2041|Mob_Rend_01|19|Ogro Patrullero
+2043|Mob_Orc1|19|Orc Cloron
+2044|Mob_Orc4|19|Gladiador Cloron
+2045|Mob_Rend_01|20|Ogro Cloron
+2046|Mob_Rend_02|20|Guardian Cloron
+2047|Mob_gbln_64|11|Ratero
+2048|Mob_Wolf_01|12|Lupers
+2049|Mob_Fox_01|13|Renar
+2050|Mob_Zomb_01|15|Cadaver Hostil Veterano
+2051|Mob_Watm3|15|Dolama
+2052|Mob_Leopardess_01|15|Eolith
+2053|Mob_Watm3|15|Delano
+2054|Mob_Rend_02|20|Kaznil
+2055|Mob_Sylph|21|Isprit
+2056|Mob_Spdr_01|1|Arana Moteada Mandibula Pe...
+2057|Mob_Jagu_01|2|Puma Negro ColaCorta
+2058|Mob_Boar_01|2|Diminuto Jabali TerraEscab...
+2059|Mob_Inst_01|3|Larva Cazadora
+2060|Mob_Wolf_01|3|Lobo Gris Montanes
+2061|Mob_Wolf_01|4|Lobo Gris Montuno
+2062|Mob_chick01|4|Gallus Carnivoro
+2063|Mob_Boar_05|4|Gigantezco Jabali TerraEsc...
+2064|Mob_Jagu_01|5|Puma Negra Colmilluda
+2065|Mob_HellTooth1|6|Cintinela Canino Condenamu...
+2066|Mob_HellTooth1|6|Guerrero Canino Condenamue...
+2067|Mob_Kobolt_01|6|Obrero Roca Triangular Kobolt
+2068|Mob_Arachne_03|6|Guardian Aracne
+2069|Mob_Arachne_16|6|Captor Aracne
+2070|Mob_chick01|6|Gallus Pico de Acero
+2071|Mob_HellTooth1|7|Heroe Canino Condenamuertes
+2072|Mob_Kobolt_02|7|Observador Roca Triangular...
+2073|Mob_Kobolt_03|7|Luchador Roca Triangular K...
+2074|Mob_Arachne_17|7|Aracne Desmechado
+2075|Mob_Jagu_01|7|Puma Negro Pelicorto
+2076|Mob_Gbln_01|8|Duende Luchador Picapiedra
+2077|Mob_chick01|8|Gallus Pluma Cuchilla Filosa
+2078|Mob_Succubus|8|Sucubo Alientoscuro
+2079|Mob_Gbln_05|9|Duende Guerrero Picapiedra
+2080|Mob_Inst_02|9|Soldado Larva
+2081|Mob_HellTooth1|9|Cazador Canino Condenamuertes
+2082|Mob_Gbln_04|10|Lider de Clan de Duendes P...
+2083|Mob_Bull_01|10|Bisonte Cuerno Redondo
+2084|Mob_HellTooth1|11|Luchador Canino Condenamue...
+2085|Mob_Witch_01|12|Creyente del Dios Antiguo
+2086|Mob_Witch_03|12|Alabador del Antiguo Dios
+2087|Mob_Wolf_01|12|Lobo Gris Colmilloferroso
+2088|Mob_Boar_02|12|Jabalite Salvaje Machacante
+2089|Mob_Bear_02|12|Oso Gris Ojoalegre
+2090|Mob_Wolf_01|13|Lobo Gris Escabroso
+2091|Mob_Bear_02|13|Oso Gris Gigantezco
+2092|Mob_Spdr_02|5|Arana Red Venenosa
+2093|Mob_Boar_03|7|Jabali Malaliento
+2094|Mob_Kobolt_02|7|Persecutor Kobolt
+2095|Mob_Bull_08|13|Bisonte Barro Polvoriento
+2096|Mob_Undead7_01|15|Soldado Calaverado Calaver...
+2097|Mob_Arachne_05|16|Vigilante Aracne Mutante
+2098|Mob_Witch_01|16|Bruja del Antiguo Dios Mal...
+2099|Mob_Kobolt_01|16|Soldado Kobolt Calaveranegra
+2100|Mob_Arachne_25|17|Combatiente Aracne Mutante
+2101|Mob_Succubus|17|Sucubo Manos Negras
+2102|Mob_Mare_01|17|Soldado Atacante Pesadilla
+2103|Mob_Kobolt_02|17|Guerrero Kobolt Calaveranegra
+2104|Mob_Arachne_23|18|Frenetica Aracne Mutante
+2105|Mob_Mare_01|18|Guardaespaldas Pesadilla
+2106|Mob_Bull_03|18|Bisonte Pantanal Cuervo
+2107|Mob_Viper_10|19|Adivinador Vibora
+2108|Mob_Viper_04|20|Orador Vibora
+2109|Mob_Kobolt_03|9|Gril
+2110|Mob_gbln_72|11|Jardo
+2111|Mob_Arachne_28|9|Pinote
+2112|Mob_Viper_12|21|Asina
+2113|Mob_Zomb_01|10|Zombi de Veneno Brumoso Ge...
+2114|Mob_Wolf_06|11|Lobo Carnivero
+2115|Mob_Leopardess_01|12|Leoparda Aventurera
+2116|Mob_Bear_01|13|Oso Gran Garra de Rake
+2117|Mob_Bear_05|14|Gran Oso Marron Montuno
+2118|Mob_HellTooth1|11|Luchador Canino Vagabundo
+2119|Mob_Succubus|13|Sucubo Aliento Helado
+2120|Mob_Undead1_01|15|Ayudante Calavera Bandera ...
+2121|Mob_Undead1_01|15|Heroe Calavera Bandera Roja
+2122|Mob_Zomb_07|10|Zombi Cornwell Forest
+2123|Mob_zomb_09|11|Zombi Ectoplasma
+2124|Mob_Toad_01|12|Sapo Gigantezco
+2125|Mob_Toad_01|15|Rana Pantanal Cuervo
+2126|Mob_Toad_03|16|Gran Rana Pantanal Cuervo
+2127|Mob_Arachne_01|10|?? ????
+2128|Mob_Boar_05|12|Jabali Cueroduro
+2129|Mob_Succubus|16|Sucubo Calaveranegra
+2130|Mob_Watm1|13|Centinela Raboespada Sealakel
+2131|Mob_Watm2|14|Mago Raboespada Sealakel
+2132|TreasureBox_02|1|Caja del Mago
+2133|TreasureBox_03|1|Caja de Pandora
+2134|TreasureBox_01|1|Caja de Sacerdote
+2135|Mob_chick01|22|Gallus de Mores
+2136|Mob_Toad_03|22|Rana de Mores
+2137|Mob_Toad_04|22|Rana Venenosa Araky Woods
+2138|Mob_Inst_03|22|Larva del Arboledo Araky
+2139|Mob_Pexie_01|23|Pixie Mores
+2140|Mob_Wolf_06|23|Lobo Gris de Mores
+2141|Mob_gbln_32|23|Centinela Duende Pica Plat...
+2142|Mob_gbln_31|23|Patrullero Duende Pica Pla...
+2143|Mob_Pexie_05|24|??? ????
+2144|Mob_gbln_15|24|Guerrero Duende Pica Plateada
+2145|Mob_gbln_35|24|Luchador Duende Pica Plateada
+2146|Mob_Spdr_06|24|Arana Lobo del Arboledo Araky
+2147|Mob_Arachne_15|24|Guerrero Aracne del Arbole...
+2148|Mob_Bear_03|24|Oso Gris del Arboledo Araky
+2149|Mob_chick01|24|Gallus Keuraijen
+2150|Mob_Boar_03|24|Oso Salvaje Maxila Keuraijen
+2151|Mob_gbln_14|25|??? ??? ???
+2152|Mob_Arachne_21|25|Luchador Aracne del Arbole...
+2153|Mob_Wolf_06|25|Lobo Chupasangre Keuraijen
+2154|Mob_gbln_23|26|Bulta
+2155|Mob_Wolf_10|26|Antaran
+2156|Mob_Pexie_04|26|Ezella
+2157|Mob_Pexie_03|23|Reina Equiria
+2158|Mob_Arachne_29|26|Karashien
+2159|Mob_Arachne_12|26|Guardian Kapentiel
+2160|Mob_gbln_73|26|Kalragu
+2161|Mob_Bull_07|26|Bisonte Keuraijen
+2162|Mob_Inst_13|26|Larva Keuraijen
+2163|Mob_Elk_04|26|Antilope Keuraijen
+2164|Mob_chick01|26|Kioshyas
+2165|Mob_Spdr_08|24|Scyther Venenosa
+2166|Mob_Gbln_04|25|Nigromante Dulrahan
+2167|Mob_Trol1|27|Duendon Mercenario Bajorra...
+2168|Mob_gbln_15|24|ShoserBlock Intrepido
+2169|Mob_Jagu_08|27|Leopardo Negro Keuraijen
+2170|Mob_Trol2|28|Duendon Mercenario Altorra...
+2171|Mob_HellTooth2|28|Entrenador Canino PiedraIn...
+2172|Mob_Watm1|28|Guardian Sealakel Seaclead
+2173|Mob_Watm1|28|Cazador Sealakel Seaclead
+2174|Mob_Trol3|26|Lider Ballakashi
+2175|Mob_Arachne_28|26|Soberana Kapentiel
+2176|Mob_HellTooth1|29|Guerrero Clase Baja Canino...
+2177|Mob_Watm1|29|Guerrero Sealakel Seaclead
+2178|Mob_elmr1|30|Elfo Foreste Verdeclaro
+2179|Mob_elwr1|30|Elfo Arquero Verdeclaro
+2180|Mob_HellTooth2|30|Sacerdote Canino PiedraDem...
+2181|Mob_Watm2|30|Sacerdote Sealakel Seaclead
+2182|Mob_Watm2|30|Citador Sealakel Seaclead
+2183|Mob_Watm3|30|Luchador Sealakel Seaclead
+2184|Mob_Tatoram|31|Tatoramo de Gigas
+2185|Mob_elwm1|32|Mago Elfo Verdeclaro
+2186|Mob_gbln_13|32|Duende Cazador Gigaliano
+2187|Mob_Boar_06|32|Jabali de Gigas
+2188|Mob_Beholder|32|Observador de Gigas
+2189|Mob_Golem1|32|Golem de Piedra Gigaliana
+2190|Mob_Watm3|27|Don Xaduk
+2191|Mob_HellTooth3|28|Tallund Piedrainfernal
+2192|Mob_Watm1|33|Saqueador Sealakel Seaclead
+2193|Mob_Viper_06|34|Vibora Guardian del Pantan...
+2194|Mob_Beholder|34|Obervador del Pantano Gigas
+2195|Mob_Guard04|30|Corredor Nocturno Ashalra
+2196|Mob_gbln_43|34|Duende Cazador Woodedge
+2197|Mob_Hatch_02|35|Cria Dragonica
+2198|Mob_Tatoram|35|Ballas Tatoramo
+2199|Mob_Pixie_02|35|Duende Samurai Woodedge
+2200|Mob_gbln_41|35|Duende Aprendiz de Woodedge
+2201|Mob_Tatoram|35|Uruger Tatoramo
+2202|Mob_Wyvern|35|Guiverno con Cuernitos
+2203|Mob_Loka1_01|36|Caballero Dragoncolmillo
+2204|Mob_undead1_02|36|Duende Profeta Woodedge
+2205|Mob_Viper_08|33|Kilian
+2206|Mob_humf1|36|Guerrero Leon Blanco
+2207|Mob_Undead2_01|37|Mago Dragoncolmillo
+2208|Mob_Destroyer|37|Comandante Dragoncolmillo
+2209|Mob_huwm1|37|Sacerdote Leon Blanco
+2210|Mob_gbln_74|36|Gran Profeta de Kazuinashi
+2211|Mob_Nig_001|37|Comandante William Rigun
+2212|Mob_Hydra|30|Solturas Guardian Divino
+2213|Mob_Destroyer|36|Haul Katsuran
+2214|Mob_gbln_22|37|Kalcuel Enorme
+2215|Mob_Beholder|42|Lympros
+2216|Mob_Loka1_01|42|Baral
+2217|Mob_Gargyle|42|Ultosian
+2218|Mob_Succubus|42|Quvellea
+2219|Mob_Destroyer|44|Absalras
+2220|TreasureBox_03|1|Caja de Tesoros Barbanegra
+2221|Mob_Ape_02|22|Mono Ladron de Fedion
+2222|Mob_Boar_04|22|Jabali Fedion Nariz Rabiosa
+2223|Mob_Dwarf2|23|Duende Guardia Defensor Pi...
+2224|Mob_Elk_05|23|Antilope Fedion
+2225|Mob_Dwarf3|24|Maestro Duende Habil Picap...
+2226|Mob_Dwarf4|24|Duende Minero Picapiedra
+2227|Mob_Harpy|24|Golem Entrenador Fedion
+2228|Mob_Golem1|24|Golem Magico de Fedion
+2229|Mob_Dwarf1|26|Bebete Brud
+2230|Mob_Watm1|24|Pescador Demente
+2231|Mob_Gargyle|26|Loco Gargola Lloron
+2232|Mob_Dwarf2|26|Martilloduro de Cromo
+2233|Mob_Elk_07|25|Cuerno Demente
+2234|Mob_Orc1|26|Orco Ladron Grimaxe
+2235|Mob_Beholder|27|Vigilante de Sairefons
+2236|Mob_Wywern2|27|Tormentoso Guiverno
+2237|Mob_Watm1|27|Luchador Raboespada Sealakel
+2238|Mob_Jagu_03|27|Leopardo Willieoseu
+2239|Mob_Harpy|26|Alas Demente
+2240|Mob_Watm1|28|Desordenado Raboespada Sea...
+2241|Mob_Watm2|28|Chaman Raboespada Sealakel
+2242|Mob_Pixie_02|28|Cavador Duende Piedradura
+2243|Mob_gbln_41|29|Carnicero Duende Piedradura
+2244|Mob_gbln_43|30|Guardaespaldas Duende Pied...
+2245|Mob_gbln_45|31|Lider Duende Piedradura
+2246|Mob_Watm2|30|Sacerdote Dempnun
+2247|Mob_demr1|31|Kerlark
+2248|Mob_Gbln_03|33|Luchador Barbanegra
+2249|Mob_Pirate_03|33|Jefe Compa Clooney
+2250|Mob_Zomb_01|33|Zombi Aroboledo Escarcha
+2251|Mob_Kobolt_02|33|Asesino Arboledo Escarcha
+2252|Mob_Zomb_02|34|Cadaver Residente Playablanca
+2253|Mob_Grudge_05|34|Chica Gloogy Playablanca
+2254|Mob_Shaiyawood_01|34|Guardian Arboledo Maitrayense
+2255|Mob_Orc1|33|Espiritu Orco Maitreyense
+2256|Mob_Beholder|35|Alma Chantajista
+2257|Mob_Gargyle|35|Gargola Arboledo Escarcha
+2258|Mob_Orc1|35|Soldado Legendario Maitrey...
+2259|Mob_Wolf_09|35|Lobo Canino Willerseu
+2260|Mob_Dwarf2|34|Carpintero Jepito
+2261|Mob_gbln_71|35|Vil Perverso
+2262|Mob_Trol3|36|Destructor de Ruinas Antiguas
+2263|Mob_Harpy|36|Harpia Ilusionista Willerseu
+2264|Mob_Watm1|36|Luchador Sealakel Bosque E...
+2265|Mob_Nepen_01|36|Ortiga Willieoseu
+2266|Mob_Orc2|36|Sacerdote Maitreyense
+2267|Mob_Golem1|36|Dorafos
+2268|Mob_Harpy|36|Manurna
+2269|Mob_Orc2|37|Sirviente de Dios Maitreyense
+2270|Mob_Gargyle|37|Gargola Elaste
+2271|Mob_Golem1|37|Golem de Piedra Elaste
+2272|Mob_Dwarf3|36|Lugarteniente Turbako
+2273|Mob_Watm2|35|Avaro Reptil
+2274|Mob_Gargyle|38|Guardian de Donrrocoso
+2275|Mob_Pexie_06|38|Ezolob
+2276|Mob_Orc4|39|Cruel
+2277|Mob_Golem1|38|Donrrocoso
+2278|Mob_Orc4|39|Bashtark
+2279|Mob_Pexie_07|37|Pixie Bosque Eldain
+2280|Mob_gbln_52|38|Duende Vigilante EstacaCobre
+2281|Mob_gbln_53|38|Duende Lanzapiedras Estaca...
+2282|Mob_gbln_34|37|Jefe del Clan Moraishi
+2283|Mob_Watm2|39|Citador Sumatra Sealakel
+2284|Mob_Watm2|40|Chaman Sumatra Sealakel
+2285|Mob_gbln_55|38|Guerrero Duende Serraniquel
+2286|Mob_gbln_63|39|Tiramayal Duende Serraniquel
+2287|Mob_gbln_65|39|Saqueador Duende Serraniquel
+2288|Mob_demr1|37|Zunarshirr Desordenado
+2289|Mob_Arachne_06|37|Hinatiel
+2290|Mob_elwm1|40|Soldado Elfo de Clase Baja...
+2291|Mob_Boar_01|5|Gran Jabali del Bosque Rafaga
+2292|Mob_Fox_01|11|Zorro Escabroso
+2293|Mob_Wolf_01|11|Lobo de Oreja Pequena del ...
+2294|Mob_Wywern2|26|Bacaras
+2295|Mob_Watm2|26|Inositol
+2296|Mob_Orc4|26|Talratan
+2297|Mob_vimr1|27|Temple Avilross
+2298|Mob_humm1|25|Guillermo El Formal
+2299|Mob_huwm1|25|Julia Dillun
+2300|Mob_Leak|37|Shapiku
+2301|Mob_Leak|37|Narutul
+2302|Mob_vimr1|51|Jefe Turnid
+2303|TreasureBox_02|1|Saqueador Alientoscuro
+2304|TreasureBox_03|1|Caja de Hierbas Medicinale...
+2305|Mob_Toad_03|25|Viejo Wen del Agua
+2306|Mob_Bear_07|32|Hombre Voluminoso
+2307|Mob_Watm1|33|Picaro Kamal
+2308|Mob_Jagu_11|35|Leopardo Cazador Molen
+2309|Mob_demr1|38|Jefe Plata
+2310|Mob_Spdr_03|40|Shirop
+2311|Mob_Orc3|40|Bilum El Belico
+2312|Mob_Orc3|40|Gosros
+2313|Mob_Gargyle|42|Arbin El Misterioso
+2314|Mob_Beholder|39|Observador Hubble
+2315|Mob_gbln_74|42|Sacerdote Pero
+2316|Mob_Tatoram|43|Backshell de Hierro
+2317|Mob_gbln_65|44|El Grandioso Ladron Killmer
+2318|Mob_gbln_22|44|Bambam Raudo
+2319|Mob_gbln_75|45|Daebu
+2320|Mob_Dwarf2|45|Amo Wesler
+2321|Mob_Dwarf4|46|General Kimri
+2322|Mob_Mare_01|47|Corredor Nocturno
+2323|Mob_Orc2|50|Hechicero Wooser
+2324|Mob_demf1|50|Tigre Borracho
+2325|Mob_demr1|50|Tigre Intrepido
+2326|Mob_dewf1|51|Tigre Frenesi
+2327|Mob_Rend_07|52|Antebrazo de Acero
+2328|Mob_Golem1|52|Roca Ardiente
+2329|Mob_Wyvern|53|Ulkima
+2330|Mob_dewr1|53|Gudalpa
+2331|Mob_zomb_13|29|Depone
+2332|Mob_HellTooth3|33|Tanatoss
+2333|Mob_Boar_02|34|Puerco Cuernudo
+2334|Mob_Wolf_10|35|Hijo de Penrid
+2335|Mob_Spdr_09|38|Veneno
+2336|Mob_Succubus|39|Sabrina
+2337|Mob_Ghost|40|Sacerdote Caos
+2338|Mob_Homun1|40|Tormento
+2339|Mob_Golem1|40|Jagrid
+2340|Mob_Watm2|41|Kunta
+2341|Mob_Witch_08|49|Kutiss
+2342|Mob_Wyvern|53|Altius
+2343|Mob_Harpy|49|Buffy
+2344|Mob_Harpy|50|Ripley
+2345|Mob_Tatoram|51|Descargadero
+2346|Mob_Tatoram|50|Gloton
+2347|Mob_Hydra|53|Amo del Rio Witard
+2348|Mob_humf1|51|Gaheris
+2349|Mob_elwm1|51|Ginevia
+2350|Mob_humf1|51|Garess
+2351|Mob_elwr1|51|Ladron Zann Fantorn
+2352|Mob_Guard04|49|Chica Robin Hood
+2353|Mob_Viper_08|50|Medusa
+2354|Mob_Beholder_01|50|Agua Azul
+2355|Mob_IronGolem1|53|Rey Gayner
+2356|Mob_Kobolt3_w01|50|Highnon
+2357|Mob_Witch_04|35|Inquisidor Ensagrentado
+2367|Mob_gbln_31|26|Persecutor Duende Pica Pla...
+2368|Mob_Grudge_05|28|Alma Triste Keuraijen
+2369|Mob_gbln_52|30|Espiritu Duende Pica Plateada
+2370|Mob_gbln_52|30|Espiritu Duende Pica Plateada
+2371|TreasureBox_03|1|??? ??
+2372|Mob_Ape_01|0|?? ???2372
+2373|Mob_Ape_01|0|?? ???2373
+2374|Mob_Ape_01|0|?? ???2374
+2375|Mob_Ape_01|0|?? ???2375
+2376|Mob_Ape_01|0|?? ???2376
+2377|Mob_Ape_01|0|?? ???2377
+2378|Mob_Ape_01|0|?? ???2378
+2379|Mob_Ape_01|0|?? ???2379
+2380|Mob_Ape_01|0|?? ???2380
+2381|Mob_Ape_01|0|?? ???2381
+2382|Mob_DIKE_L|63|Descendiente de la Diosa d...
+2383|Mob_DIKE_F|63|Descendiente de la Diosa d...
+2384|TreasureBox_02|1|Caja Secreta
+2385|TreasureBox_02|1|Caja Secreta
+2386|TreasureBox_02|1|Caja Secreta
+2387|TreasureBox_02|1|Caja Secreta
+2388|TreasureBox_02|1|Caja Secreta
+2389|TreasureBox_02|1|Caja Secreta
+2390|TreasureBox_02|1|Caja Secreta
+2391|TreasureBox_02|1|Caja Secreta
+2392|TreasureBox_02|1|Caja Secreta
+2393|Mob_humf2|60|Guardian Real de la Diosa ...
+2394|Mob_elwm2|52|Guardian de la Diosa de la...
+2395|Mob_Firedragon_02|60|Guardian Real de la Diosa ...
+2396|Mob_viwm2|52|Guardian de la Diosa de la...
+2397|TreasureBox_03|1|???? ??
+2398|TreasureBox_03|1|???? ??
+2399|TreasureBox_03|1|???? ??
+2400|Mob_Ape_01|0|?? ???2400
+2401|Mob_Ape_01|0|?? ???2401
+2402|Mob_Ape_01|0|?? ???2402
+2403|Mob_ThiefHman_01|60|Capitan Explorador del Olvido
+2404|Mob_ThiefEgirl_01|59|Explorador del Olvido
+2405|Mob_ThiefHgirl_01|59|Luchador Explorador del Ol...
+2406|Mob_ThiefEman_01|59|Guerrero Explorador del Ol...
+2407|Mob_Pirate_02|60|Bando Blanco del Olvido
+2408|Mob_Pirate_03|60|Bando Negro del Olvido
+2409|Mob_Thief_EF01|60|Guardianes del Olvido
+2410|Mob_Thief_EM01|60|Guerrero Guardian del Olvido
+2411|Mob_Thief_HF01|60|Luchador Guardian del Olvido
+2412|Mob_Thief_HM01|62|Capitan Guardian del Olvido
+2413|Mob_Pirate_01|61|Capitan Laim Carui
+2414|Mob_Pilate3|62|Enano Maldito Clavi
+2415|Mob_Pilate4|63|Porci Cabeza Rapada
+2416|Mob_Pilate5|63|Senor Vei
+2417|Mob_scorp_03|63|Forni Peli-Azul
+2418|TreasureBox_02|1|Cofre del Tesoro del Deseo
+2419|TreasureBox_03|1|Cofre del Tesoro de la Gan...
+2420|Mob_ThiefEgirl_01|59|Exploradores del Olvido
+2421|Mob_Thief_EM01|60|Guerrero Guardian del Olvido
+2422|Mob_Pirate_02|60|Bando Blanco del Olvido
+2423|Mob_Ape_01|0|?? ???2375
+2424|Mob_Ape_01|0|?? ???2375
+2425|Mob_Ape_01|0|?? ???2375
+2426|Mob_Ape_01|0|?? ???2375
+2427|Mob_Ape_01|0|?? ???2375
+2428|Mob_Ape_01|0|?? ???2375
+2429|Mob_Ape_01|0|?? ???2375
+2430|Mob_Ape_01|0|?? ???2375
+2431|Mob_erial_01|63|???? ???
+2432|Mob_erial_01|63|???? ???
+2433|Mob_erial_01|63|???? ???
+2434|Mob_erial_01|18|???? ???
+2435|Mob_erial_01|18|???? ???
+2436|Mob_erial_01|33|???? ???
+2437|Mob_erial_01|33|???? ???
+2438|TreasureBox_02|1|??? ??
+2439|TreasureBox_02|1|?? ??
+2440|Mob_Ape_01|0|?? ???2389
+2441|Mob_Ape_01|0|?? ???2390
+2442|Mob_Ape_01|0|?? ???2391
+2443|Mob_Ape_01|0|?? ???2392
+2444|Mob_Ape_01|0|?? ???2393
+2445|Mob_Ape_01|0|?? ???2394
+2446|Mob_Ape_01|0|?? ???2395
+2447|Mob_Ape_01|0|?? ???2396
+2448|Mob_Ape_01|0|?? ???2397
+2449|Mob_Ape_01|0|?? ???2398
+2450|Mob_Ape_01|0|?? ???2389
+2451|Mob_Ape_01|0|?? ???2390
+2452|Mob_Ape_01|0|?? ???2391
+2453|Mob_Ape_01|0|?? ???2392
+2454|Mob_Ape_01|0|?? ???2393
+2455|Mob_Ape_01|0|?? ???2394
+2456|Mob_Ape_01|0|?? ???2395
+2457|Mob_Ape_01|0|?? ???2396
+2458|Mob_Ape_01|0|?? ???2397
+2459|Mob_Ape_01|0|?? ???2398
+2460|Mob_Arachne_03|59|Arcangel de Sacra
+2461|Mob_matew_02|59|Principado de Sacra
+2462|Mob_astaroth_01|61|Gobernante de Sacra
+2463|Mob_Rashiel|61|Trono de Sacra
+2464|Mob_erial_02|63|Eternael
+2465|Mob_Gargatel_Black|63|Huistaton
+2466|Mob_Gargatel_Basic|63|Gargadel
+2467|Mob_Gargatel_White|63|Luhiel
+2468|Mob_Kokabiel|61|Guardia Real de Sacra
+2469|Mob_Cassiel_1st|64|Dios Exiel
+2470|Mob_Arachne_09|64|Dios Exiel
+2471|Mob_Cassiel_1st|64|Dios Exiel
+2472|Mob_Arachne_09|66|Dios Exiel
+2473|Mob_Arachne_09|64|Dios Exiel
+2474|Mob_Ape_01|0|?? ???2474
+2475|Mob_Ape_01|0|?? ???2475
+2476|Mob_Ape_01|0|?? ???2476
+2477|Mob_Ape_01|0|?? ???2477
+2478|Mob_Ape_01|0|?? ???2478
+2479|Mob_Ape_01|0|?? ???2479
+2480|Mob_Ape_01|0|?? ???2480
+2481|Mob_Ape_01|0|?? ???2481
+2482|Mob_Ape_01|0|?? ???2482
+2483|Mob_Ape_01|0|?? ???2483
+2484|Mob_Ape_01|0|?? ???2484
+2485|Mob_Ape_01|0|?? ???2485
+2486|Mob_Ape_01|0|?? ???2486
+2487|Mob_Ape_01|0|?? ???2487
+2488|Mob_Ape_01|0|?? ???2488
+2489|Mob_Ape_01|0|?? ???2489
+2490|Mob_Ape_01|0|?? ???2490
+2491|Mob_Ape_01|63|?? ???2489
+2492|Mob_Ape_01|63|?? ???2490
+2493|Mob_Ape_01|0|?? ???2493
+2494|Mob_Ape_01|46|?????
+2495|Mob_Ape_01|0|?? ???2495
+2496|Mob_Ape_01|0|?? ???2496
+2497|Mob_Ape_01|0|?? ???2497
+2498|Mob_Ape_01|0|?? ???2498
+2499|Mob_Ape_01|0|?? ???2499
+2500|TeddyBear_Pink|0|Gran Urso Rosa
+2501|Mob_Ape_01|0|?? ???2501
+2502|Mob_Ape_01|0|?? ???2502
+2503|Mob_Ape_01|0|?? ???2503
+2504|Mob_Ape_01|0|?? ???2504
+2505|Mob_Ape_01|0|?? ???2505
+2506|Mob_Ape_01|0|?? ???2506
+2507|Mob_Ape_01|0|?? ???2507
+2508|Mob_Ape_01|0|?? ???2508
+2509|Mob_Ape_01|0|?? ???2509
+2510|Mob_Wolf_06|60|Lobo Gris Sangriento
+2511|Mob_Bear_06|60|Oso Pardo Ensangrentado
+2512|Mob_Boar_04|60|Jabali Loco Ensangrentado
+2513|Mob_Wolf_10|64|Lobo Ensangrentado
+2514|Mob_humf|61|Guerrero Humano Infectado
+2515|Mob_elmm|61|Mago Elfo Infectado
+2516|mob_humf|62|Caballero Humano Infectado
+2517|mob_elmr|62|Cazador Elfo Infectado
+2518|mob_huwm|63|Sacerdote Humano Infectado
+2519|mob_elwr|64|Arquero Elfo Infectado
+2520|mob_humf_cap|63|Berserker Humano Infectado
+2521|mob_elmm_cap|64|Hechicero Elfo Infectado
+2522|Mob_Pret_01|65|Neo Girgo Caido
+2523|Mob_Kobolt_01|62|Minero Kobold Serraniquel
+2524|Mob_Kobolt_02|62|Guardia Kobold Serraniquel
+2525|Mob_Kobolt_03|63|Campeon Kobold Serraniquel
+2526|Mob_Kobolt1_w01|62|Obrero Kobold Serraniquel
+2527|Mob_Kobolt2_w01|62|Soldado Kobold Serraniquel
+2528|Mob_Kobolt3_w01|63|Jefe Kobold Serraniquel
+2529|Mob_Kobolt3_01|64|Tormardon
+2530|Mob_Gnome|65|Zantman Malicioso
+2531|Mob_Pirate01_02|67|Capitan Stadler
+2532|Mob_ThiefHman_01|65|Soldado Asaltante Playablanca
+2533|Mob_ThiefEman_01|65|Saqueador Playablanca
+2534|Mob_ThiefHgirl_01|65|Indagador Playablanca
+2535|Mob_ThiefEgirl_01|65|Masacrador Playablanca
+2536|Mob_Pirate_02|64|Obrero Playablanca
+2537|Mob_Pirate_03|66|Marinero Playablanca
+2538|Mob_Pilate3|67|Jefe Oficial Nigel
+2539|Mob_Pilate4|67|Tonto Norman
+2540|Mob_Pilate5|67|Gordo Denis
+2541|Mob_scorp_03|67|Chock Virago
+2542|Mob_Thief_EF01|64|Soldado Playablanca
+2543|Mob_Thief_EM01|64|Soldado Elfo Playablanca
+2544|Mob_Thief_HF01|64|Ayudante Playablanca
+2545|Mob_Thief_HM01|65|Comandante Playablanca
+2546|Mob_Inst_05|65|Volcanico Playablanca
+2547|Mob_Inst_11|65|Volcanico Albino Playablanca
+2548|Mob_Inst_17|65|Volcanico Cruel Playablanca
+2549|Mob_scorp_01|66|Escorpion Sangre Fria
+2550|Mob_scorp_02|66|Escorpion acido Exterminador
+2551|Mob_scorp_03|66|Escorpion Escarcha Mortal
+2552|Mob_Watm1|65|Guerrero Sealakel Infectado
+2553|Mob_Watm2|64|Chaman Sealakel Infectado
+2554|Mob_Watm3|65|Campeon Sealakel Infectado
+2555|Mob_Watm3_01|67|Prometido de Betty
+2556|Mob_Watm2_01|68|Codiciosa Betty
+2557|Mob_Wolf_06|67|Lobo Gris Sangriento
+2558|Mob_Bear_06|68|Oso Pardo Ensangrentado
+2559|Mob_Boar_04|66|Jabali Loco Ensangrentado
+2560|Mob_HellTooth1|68|Guardia Canino Urbus
+2561|Mob_HellTooth2|68|Obrero Canino Urbus
+2562|Mob_HellTooth3|68|Guerrero Canino Urbus
+2563|Mob_HellTooth1_1|69|Berserker Canino Urbus
+2564|Mob_HellTooth2_1|69|Saqueador Canino Urbus
+2565|Mob_HellTooth2_2|69|Asesino Canino Urbus
+2566|Mob_Firedragon_02|69|Jefe Canino Urbus
+2567|Mob_HellTooth3_02|70|Quas-Qanti
+2568|Mob_Golem2|68|Golem Infectado
+2569|Mob_Forima1|71|Guerrero Urbus
+2570|Mob_Forima2|72|Campeon Urbus
+2571|Mob_Forima3|70|Cazador Urbus
+2572|Mob_Forima4|72|Basilis
+2573|Mob_Apis_Knight|68|Obrero Servus
+2574|Mob_Apis_Archer|68|Arquero Servus
+2575|Mob_Apis_Pawn|68|Campeon Servus
+2576|Mob_Apis_Pawn|69|Guerrero Servus
+2577|Mob_Apis_Queen|70|Reina Amaicen
+2578|Mob_Apis_Knight|68|Dama Servus
+2579|Mob_Ghost|68|Fantasma Crowlis
+2580|Mob_Leak|68|Demonio Canibal Crowlis
+2581|Mob_Zomb_01|68|Zombie Crowlis
+2582|Mob_Zomb_02|68|Zombie Fantasmal Crowlis
+2583|Mob_Zomb_03|68|Cadaver Crowlis
+2584|Mob_Zomb_04|69|Criminal Crowlis
+2585|Mob_Zomb_05|69|Zombie Toxico Crowlis
+2586|Mob_zomb_09|68|Cadaver Crowlis
+2587|Mob_zomb_13|69|Campeon Zombie Crowlis
+2588|Mob_Ghost_01|69|Espiritu Crowlis
+2589|Mob_Ape_01|0|?? ???2578
+2590|Mob_Inst_04|68|Volcanico Ferreo Duiminas
+2591|Mob_Inst_06|68|Volcanico Toxico Duiminas
+2592|Mob_Inst_07|68|Volcanico Punzante Duiminas
+2593|Mob_Inst_10|68|Volcanico Titanio Duiminas
+2594|Mob_Inst_14|69|Volcanico Duiminas
+2595|Mob_Inst_05|69|Volcanico Albino Duiminas
+2596|Mob_Inst_11|69|Volcanico Cruel Duiminas
+2597|Mob_Inst_17|69|Volcanico Cornum Duiminas
+2598|Mob_zomb_10|69|Volcanico Zombie Rebelde D...
+2599|Mob_zomb_11|69|Volcanico Zombie Guerrero ...
+2600|Mob_Undead5_01|72|Desire
+2601|Mob_Trol1|68|Duendon Guerrero Miedoscuro
+2602|Mob_Trol2|68|Duendon Miedoscuro
+2603|Mob_Trol3|69|Jefe Duendon Miedoscuro
+2604|Mob_Trol2_02|69|Duendon Berserker Miedoscuro
+2605|Mob_Trol3_02|70|Kudan
+2606|TreasureBox_03|68|Caja de Desire
+2607|Mob_Thief_HM02|66|General Espadero Playablanca
+2608|Mob_Thief_HM03|66|Capitan Asaltante Playablanca
+2609|Mob_Thief_HM04|66|Lider Indagador Playablanca
+2610|Mob_Pilate6_2|68|Virago Amil
+2611|Mob_Ape_01|0|?? ???2611
+2612|Mob_Watm1_01|63|Sealakel Infectado
+2613|Mob_Forima1|71|Explorador Urbus
+2614|Mob_Forima4|73|Princesa Morien
+2615|Mob_Forima4|73|Princesa Viya
+2616|Mob_Forima4|73|Princesa Pereira
+2617|Mob_Apis_Knight|73|Secuaz de Desire
+2618|Mob_Apis_Archer|73|Consejero Makelele
+2619|Mob_HellTooth2_2|69|Jardinero Canino Urbus
+2620|Mob_Ape_01|0|?? ???2620
+2621|Mob_Ape_01|0|?? ???2621
+2622|Mob_Ape_01|0|?? ???2622
+2623|Mob_Ape_01|0|?? ???2623
+2624|Mob_Ape_01|0|?? ???2624
+2625|Mob_Ape_01|0|?? ???2625
+2626|Mob_Ape_01|0|?? ???2626
+2627|Mob_Ape_01|0|?? ???2627
+2628|Mob_Ape_01|0|?? ???2628
+2629|Mob_Ape_01|0|?? ???2629
+2630|Mob_Ape_01|0|?? ???2630
+2631|Mob_Ape_01|0|?? ???2631
+2632|Mob_Ape_01|0|?? ???2632
+2633|Mob_Ape_01|0|?? ???2633
+2634|Mob_Ape_01|0|?? ???2634
+2635|Mob_Ape_01|0|?? ???2635
+2636|Mob_Ape_01|0|?? ???2636
+2637|Mob_Ape_01|0|?? ???2637
+2638|Mob_Ape_01|0|?? ???2638
+2639|Mob_Ape_01|0|?? ???2639
+2640|Mob_Wolf_02|60|Lobezno Parca Palaion
+2641|Mob_Jagu_07|61|Leopardo onix Palaion
+2642|Mob_Bear_03|61|Oso Gigantesco Palaion
+2643|Mob_Kobolt3_01|62|Jefe Orr
+2644|Mob_Kobolt1_w01|62|Minero Kobold Serraniquel
+2645|Mob_Kobolt2_w01|63|Campeon Kobold Serraniquel
+2646|Mob_Kobolt2_w01|62|Herrero Kobold Serraniquel
+2647|Mob_Kobolt3_w01|63|Guardia Kobold Serraniquel
+2648|Mob_Fox_w01|63|Zorro Inmenso Serraniquel
+2649|Mob_Bull_04|63|Toro de Batalla Serraniquel
+2650|Mob_Kobolt3_w01|64|Domador Kobold Serraniquel
+2651|Mob_Harpy|64|Harpia Ladrona
+2652|Mob_Ape_01|0|?? ???2652
+2653|Mob_Orc1|63|Explorador Llanura Rubi
+2654|Mob_Orc3|64|Arquero Llanura Rubi
+2655|Mob_Orc4|64|Gladiador Llanura Rubi
+2656|Mob_astaroth_01|65|Verdugo Llanura Rubi
+2657|Mob_Trol2_02|65|Duendon Esclavo Llanura Rubi
+2658|Mob_Orc2|66|Chaman Llanura Rubi
+2659|Mob_Orc4_1|66|Comandante Llanura Rubi
+2660|Mob_Orc4_1|67|Lider de Clan Gosmos
+2661|Mob_Ape_01|0|?? ???2661
+2662|Mob_Rend_01|64|Lander Puno Ferreo
+2663|Mob_Rend_03|64|Lander Acero Fatal
+2664|Mob_Rend_04|65|Lander Acero Cruel
+2665|Mob_Rend_07|65|Lander Gigantesco de Ruinas
+2666|Mob_Ape_01|0|?? ???2666
+2667|Mob_croc1_01|65|Cocodrilo del Pantano
+2668|Mob_croc2_01|66|Croc Destructor del Pantano
+2669|Mob_croc3_01|66|Croc Exterminador del Pantano
+2670|Mob_Boar_04|65|Jabali Cuernudo Infectado
+2671|Mob_Bear_06|65|Oso Garrudo Infectado
+2672|Mob_Croc02|66|Jangarko
+2673|Mob_Apis_Pawn|65|Recluta Servus
+2674|Mob_Apis_Archer|65|Francotirador Servus
+2675|Mob_Apis_Pawn|66|Soldado de elite Servus
+2676|Mob_Apis_Knight|66|Guardia Real Servus
+2677|Mob_Apis_Queen2|67|Reina Banus
+2678|Mob_Ape_01|0|?? ???2678
+2679|Mob_Ape_01|0|?? ???2679
+2680|Mob_Watm3_01|63|Vigilante Sealakel Palaion
+2681|Mob_Watm1|63|Buscador Sealakel Palaion
+2682|Mob_Watm2_01|63|Mago Sealakel Palaion
+2683|Mob_Watm3|64|Guardia Sealakel Palaion
+2684|Mob_Watm1_01|64|Capitan Sealakel Palaion
+2685|Mob_Ape_01|0|?? ???2685
+2686|Mob_chick01|67|Gallus Emplumado
+2687|Mob_NewYearCow_02|68|Gaur Canibal Cuerno de Acero
+2688|Mob_Elk_03|67|Antilope Cuerno Violento
+2689|Mob_Elk_06|67|Antilope Neblina Espantoso
+2690|Mob_Bull_02|68|Toro onix Escarchado
+2691|Mob_Ape_01|0|?? ???2691
+2692|Mob_Inst_14|69|Larva Gigantesca Venenosa
+2693|Mob_Inst_04|70|Larva Garruda Impenetrable
+2694|Mob_Inst_06|70|Larva Garruda Espadista
+2695|Mob_Spdr_03|71|Arana Depredadora
+2696|Mob_Ape_01|0|?? ???2696
+2697|Mob_gbln_21|68|Duende Asesino Palaion
+2698|Mob_gbln_22|68|Duende Soldado Palaion
+2699|Mob_gbln_23|68|Duende Cazador Furtivo Pal...
+2700|Mob_Trol3|69|Duende Anciano Palaion
+2701|Mob_gbln_25|69|Duende Berserker Palaion
+2702|Mob_Ape_01|0|?? ???2702
+2703|Mob_Apis_Pawn|68|Vigilante Bosque Negro
+2704|Mob_Apis_Pawn|69|Lancero Bosque Negro
+2705|Mob_Apis_Archer|69|Francotirador Bosque Negro
+2706|Mob_Apis_Knight|70|Gladiador Bosque Negro
+2707|Mob_Forima4_03|70|Cartou
+2708|Mob_Ghost|69|Espectro Duiminas de Alto ...
+2709|Mob_Undead7_01|68|Guardia oseo Abarona
+2710|Mob_Undead7_03|68|Luchador oseo Abarona
+2711|Mob_Undead2_01|69|Hechicero oseo Abarona
+2712|Mob_Undead1_03|69|Caballero oseo Abarona
+2713|Mob_Undead2_01|70|Jefe Sacerdote Aquitaine
+2714|Mob_zomb_12|68|Granjero Alzado
+2715|Mob_Grudge_01|68|Campesino Alzado
+2716|Mob_Zomb_02|69|Campesino Alzado
+2717|Mob_zomb_09|69|Cadaver de Pus Hambriento
+2718|Mob_Zomb_04|70|Cadaver Quemado
+2719|Mob_undead2_02|70|Gehart de Magia Negra
+2720|Mob_Gargyle2|69|Gargola Guardian de Labora...
+2721|Mob_Homun1|69|Mutacion Cruel
+2722|Mob_Leak|69|Abominacion Mutante
+2723|Mob_Golem1|70|Golem Esclavo de Tanuvie
+2724|Mob_undead2_02|70|Espectro Poderoso de Mago ...
+2725|Mob_Ape_01|0|?? ???2724
+2726|mob_vimr|70|Victima Vail
+2727|mob_demf|70|Victima Comemuerto
+2728|Mob_Undead2_01|71|Espectro Debil de Mago Brujo
+2729|mob_vimm|71|Espectro de Mago Brujo
+2730|Mob_Undead3_01|72|Guardian Muerto Viviente
+2731|Mob_Ifrit|72|Diablo Bafometo
+2732|Mob_Arcane|72|Tanuvie Dwight
+2733|Mob_HellTooth1_1|71|Esclavo Canino Caput
+2734|Mob_HellTooth2_1|71|Esclavo Cazador Caput
+2735|Mob_HellTooth2_2|72|Esclavo Inspector Caput
+2736|Mob_HellTooth3_02|72|Esclavo Comandante Caput
+2737|Mob_Ape_01|0|?? ???2736
+2738|Mob_Forima1|70|Vanguardia Caput
+2739|Mob_Forima2|70|Explorador Caput
+2740|Mob_Forima3|71|Arquero de elite Caput
+2741|Mob_Firedragon_02|71|Campeon Esclavo Caput
+2742|Mob_Forima1|71|Soldado Asaltante Caput
+2743|Mob_Forima3|71|Arquero Magico Caput
+2744|Mob_Forima1|72|Espadista de elite Caput
+2745|Mob_Forima2|72|Guardia Real Caput
+2746|Mob_Forima4_03|73|Princesa Granada
+2747|Mob_Forima4_03|73|Princesa Justina
+2748|Mob_Forima4_03|73|Princesa erebo
+2749|Mob_Ape_01|0|?? ???2749
+2750|Mob_Wolf_02|68|Espectro de Lobezno Vagabundo
+2751|Mob_Ape_01|0|?? ???2751
+2752|Mob_Ape_01|0|?? ???2752
+2753|Mob_Ape_01|0|?? ???2753
+2754|Mob_Ape_01|0|?? ???2754
+2755|Mob_Ape_01|0|?? ???2755
+2756|Mob_Ape_01|0|?? ???2756
+2757|Mob_Ape_01|0|?? ???2757
+2758|Mob_Ape_01|0|?? ???2758
+2759|Mob_Ape_01|0|?? ???2759
+2760|Mob_Ape_01|0|?? ???2760
+2761|Mob_Ape_01|0|?? ???2761
+2762|Mob_Ape_01|0|?? ???2762
+2763|Mob_Ape_01|0|?? ???2763
+2764|Mob_Ape_01|0|?? ???2764
+2765|Mob_Ape_01|0|?? ???2765
+2766|Mob_Ape_01|0|?? ???2766
+2767|Mob_Ape_01|0|?? ???2767
+2768|Mob_Ape_01|0|?? ???2768
+2769|Mob_Ape_01|0|?? ???2769
+2770|Mob_Ape_01|0|?? ???2770
+2771|Mob_Ape_01|0|?? ???2771
+2772|Mob_Ape_01|0|?? ???2772
+2773|Mob_Ape_01|0|?? ???2773
+2774|Mob_Ape_01|0|?? ???2774
+2775|Mob_Ape_01|0|?? ???2775
+2776|Mob_Ape_01|0|?? ???2776
+2777|Mob_Ape_01|0|?? ???2777
+2778|Mob_Ape_01|0|?? ???2778
+2779|Mob_Ape_01|0|?? ???2779
+2780|Mob_Harpy|69|Guardian Apacible
+2781|Mob_Pixie_08|69|Guardian Cefiro
+2782|Mob_Succubus_06|70|Guardian de Rafaga
+2783|Mob_croc2_02|70|Guardian Torbellino
+2784|Mob_Naiad2|71|Guardian Tornado
+2785|Mob_Arashilon|67|Ales
+2786|Mob_Ape_01|0|?? ???2786
+2787|Mob_Ape_01|0|?? ???2787
+2788|Mob_Ape_01|0|?? ???2788
+2789|Mob_Harpy|69|Guardian Apacible
+2790|Mob_Pixie_08|69|Guardian Cefiro
+2791|Mob_Succubus_06|70|Guardian de Rafaga
+2792|Mob_croc2_02|70|Guardian Torbellino
+2793|Mob_Naiad2|71|Guardian Tornado
+2794|Mob_Ape_01|0|?? ???2794
+2795|Mob_Ape_01|0|?? ???2795
+2796|Mob_Ape_01|0|?? ???2796
+2797|Mob_Ape_01|0|?? ???2797
+2798|Mob_Hatch_01|69|Guardian Sereno
+2799|Mob_Beholder_01|69|Guardian Chubasco
+2800|Mob_Baslk_02|70|Guardian de Rapidez
+2801|Mob_Werewolf_01|70|Guardian de Lago
+2802|Mob_Arcane2|71|Guardian de Pantano
+2803|Mob_Winterer|67|Secreta
+2804|Mob_Ape_01|0|?? ???2804
+2805|Mob_Ape_01|0|?? ???2805
+2806|Mob_Ape_01|0|?? ???2806
+2807|Mob_Hatch_01|69|Guardian Sereno
+2808|Mob_Beholder_01|69|Guardian Chubasco
+2809|Mob_Baslk_02|70|Guardian de Rapidez
+2810|Mob_Werewolf_01|70|Guardian de Lago
+2811|Mob_Arcane2|71|Guardian de Pantano
+2812|Mob_Ape_01|0|?? ???2812
+2813|Mob_Ape_01|0|?? ???2813
+2814|Mob_Ape_01|0|?? ???2814
+2815|Mob_Ape_01|0|?? ???2815
+2816|Mob_Gnome|69|Guardian de Arena
+2817|Mob_Rend_04|69|Guardian de Gravilla
+2818|Mob_Salamd02|70|Guardian de Roca
+2819|Mob_Hydra2|70|Guardian de Granito
+2820|Mob_Demonic|71|Guardian de Metal
+2821|Mob_Bawii|67|Dentatus
+2822|Mob_Ape_01|0|?? ???2822
+2823|Mob_Ape_01|0|?? ???2823
+2824|Mob_Ape_01|0|?? ???2824
+2825|Mob_Gnome|69|Guardian de Arena
+2826|Mob_Rend_04|69|Guardian de Gravilla
+2827|Mob_Salamd02|70|Guardian de Roca
+2828|Mob_Hydra2|70|Guardian de Granito
+2829|Mob_Demonic|71|Guardian de Metal
+2830|Mob_Ape_01|0|?? ???2830
+2831|Mob_Ape_01|0|?? ???2831
+2832|Mob_Ape_01|0|?? ???2832
+2833|Mob_Ape_01|0|?? ???2833
+2834|Mob_veloc_02|69|Guardian de Chispa
+2835|Mob_viper|69|Guardian de Llama
+2836|Mob_ifrit2|70|Guardia Canicula
+2837|Mob_Destroyer|70|Guardian de Fuego
+2838|Mob_Phoenx|71|Guardian Volcanico
+2839|Mob_Daksha|67|Lumen
+2840|Mob_Ape_01|0|?? ???2840
+2841|Mob_Ape_01|0|?? ???2841
+2842|Mob_Ape_01|0|?? ???2842
+2843|Mob_veloc_02|69|Guardian de Chispa
+2844|Mob_viper|69|Guardian de Llama
+2845|Mob_ifrit2|70|Guardia Canicula
+2846|Mob_Destroyer|70|Guardian de Fuego
+2847|Mob_Phoenx|71|Guardian Volcanico
+2848|Mob_Ape_01|0|?? ???2848
+2849|Mob_Ape_01|0|?? ???2849
+2850|Mob_Ape_01|0|?? ???2850
+2851|Mob_Ape_01|0|?? ???2851
+2852|GuardStone_N|69|Reliquia Renovatio
+2853|GuardStone_N|69|Reliquia Cruor
+2854|GuardStone_N|69|Reliquia animus
+2855|Mob_Ape_01|0|?? ???2855
+2856|GuardStone_L|69|Idus Renovatio
+2857|GuardStone_L|69|Idus Cruor
+2858|GuardStone_L|69|Idus animus
+2859|Mob_Ape_01|0|?? ???2859
+2860|GuardStone_F|69|Altar Renovatio
+2861|GuardStone_F|69|Altar Cruor
+2862|GuardStone_F|69|Altar animus
+2863|Mob_Ape_01|0|?? ???2863
+2864|Mob_Ape_01|0|?? ???2864
+2865|Mob_Ape_01|0|?? ???2865
+2866|Mob_Ape_01|0|?? ???2866
+2867|Mob_Ape_01|0|?? ???2867
+2868|Mob_Ape_01|0|?? ???2868
+2869|Mob_Ape_01|0|?? ???2869
+2870|Mob_Ape_01|0|?? ???2870
+2871|Mob_Ape_01|0|?? ???2871
+2872|Mob_Ape_01|0|?? ???2872
+2873|Mob_Ape_01|0|?? ???2873
+2874|Mob_Ape_01|0|?? ???2874
+2875|GuardStone_N_Fire|60|Polo de Reliquia Llameante
+2876|GuardStone_N_Water|60|Polo de Reliquia Acuatica
+2877|GuardStone_N_Storm|60|Polo de Reliquia de Brisa
+2878|GuardStone_N_Earth|60|Polo de Reliquia de Gaia
+2879|GuardStone_L_Fire|70|Polo de Idus Llameante
+2880|GuardStone_L_Water|70|Polo de Idus Acuatico
+2881|GuardStone_L_Storm|70|Polo de Idus de Brisa
+2882|GuardStone_L_Earth|70|Polo de Idus de Gaia
+2883|GuardStone_F_Fire|70|Polo de Altar Llameante
+2884|GuardStone_F_Water|70|Polo de Altar Acuatico
+2885|GuardStone_F_Storm|70|Polo de Altar de Brisa
+2886|GuardStone_F_Earth|70|Polo de Altar de Gaia
+2887|Mob_Ape_01|0|?? ???2887
+2888|Mob_Ape_01|0|?? ???2888
+2889|Mob_astaroth_01|64|Guardian de Reliquia
+2890|Mob_Nig_001|66|Guardian de Idus
+2891|Mob_Armsm_005|66|Guardian de Altar
+2892|Mob_Ape_01|0|?? ???2892
+2893|Mob_Ape_01|0|?? ???2893
+2894|Mob_Ape_01|0|?? ???2894
+2895|Mob_Ape_01|0|?? ???2895
+2896|Mob_Golem11|62|Golem de Viento
+2897|Mob_Golem8|62|Golem de Tierra
+2898|Mob_Golem9|62|Golem de Agua
+2899|Mob_Golem10|62|Golem de Fuego
+2900|Mob_Ape_01|0|?? ???2900
+2901|Mob_Ape_01|0|?? ???2901
+2902|Mob_Ape_01|0|?? ???2902
+2903|Mob_Ape_01|0|?? ???2903
+2904|Mob_Ape_01|0|?? ???2904
+2905|Mob_Ape_01|0|?? ???2905
+2906|Mob_Ape_01|0|?? ???2906
+2907|Mob_Ape_01|0|?? ???2907
+2908|Mob_Ape_01|0|?? ???2908
+2909|Mob_Ape_01|0|?? ???2909
+2910|Mob_Ape_01|0|?? ???2910
+2911|Mob_Ape_01|0|?? ???2911
+2912|Mob_Ape_01|0|?? ???2912
+2913|Mob_Ape_01|0|?? ???2913
+2914|Mob_Ape_01|0|?? ???2914
+2915|Mob_Ape_01|0|?? ???2915
+2916|Mob_Ape_01|0|?? ???2916
+2917|Mob_Ape_01|0|?? ???2917
+2918|Mob_Ape_01|0|?? ???2918
+2919|Mob_Ape_01|0|?? ???2919
+2920|Mob_Ape_01|0|?? ???2920
+2921|Mob_Ape_01|0|?? ???2921
+2922|Mob_Ape_01|0|?? ???2922
+2923|mob_humf_hero|79|Dian Kento
+2924|mob_demf_hero|79|Idun Valdru
+2925|Mob_Ape_01|0|?? ???2925
+2926|Mob_Ape_01|0|?? ???2926
+2927|Mob_Ape_01|0|?? ???2927
+2928|Mob_Ape_01|0|?? ???2928
+2929|Mob_Ape_01|0|?? ???2929
+2930|Mob_Daksha|73|?? ? ?? ??
+2931|Mob_Bawii|73|?? ? ?? ????
+2932|Mob_Winterer|73|???? ????
+2933|Mob_veloc_02|73|??? ?? ???
+2934|Mob_Ape_01|0|?? ???2934
+2935|Mob_Ape_01|0|?? ???2935
+2936|Mob_Ape_01|0|?? ???2936
+2937|Mob_Ape_01|0|?? ???2937
+2938|Mob_Ape_01|0|?? ???2938
+2939|Mob_Apis_Pawn|72|Obrero Servus
+2940|Mob_Apis_Archer|72|Arquero Servus
+2941|Mob_Apis_Knight|72|Guerrero Servus
+2942|Mob_Apis_Queen|73|Guardian Servus
+2943|Mob_Apis_Pawn_02|73|Soldado de elite Servus
+2944|Mob_Apis_Archer_02|73|Arquero de elite Servus
+2945|Mob_APis_knight_02|73|Guerrero de elite Servus
+2946|Mob_Apis_Queen2|74|Princesa Floria
+2947|m_dab7_06_a01|74|Comandante Servus
+2948|m_dab7_07_a01|74|Entrenador Servus
+2949|m_dab7_08_a01|74|Capitan de Equipo Montado ...
+2950|m_dab7_05_a01|75|Reina Vanus
+2951|m_dab7_06_a01_2|72|Luchador Servus
+2952|m_dab7_08_a01_2|72|Soldado de Caballeria Servus
+2953|m_dab7_03_a01_2|72|Esclavo Hormiga Servus
+2954|m_dab7_03_a01_3|73|Guardia de Huevo Servus
+2955|mob_apis_knight_03|72|Guerrero Abeja Servus
+2956|mob_apis_archer_03|72|Arquero Abeja Servus
+2957|mob_apis_pawn_03|72|Soldado Abeja Servus
+2958|mob_apis_knight_04|74|Principe Abinu
+2959|Mob_Ape_01|0|?? ???2959
+2960|Mob_Ape_01|0|?? ???2960
+2961|Mob_Ape_01|0|?? ???2961
+2962|Mob_Ape_01|0|?? ???2962
+2963|Mob_Ape_01|0|?? ???2963
+2964|Mob_Ape_01|0|?? ???2964
+2965|Mob_Ape_01|0|?? ???2965
+2966|Mob_Ape_01|0|?? ???2966
+2967|Mob_Ape_01|0|?? ???2967
+2968|mob_forima1_3|72|Carnicero de la Reina Caput
+2969|mob_forima3_3|72|Cazador de la Reina Caput
+2970|mob_forima2_4|72|Guardia de la Reina Caput
+2971|mob_forima4_4|72|Mago de la Reina Caput
+2972|Mob_Forima1_02|73|Asesino de la Reina Caput
+2973|Mob_Forima3_02|73|Cazador Furtivo de la Rein...
+2974|Mob_Forima2_03|73|Soldado Asaltante de la Re...
+2975|Mob_Forima4_03|73|Astrologo de la Reina Caput
+2976|mob_forima4_4|74|Centinela Guardaespalda de...
+2977|Mob_Hydra|74|Draco de la Reina Caput
+2978|Mob_viper|74|Centinela Crowli de la Rei...
+2979|mob_beholder_02|74|Centinela del Huevo de la ...
+2980|m_dab7_03_a01_4|72|Guardian de la Hormiga de ...
+2981|m_dab7_02_a01_2|72|Entrenador de Esclavos de ...
+2982|m_dab7_01_a01_3|72|Criminal de la Reina Caput
+2983|m_dab7_04_a01|75|Reina Kaizerin
+2984|Mob_Forima1|72|Obrero de la Reina Caput
+2985|Mob_Forima2|72|Nuevo Recluta de la Reina ...
+2986|Mob_Forima3|72|Guia de la Reina Caput
+2987|Mob_Forima4|72|Vigilante de la Reina Caput
+2988|m_dab7_01_a01|74|Verdugo Zark
+2989|m_dab7_03_a01|74|Mariscal Hormiga
+2990|m_dab7_02_a01|74|Vigilante Sangriento
+2991|mob_forima4_4|74|Princesa de Reina Caput
+2992|Mob_Ape_01|0|?? ???2992
+2993|m_dR2Dun1_01_a01|74|?? ???2993
+2994|Mob_ifrit2|74|?? ???2994
+2995|Mob_ifrit2|74|?? ???2995
+2996|Mob_Winterer|75|?? ???2996
+2997|Mob_Winterer|75|?? ???2997
+2998|Mob_Winterer|75|?? ???2998
+2999|Mob_Ape_01|0|?? ???2999
+3000|Mob_Ape_01|0|?? ???3000
+3001|Mob_Pixie_02|62|Pixie Helada
+3002|Mob_Pexie_03|62|Pixie Flamante
+3003|Mob_Pexie_04|62|Pixie Maldita
+3004|Mob_Pexie_05|62|Pixie Sangrienta
+3005|Mob_Winterer|75|Reina Piri Criptica
+3006|Mob_73_Bear_01_a01|62|Oso Marron Feroz
+3007|Mob_73_Bear_02_a01|62|Oso Marron Sangriento
+3008|Mob_73_Cnmon_a01|62|Guardia Volcanico
+3009|Mob_Cnmon02|62|Guardia Llameante
+3010|m_dR2Dun1_02_a01|75|Tractor Criptico
+3011|Mob_Ghost|62|Fantasma Envenenador
+3012|Mob_Ghost_01|62|Fantasma Tenebroso
+3013|Mob_Viper_07|62|Vibora Magica
+3014|Mob_73_viper_a01|62|Vibora Adivina
+3015|Mob_Dragoner01|75|Kirhiross Furioso
+3016|Mob_Hatch_02|62|Cria Llameante
+3017|Mob_Imp_01|62|Diablillo Enojado
+3018|Mob_Imp02|62|Diablillo Mortal
+3019|Mob_Dragoner02|75|Nantarios Feroz
+3020|Mob_Shaiyawood_04|62|Hada de Madera Maldita
+3021|Mob_Shaiyawood_03|62|Hada de Madera Sangrienta
+3022|Mob_Shaiyawood_05|62|Hada de Madera Infernal
+3023|Mob_Mago_01|75|Lisa Tori
+3024|Mob_mouse|30|Rata Gris
+3025|Mob_73_Trol1_a01|62|Duendon Luchador Canibal
+3026|Mob_73_Trol2_a01|62|Duendon Gladiador Canibal
+3027|Mob_73_Trol3_a01|62|Duendon Comandante Canibal
+3028|Mob_73_Hydra2_a01|75|Hidra Canibal
+3029|Mob_mouse|30|Rata Gris
+3030|M_dR2Dun1_03_a01|72|Asesino elite Criptico
+3031|Mob_73_Orc2_a01|72|Duendon Chaman
+3032|Mob_73_Orc3_a01|72|Duendon Arquero
+3033|Mob_73_Orc4_a01|72|Duendon Berserker
+3034|Mob_Mare_02|62|Guerrero Centauro
+3035|Mob_Mare_06|62|Luchador Centauro
+3036|Mob_Mare_08|62|Berserker Centauro
+3037|Mob_Mare_09|62|Gladiador Centauro
+3038|Mob_Ifrit|62|Mnos Demente
+3039|Mob_ifrit2|62|Mnos Furioso
+3040|Mob_Arachne_09|62|Criptico Resucitado
+3041|Mob_Firedragon_01|75|Criptico el Inmortal
+3042|m_dR2Dun1_01_a01|75|El ultimo Criptico
+3043|Mob_Dragoner01|75|Kirhiross Furioso
+3044|Mob_Dragoner01|75|Kirhiross Furioso
+3045|Mob_Ape_01|0|??? ??? 2998
+3046|Mob_Firedragon_02|72|Alarmista Palaion
+3047|Mob_humf2|72|Alarmista Valdemar
+3048|Mob_Ape_01|0|??? ??? 2998
+3049|M_ev11_01|15|???? ??
+3050|M_ev11_02|17|??? ???? ??
+3051|M_ev11_01|30|??? ??
+3052|M_ev11_02|31|??? ??? ??
+3053|M_ev11_01|60|??? ??
+3054|M_ev11_02|60|??? ??? ??
+3055|Mob_Ape_01|0|??? ??? 2998
+3056|Mob_Ghost|72|Fantasma Envenenador
+3057|Mob_Ghost|72|Fantasma Envenenador
+3058|Mob_Ghost|72|Fantasma Envenenador
+3059|Mob_Succubus_06|72|Soldado Guardian Kirhiross
+3060|Mob_Ghost_01|72|Soldado Guardian Kirhiross
+3061|Mob_Pexie_03|71|Soldado Guardian de Reina ...
+3062|Mob_Pexie_04|72|Guerrero Guardian de Reina...
+3063|Mob_Pexie_05|73|Guardia Real de Reina Piri
+3064|Mob_Pexie_07|74|Guardaespalda de Reina Piri
+3065|Mob_Pexie_06|72|Soldado Suicida Pixie
+3066|Mob_Trol3|73|Soldado de Ataque Hidra Ca...
+3067|Mob_Hatch_01|72|Soldado Guardian Hidra Can...
+3068|Mob_Bear_07|72|Oso Negro Maldito
+3069|Mob_Bear_10|72|Soldado Guardian de Tractor
+3070|Mob_Shaiyawood_04|72|Jardinero de Otro Mundo
+3071|Mob_Shaiyawood_03|73|Esclavo Jardinero
+3072|m_dR2Dun1_01_b01|75|Gemelo del ultimo Criptico
+3073|Mob_Winterer|72|Guardia Criptico
+3074|Mob_Ape_01|0|??? ??? 2998
+3075|Mob_chick01|15|???? ???
+3076|Mob_chick01|30|???? ???
+3077|Mob_chick01|60|???? ???
+3078|Mob_chick01|15|???? ???
+3079|Mob_chick01|30|???? ???
+3080|Mob_chick01|60|???? ???
+3081|M_ev11_01|15|???? ??
+3082|M_ev11_02|17|??? ???? ??
+3083|M_ev11_01|30|??? ??
+3084|M_ev11_02|31|??? ??? ??
+3085|M_ev11_01|60|??? ??
+3086|M_ev11_02|60|??? ??? ??
+3087|Mob_Ape_01|15|??? ???
+3088|Mob_Ape_01|30|??? ???
+3089|Mob_Ape_01|60|?? ???
+3090|Mob_Ape_01|15|?? ??
+3091|Mob_Ape_01|25|??? ??? ???
+3092|Mob_Ape_01|0|???? ???
+3093|Mob_Ape_01|0|???? ???
+3094|Mob_Ape_01|0|???? ???
+3095|Mob_Ape_01|0|???? ???
+3096|Mob_Ape_01|0|??? ??? 3096
+3097|Mob_Ape_01|0|??? ??? 3097
+3098|Mob_Ape_01|0|??? ??? 3098
+3099|Mob_Ape_01|0|??? ??? 3099
+3100|Mob_Ape_01|0|??? ??? 3100
+3101|Mob_Tatoram_02|75|Tortuga Mandibula de Hierro
+3102|mob_beholder_02|75|Centinela Ojeada Mortifera
+3103|M_A8B8_15_a01|75|Sirviente de Tribu Timareu
+3104|M_A8B8_16|75|Cazador de Tribu Timareu
+3105|Mob_Watm2|75|Mago Colmena Sealakel
+3106|Mob_Watm3|75|Luchador Colmena Sealakel
+3107|Mob_Watm3_01|75|Dios de Guerra Colmena Sea...
+3108|Mob_Baslk02|75|Basilisco Diente de Acero
+3109|Mob_Salamd02|75|Lagarto Hocico Espinado
+3110|Mob_croc2_01|75|Soldado de elite Huron Cro...
+3111|Mob_croc3_01|77|Guardia Real Huron Crocker
+3112|Mob_croc2_02|75|Soldado de elite Pikat Cro...
+3113|Mob_croc3_02|77|Guardia Real Pikat Crocker
+3114|Mob_Croc02|77|Comandante Huron Crocker
+3115|Mob_Tatoram|75|Duende Asesino Tribu onix
+3116|Mob_gbln_14|75|Duende Chaman Tribu onix
+3117|Mob_gbln_15|77|Duende Jefe Tribu onix
+3118|Mob_Kobolt2_w01|75|Campeon Kobold Tribu Plata
+3119|Mob_Kobolt3_w01|75|Gladiador Kobold Tribu Plata
+3120|Mob_Kobolt4_01|77|Cacique Kobold Tribu Plata
+3121|M_A8B8_05_a01|75|Thailant
+3122|M_A8B8_05_a02|75|Thailant Grancuerno
+3123|Mob_Arachne_12|77|Lancero Arcano
+3124|Mob_Arachne_13|79|Caballero Lancero Arcano
+3125|Mob_Salamd|77|Salamandra Gigante
+3126|Mob_Mare_06|77|Guerrero Grancasco
+3127|Mob_Mare_11|79|Lancero Grancasco
+3128|Mob_Mare_09|79|Kenta Grancuerno
+3129|Mob_Pexie_03|77|Pixie Maldita Natura
+3130|Mob_Pexie_07|79|Pixie Corrupta Natura
+3131|Mob_Shaiyawood_03|77|Hada Guardian del arbol Na...
+3132|mob_apis_knight_03|79|Abeja Guardia Natura
+3133|mob_apis_archer_03|79|Abeja Cazadora Natura
+3134|Mob_Apis_Pawn2|75|Abeja Soldado Natura
+3135|mob_apis_knight_04|75|Jupeulra
+3136|M_A8B8_28_a01|77|Mago Risen
+3137|Mob_Orc1|75|Orco Guerrero Tajosangrante
+3138|Mob_Orc3|75|Orco Cazador Tajosangrante
+3139|Mob_Orc2|76|Orco Mago Tajosangrante
+3140|Mob_Orc4|76|Orco Jefe Tajosangrante
+3141|Mob_Ape_02|76|Mono Bosque Jade
+3142|Mob_Ape_03|77|Mono Arana Albino
+3143|Mob_demf1|76|Guerrero Comemuertos Deser...
+3144|Mob_demr1|77|Arquero Comemuertos Desertado
+3145|Mob_Trol2|77|Duendon Guerrero Cabizroca
+3146|Mob_Trol2_1|77|Duendon Berserker Cabizroca
+3147|Mob_Trol3|76|Duendon Campeon Cabizroca
+3148|Mob_Trol3_1|76|Duendon Comandante Cabizroca
+3149|Mob_Baslk_02|76|Guardian Cascada Adela
+3150|M_A8B8_08_a01|76|Megalosaurio Cascada Adela
+3151|M_A8B8_14_a01|76|Hechicera Cascada Adela
+3152|M_A8B8_07_a01|76|Sirena Cascada Adela
+3153|M_A8B8_24_a01|76|Sirena Comandante
+3154|M_A8B8_06_a01|76|Malhechor Tribu Timareu
+3155|M_A8B8_12_a01|76|Empalador Tribu Timareu
+3156|Mob_Pexie_07|76|Hada Locura
+3157|M_A8B8_14_a01|76|Bruja Sirena
+3158|M_A8B8_18|76|Bruja Sirena
+3159|Mob_Pirate_03|76|Pirata Triton de Cubierta
+3160|Mob_Thief_HF01|76|Pirata Triton Explorador
+3161|Mob_Thief_HM02|76|Pirata Triton Guardian
+3162|Mob_Pilate4|76|Pirata Triton Corpulento
+3163|Mob_Pilate5|76|Pirata Triton Saqueador
+3164|Mob_scorp_03|76|Primer Oficial Merry
+3165|Mob_Pirate01_02|86|Capitan Jack
+3166|Mob_Wolf_07|86|Lobo Infeccioso
+3167|Mob_Wolf_06|86|Lobo Rabioso
+3168|M_A8B8_04_a01|81|Triturador Kibe
+3169|Mob_undead1_02|81|Guerrero Calavera de Acero
+3170|Mob_undead2_02|81|Hechicero Calavera de Acero
+3171|M_A8B8_26_a01|81|Cacique Kibe
+3172|Mob_Gargyle2|81|Estatua Alcaide Caligo
+3173|Mob_Ghost|81|Espectro Desolado
+3174|Mob_Leak|81|Abominacion Silbante
+3175|Mob_Succubus_11|81|Sucubo Condenado
+3176|M_A8B8_22_a01|81|Nigromante Aprendiz Risen
+3177|M_A8B8_29_a01|76|Nigromante Maestro Risen
+3178|Mob_Zomb_06|76|Cadaver Desastroso
+3179|Mob_undead7_02|76|Esqueleto Reanimado
+3180|Mob_Homun2_A|76|Abominacion Corpulenta
+3181|M_A8B8_01_a01|76|Luchador Risen
+3182|M_A8B8_27_a01|76|Interino Risen
+3183|M_A8B8_02_a01|76|Bruja Risen
+3184|M_A8B8_28_a01|83|Hechicero Risen
+3185|M_A8B8_03_a01|83|Nigromante Risen
+3186|M_A8B8_32_A01|83|Magna Perante
+3187|Mob_Ifrit|83|Efreet Invocado
+3188|Mob_Golem11|83|Golem de Tierra Invocado
+3189|M_dR2Dun1_03_a01|83|Gargola Obsidiana
+3190|m_dab7_02_a01_2|83|Latigo Desalmado
+3191|M_A8B8_27_a01|83|Artemarcialista Risen
+3192|M_A8B8_01_a01|85|Guardian Risen
+3193|M_A8B8_02_a01|85|Invocador Risen
+3194|M_A8B8_29_a01|85|Mago Elemental Risen
+3195|M_A8B8_31_A01|85|Magna Lucius
+3196|Mob_HellTooth2|78|Esclavo Tajosangrante
+3197|Mob_HellTooth1|78|Esclavo Guerrero Tajosangr...
+3198|Mob_Rend_04|78|Esclavo Lander Cabizroca
+3199|Mob_Rend_03|78|Salvaje Lander Cabizroca
+3200|Mob_vimm1|78|Pagano Desertado
+3201|Mob_demf2|78|Comandante Comemuertos Des...
+3202|M_A8B8_32_A01|84|Comandante Risen
+3203|Mob_Ape_01|0|??? ??? 3203
+3204|Mob_Ape_01|0|??? ??? 3204
+3205|Mob_Ape_01|0|??? ??? 3205
+3206|Mob_Ape_01|0|??? ??? 3206
+3207|Mob_Ape_01|0|??? ??? 3207
+3208|Mob_Ape_01|0|??? ??? 3208
+3209|Mob_Ape_01|0|??? ??? 3209
+3210|Mob_Ape_01|0|??? ??? 3210
+3211|Mob_Ape_01|0|??? ??? 3211
+3212|Mob_Ape_01|0|??? ??? 3212
+3213|Mob_Ape_01|0|??? ??? 3213
+3214|Mob_Ape_01|0|??? ??? 3214
+3215|Mob_Ape_01|0|??? ??? 3215
+3216|Mob_Ape_01|0|??? ??? 3216
+3217|Mob_Ape_01|0|??? ??? 3217
+3218|Mob_Ape_01|0|??? ??? 3218
+3219|Mob_Ape_01|0|??? ??? 3219
+3220|Mob_Ape_01|0|??? ??? 3220
+3221|Mob_Ape_01|0|??? ??? 3221
+3222|Mob_Ape_01|0|??? ??? 3222
+3223|Mob_Ape_01|0|??? ??? 3223
+3224|Mob_Ape_01|0|??? ??? 3224
+3225|Mob_Ape_01|0|??? ??? 3225
+3226|Mob_Ape_01|0|??? ??? 3226
+3227|Mob_Ape_01|0|??? ??? 3227
+3228|Mob_Ape_01|0|??? ??? 3228
+3229|Mob_Ape_01|0|??? ??? 3229
+3230|Mob_Ape_01|0|??? ??? 3230
+3231|Mob_Ape_01|0|??? ??? 3231
+3232|Mob_Ape_01|0|??? ??? 3232
+3233|Mob_Ape_01|0|??? ??? 3233
+3234|Mob_Ape_01|0|??? ??? 3234
+3235|Mob_Ape_01|0|??? ??? 3235
+3236|Mob_Ape_01|0|??? ??? 3236
+3237|Mob_Ape_01|0|??? ??? 3237
+3238|Mob_Ape_01|0|??? ??? 3238
+3239|Mob_Ape_01|0|??? ??? 3239
+3240|Mob_Ape_01|0|??? ??? 3240
+3241|Mob_Ape_01|0|??? ??? 3241
+3242|Mob_Ape_01|0|??? ??? 3242
+3243|Mob_Ape_01|0|??? ??? 3243
+3244|Mob_Ape_01|0|??? ??? 3244
+3245|Mob_Ape_01|0|??? ??? 3245
+3246|Mob_Ape_01|0|??? ??? 3246
+3247|Mob_Ape_01|0|??? ??? 3247
+3248|Mob_Ape_01|0|??? ??? 3248
+3249|Mob_Ape_01|0|??? ??? 3249
+3250|Mob_Ape_01|0|??? ??? 3250
+3251|Mob_Ape_01|0|??? ??? 3251
+3252|Mob_Ape_01|0|??? ??? 3252
+3253|Mob_Ape_01|0|??? ??? 3253
+3254|Mob_Ape_01|0|??? ??? 3254
+3255|Mob_Ape_01|0|??? ??? 3255
+3256|Mob_Ape_01|0|??? ??? 3256
+3257|Mob_Ape_01|0|??? ??? 3257
+3258|Mob_Ape_01|0|??? ??? 3258
+3259|Mob_Ape_01|0|??? ??? 3259
+3260|Mob_Ape_01|0|??? ??? 3260
+3261|Mob_Ape_01|0|??? ??? 3261
+3262|Mob_Ape_01|0|??? ??? 3262
+3263|Mob_Ape_01|0|??? ??? 3263
+3264|Mob_Ape_01|0|??? ??? 3264
+3265|Mob_Ape_01|0|??? ??? 3265
+3266|Mob_Ape_01|0|??? ??? 3266
+3267|Mob_Ape_01|0|??? ??? 3267
+3268|Mob_Ape_01|0|??? ??? 3268
+3269|Mob_Ape_01|0|??? ??? 3269
+3270|Mob_Ape_01|0|??? ??? 3270
+3271|Mob_Ape_01|0|??? ??? 3271
+3272|Mob_Ape_01|0|??? ??? 3272
+3273|Mob_Ape_01|0|??? ??? 3273
+3274|Mob_Ape_01|0|??? ??? 3274
+3275|Mob_Ape_01|0|??? ??? 3275
+3276|Mob_Ape_01|0|??? ??? 3276
+3277|Mob_Ape_01|0|??? ??? 3277
+3278|Mob_Ape_01|0|??? ??? 3278
+3279|Mob_Ape_01|0|??? ??? 3279
+3280|Mob_Ape_01|0|??? ??? 3280
+3281|Mob_Tatoram_02|78|Tatoramo de Arena
+3282|Mob_Baslk02|78|Basilisco Cuernoveneno
+3283|Mob_Salamd02|78|Salamandra Costera
+3284|Mob_Pirate02_C|78|Marinero de Cubierta Lanza...
+3285|Mob_ThiefEgirl02|78|Asesino Lanza Mortifera
+3286|Mob_Pilate3_02|78|Desgarrador Lanza Mortifera
+3287|Mob_Thief_HF_01|78|Duelista Lanza Mortifera
+3288|Mob_Pilate5_01|78|Saqueador Lanza Mortifera
+3289|Mob_Pilate6_2|78|Oficial Lanza Mortifera
+3290|Mob_Thief_HM05|75|Ayudante Lanza Mortifera
+3291|Mob_Pirate01_01|75|Pirata Belodin
+3292|M_A8B8_05_a01|78|Tailante Hambriento
+3293|Mob_Tatoram|78|Leopardo Tempestad
+3294|Mob_Rend_03|78|Lander Tempestad
+3295|Mob_Rend_08|78|Triturador Lander Tempestad
+3296|Mob_Rend_10|78|Vengador Lander Tempestad
+3297|M_A8B8_06_a01|75|Guerrero Timareu
+3298|M_A8B8_12_a01|75|Luchador Timareu
+3299|Mob_Shaiyawood_02|75|Driade Trastornada
+3300|Mob_Mare_11|75|Interino Trastornado
+3301|Mob_Succubus_09|76|Parasito Demoniaco
+3302|M_A8B8_02_a01|76|Alzademonio Risen
+3303|Mob_Elk_02|76|Alce del Monte
+3304|Mob_Bear_03|76|Oso del Monte
+3305|M_A8B8_05_a02|83|Thailant Rabioso
+3306|Mob_Leopardess_03|83|Leopardesa Pedrisca
+3307|M_A8B8_15_a01|83|Campeon Timareu
+3308|M_A8B8_16|83|Lancero Timareu
+3309|M_A8B8_30_a01|83|Jefe Raju
+3310|Mob_Scorp04|83|Larva Desfiladero Espinoso
+3311|m_dab7_01_a01|83|Homicida Desfiladero Espinoso
+3312|m_dab7_02_a01|83|Vid Marchita Asaltante
+3313|m_dab7_03_a01|78|Cazador Desfiladero Espinoso
+3314|m_dab7_09|78|Vigilante Neocardo
+3315|Mob_Pexie_03|78|Centinela Quitina
+3316|m_dab7_07_a01|78|Adulador Quitina
+3317|m_dab7_08_a01|78|Caballero Quitina
+3318|Mob_Pixie_08|78|Guardia Encantado
+3319|M_A8B8_18|78|Narva
+3320|Mob_Orc5_A|78|Guerrero Garranavaja
+3321|Mob_Orc6_A|78|Chaman Garranavaja
+3322|Mob_Orc7_A|78|Carronero Garranavaja
+3323|Mob_Orc8_A|78|Mercenario Garranavaja
+3324|Mob_Orc8_A|78|Patriarca Moghore
+3325|Mob_Succubus_05|78|Esclavo Chryseis
+3326|M_dR2Dun1_03_a01|78|Gargola Vinculado
+3327|Mob_Undead3_02|78|Subdito Contaminado
+3328|M_A8B8_01_a01|78|Carnicola Risen
+3329|M_A8B8_03_a01|78|Pesadilla Risen
+3330|M_A8B8_08_a01|78|Megalosaurio del Pastizal
+3331|Mob_Nepen_01|78|Ortiga del Pastizal
+3332|M_A8B8_14_a01|78|Sirena Avalon
+3333|M_A8B8_02_a01|78|Tentadora Risen
+3334|M_A8B8_32_A01|79|Magna Drasian
+3335|M_A8B8_23_a01|78|Megalosaurio Feroz
+3336|Mob_demr1|78|Obrero Duende Fuego
+3337|Mob_gbln_63|78|Saqueador Duende Fuego
+3338|Mob_gbln_64|79|Vigilante Duende Fuego
+3339|Mob_gbln_65|79|Estratega Duende Fuego
+3340|M_A8B8_03_a01|79|Demagogo Risen
+3341|M_A8B8_24_a01|75|Sirena Histerica
+3342|Mob_dewr1|79|Cazador Naufragado
+3343|Mob_viwm2|79|Pagano Naufragado
+3344|Mob_vimr1|75|Asesino Naufragado
+3345|Mob_Firedragon_02|75|Guerrero Naufragado
+3346|Mob_demf2|75|General Viron
+3347|Mob_Toad_03|75|Sapo Virulento
+3348|mob_beholder_02|75|Guardia Ojeada Mortifera
+3349|Mob_Sylph|75|Ariel Perversa
+3350|m_dab7_10_a01|75|Gorron Mandidura
+3351|M_A8B8_25_a01|81|Guerrero Timareu Sacrificial
+3352|Mob_dewr2|81|Cazador Comemuertos Sacrif...
+3353|M_A8B8_32_A01|81|Magna Elsion
+3354|Mob_astaroth_01|75|Principe Espadista Caelum
+3355|Mob_Rashiel|75|Senor Caelum
+3356|Mob_erial_02|75|Senor Comandante Caelum
+3357|M_A8B8_01_a01|81|Combatiente Risen
+3358|M_A8B8_02_a01|81|Espiritista Risen
+3359|M_A8B8_03_a01|81|Conjurador Risen
+3360|M_A8B8_32_A01|76|Comitiva de Miklan
+3361|M_A8B8_31_A01|76|Magna Miklan
+3362|Mob_Wyvern4|76|Guiverno Sintetico
+3363|Mob_Leak2_A|76|Subdito Abandonado
+3364|Mob_Homun2_A|76|Subdito Perverso
+3365|M_A8B8_04_a01|83|Kibe Furioso
+3366|M_A8B8_22_a01|83|Supervisor de Cantera
+3367|M_A8B8_26_a01|83|Kibe Gigantesco
+3368|Mob_Undead1_03|83|Guardian Muerto Viviente
+3369|Mob_undead8_01_A|76|Centurion Muerto Viviente
+3370|Mob_Dragoner01|76|Sicario Terror
+3371|M_A8B8_27_a01|83|Combatiente elite Risen
+3372|M_A8B8_28_a01|83|Espiritista elite Risen
+3373|M_A8B8_29_a01|83|Conjurador elite Risen
+3374|M_A8B8_26_a01|83|Kibe Nefasto
+3375|M_A8B8_32_A01|83|Alta Magna Tremos
+3376|M_A8B8_31_A01|84|Magna Chryseis
+3377|Mob_Leopardess_05|78|Leopardesa de Llanura
+3378|Mob_Witch_08|78|Titere
+3379|Mob_Salamd01|78|Cersos Pantanasa
+3380|mob_nepen_02|78|Rajania Tiarusas
+3381|Mob_gbln_62|78|Centinela Duende Fuego
+3382|Mob_73_viper_a01|78|Vibora Pantanassa
+3383|Mob_Viper_06|78|Vibora Ilusionista Pantanassa
+3384|Mob_Viper_07|79|Vibora Profeta Pantanassa
+3385|Mob_Spdr_02|75|Arana Virulenta
+3386|Mob_Ape_01|0|??? ??? 3356
+3387|Mob_Ape_01|0|??? ??? 3357
+3388|Mob_Ape_01|0|??? ??? 3358
+3389|Mob_Ape_01|0|??? ??? 3359
+3390|Mob_Ape_01|0|??? ??? 3360
+3391|Mob_Ape_01|0|??? ??? 3361
+3392|Mob_Ape_01|0|??? ??? 3362
+3393|Mob_Ape_01|0|??? ??? 3363
+3394|Mob_Ape_01|0|??? ??? 3364
+3395|Mob_Ape_01|0|??? ??? 3365
+3396|Mob_Ape_01|0|??? ??? 3366
+3397|Mob_Ape_01|0|??? ??? 3367
+3398|Mob_Ape_01|0|??? ??? 3368
+3399|Mob_Ape_01|0|??? ??? 3369
+3400|Mob_Ape_01|0|??? ??? 3370
+3401|Mob_Ape_01|0|??? ??? 3371
+3402|Mob_Ape_01|0|??? ??? 3372
+3403|Mob_Ape_01|0|??? ??? 3373
+3404|Mob_Ape_01|0|??? ??? 3374
+3405|Mob_Ape_01|0|??? ??? 3375
+3406|Mob_Ape_01|0|??? ??? 3376
+3407|Mob_Ape_01|0|??? ??? 3377
+3408|Mob_Ape_01|0|??? ??? 3378
+3409|Mob_Ape_01|0|??? ??? 3379
+3410|Mob_Ape_01|0|??? ??? 3380
+3411|Mob_Succubus_11|75|Guardian de Sello Caido
+3412|Mob_Succubus_09|75|Guardian de Sello Corrupto
+3413|Mob_Kobolt_01|75|Esclavo Arcano
+3414|Mob_Kobolt_02|75|Obrero Arcano
+3415|Mob_Kobolt_03|76|Supervisor Arcano
+3416|Mob_Salamd02|75|Salamandra Arcana
+3417|Mob_Beholder_01|75|Guardian Ojeada Mortifera
+3418|Mob_Sylph|75|Ariel de Codicia
+3419|Mob_73_viper_a01|76|Vibora Solis
+3420|Mob_Viper_06|76|Vibora Mago Solis
+3421|Mob_Undead1_03|76|Risen Arcano
+3422|Mob_Undead7_03|76|Esqueleto Arcano
+3423|Mob_undead2_02|83|Espiritu Arcano
+3424|Mob_Undead5_01|83|Parca Arcano
+3425|M_A8B8_19|83|Espiritu Timareu Perdido
+3426|Mob_Baslk_02|83|Basilisco de Alcantarilla
+3427|M_A8B8_03_a01|83|Domador Risen
+3428|M_A8B8_21|83|Fantasma Timareu Agonizante
+3429|M_A8B8_02_a01|84|Hechicera Risen
+3430|M_A8B8_03_a01|84|Azota Almas Risen
+3431|M_A8B8_30_a01|84|Principe Timareu
+3432|Mob_Ape_01|0|??? ??? 3402
+3433|Mob_Ape_01|0|??? ??? 3403
+3434|Mob_Ape_01|0|??? ??? 3404
+3435|Mob_Ape_01|0|??? ??? 3405
+3436|Mob_Ape_01|0|??? ??? 3406
+3437|Mob_Ape_01|0|??? ??? 3407
+3438|Mob_Ape_01|0|??? ??? 3408
+3439|Mob_Ape_01|0|??? ??? 3409
+3440|Mob_Ape_01|0|??? ??? 3410
+3441|M_dR2Dun1_03_a01|75|Gargola Hipnotica
+3442|Mob_Undead1_03|75|Vigilante Hipnotico Muerto...
+3443|Mob_undead2_02|76|Verdugo Hipnotico
+3444|Mob_Succubus_10|75|Sucubo Terror
+3445|Mob_Succubus_04|75|Sucubo Pandemonium
+3446|Mob_Succubus_11|76|Sucubo del Deseo
+3447|Mob_Succubus_09|76|Sucubo de Perdicion
+3448|Mob_undead7_02|75|Soldado Esqueletico Hipnotico
+3449|Mob_Undead3_02|76|Comandante Esqueletico Feroz
+3450|Mob_Witch_01|76|Bruja Joven Hipnotica
+3451|Mob_Witch_02|76|Aprendiz de Bruja Hipnotica
+3452|Mob_Witch_07|83|Bruja Hipnotica
+3453|Mob_Gargyle|83|Gargola Elevada Hipnotica
+3454|Mob_Asmo_01|83|Caballero Oscuro Despertado
+3455|Mob_dewr1|83|Arquero Comemuertos Corrupto
+3456|Mob_vimm1|83|Legionario Vail Corrupto
+3457|mob_vimr|83|Legionario Vail Caido
+3458|mob_demf|83|Guerrero Comemuertos Caido
+3459|mob_vimm|83|Comandante Vaile
+3460|Mob_demf2|84|Ayudante Baxter
+3461|M_A8B8_01_a01|84|Hipnotista Risen
+3462|M_A8B8_29_a01|84|Cultista Risen
+3463|M_A8B8_31_A01|84|Magna Bidelri
+3464|Mob_Ape_01|0|??? ??? 3434
+3465|Mob_Ape_01|0|??? ??? 3435
+3466|Mob_Ape_01|0|??? ??? 3435
+3467|Mob_Ape_01|0|??? ??? 3435
+3468|Mob_Ape_01|0|??? ??? 3435
+3469|Mob_Ape_01|0|??? ??? 3435
+3470|Mob_Ape_01|0|??? ??? 3435
+3471|GuardStone_N|0|Reliquia Caos
+3472|GuardStone_N|0|Reliquia Veranos
+3473|GuardStone_N|81|Reliquia Falanos
+3474|Mob_Ape_01|0|??? ???
+3475|GuardStone_L|84|Reliquia Caos
+3476|GuardStone_L|83|Reliquia Veranos
+3477|GuardStone_L|83|Reliquia Falanos
+3478|Mob_Ape_01|0|??? ???
+3479|GuardStone_F|84|Reliquia Caos
+3480|GuardStone_F|83|Reliquia Veranos
+3481|GuardStone_F|83|Reliquia Falanos
+3482|Mob_Ape_01|0|??? ???
+3483|GuardStone_N_Fire|78|Torre de Reliquia Llameante
+3484|GuardStone_N_Water|78|Torre de Reliquia Acuatica
+3485|GuardStone_N_Storm|78|Torre de Reliquia de Brisa
+3486|GuardStone_N_Earth|78|Torre de Reliquia de Gaia
+3487|Mob_Ape_01|0|??? ???
+3488|GuardStone_L_Fire|80|Torre de Idus Llameante
+3489|GuardStone_L_Water|80|Torre de Idus Acuatico
+3490|GuardStone_L_Earth|80|Torre de Idus de Brisa
+3491|GuardStone_L_Storm|80|Torre de Idus de Gaia
+3492|Mob_Ape_01|0|??? ???
+3493|GuardStone_F_Fire|80|Torre de Altar Llameante
+3494|GuardStone_F_Water|80|Torre de Altar Acuatica
+3495|GuardStone_F_Earth|80|Torre de Altar de Brisa
+3496|GuardStone_F_Storm|80|Torre de Altar de Gaia
+3497|Mob_Ape_01|0|??? ???
+3498|Mob_astaroth_01|78|Guardian de Reliquia
+3499|Mob_Nig_001|80|Guardian de Idus
+3500|Mob_Armsm_005|80|Guardian de Altar
+3501|Mob_Ape_01|0|??? ???
+3502|Mob_Inst_13|78|Larva Desertica de Desfila...
+3503|Mob_Inst_15|78|Larva Caotica de Desfiladero
+3504|Mob_Inst_16|78|Larva Corrupta de Desfiladero
+3505|Mob_Inst_18|78|Larva Dolorosa de Desfiladero
+3506|Mob_Inst_19|78|Larva Frenetica de Desfila...
+3507|m_dab7_03_a01_3|79|Lider Arrogante
+3508|m_dab7_03_a01_2|79|Asistente del Infierno
+3509|Mob_Golem8|79|Golem Magico de Canon
+3510|Mob_Golem9|79|Golem de Acero de Canon
+3511|Mob_Golem1|79|Golem de Piedra de Canon
+3512|Mob_Golem11|79|Golem de Piedra de Canon
+3513|Mob_Trol2_1|80|Mercenario Martillo Tenebroso
+3514|Mob_Trol3_1|80|Capitan Mercenario Martill...
+3515|Mob_Trol2_02|80|Aplastador Martillo Tenebroso
+3516|Mob_Trol3_02|80|Capitan Martillo Tenebroso
+3517|m_dab7_02_a01_2|81|Entrenador de Vid Manorastra
+3518|m_dab7_02_a01|81|Observador de Vid Manorastra
+3519|m_dab7_01_a01_3|81|Homicida Agalludo
+3520|m_dab7_01_a01|81|Homicida Hambriento
+3521|Mob_Demonic|81|Recolector de Sombras
+3522|Mob_WereBear_01|82|Oso de Acero Impenetrable
+3523|Mob_Ifrit|82|Ifrit Lanza Roja
+3524|M_A8B8_04_a01|82|Kibe Demente
+3525|M_A8B8_26_a01|82|Kibe Estremecido
+3526|M_A8B8_01_a01|83|Explorador Risen
+3527|M_A8B8_03_a01|83|Invocador de Combate Risen
+3528|M_A8B8_02_a01|83|Mago Brujo de Combate Risen
+3529|M_A8B8_27_a01|83|Asesino Risen
+3530|M_A8B8_29_a01|84|Lider de Combate Risen
+3531|M_A8B8_28_a01|84|Sacerdote Mayor Risen
+3532|Mob_Bawii|84|Guardian de Tierra Restric...
+3533|m_dR2Dun1_02_a01|84|Guardian de Fuego Restrictivo
+3534|M_A8B8_32_A01|84|Observador de Reliquia Magna
+3535|M_A8B8_31_A01|84|Sacerdote Mayor Magna
+3536|Mob_SDragon|69|Invocador de Protector de ...
+3537|Mob_SDragon|69|Invocador de Protector de ...
+3538|Mob_SDragon|69|Invocador de Protector de ...
+3539|M_R3dun_01_a01|68|Opalus Terraqueo
+3540|Mob_Ape_01|0|??? ???
+3541|Mob_Ape_01|0|??? ???
+3542|Mob_Inst_13|78|Larva Desertica de Desfila...
+3543|Mob_Inst_15|78|Larva Caotica de Desfiladero
+3544|Mob_Inst_16|78|Larva Corrupta de Desfiladero
+3545|Mob_Inst_18|78|Larva Dolorosa de Desfiladero
+3546|Mob_Inst_19|78|Larva Frenetica de Desfila...
+3547|m_dab7_03_a01_3|79|Lider Arrogante
+3548|m_dab7_03_a01_2|79|Asistente del Infierno
+3549|Mob_Golem8|79|Golem Magico de Canon
+3550|Mob_Golem9|79|Golem de Acero de Canon
+3551|Mob_Golem1|79|Golem de Piedra de Canon
+3552|Mob_Golem11|79|Golem de Piedra de Canon
+3553|Mob_Trol2_1|80|Mercenario Martillo Tenebroso
+3554|Mob_Trol3_1|80|Capitan Mercenario Martill...
+3555|Mob_Trol2_02|80|Aplastador Martillo Tenebroso
+3556|Mob_Trol3_02|80|Capitan Martillo Tenebroso
+3557|m_dab7_02_a01_2|81|Entrenador de Vid Manorastra
+3558|m_dab7_02_a01|81|Observador de Vid Manorastra
+3559|m_dab7_01_a01_3|81|Homicida Agalludo
+3560|m_dab7_01_a01|81|Homicida Hambriento
+3561|Mob_Demonic|81|Recolector de Sombras
+3562|Mob_WereBear_01|82|Oso de Acero Impenetrable
+3563|Mob_Ifrit|82|Ifrit Lanza Roja
+3564|M_A8B8_04_a01|82|Kibe Demente
+3565|M_A8B8_26_a01|82|Kibe Estremecido
+3566|M_A8B8_01_a01|83|Explorador Risen
+3567|M_A8B8_03_a01|83|Invocador de Combate Risen
+3568|M_A8B8_02_a01|83|Mago Brujo de Combate Risen
+3569|M_A8B8_27_a01|83|Asesino Risen
+3570|M_A8B8_29_a01|84|Lider de Combate Risen
+3571|M_A8B8_28_a01|84|Sacerdote Mayor Risen
+3572|Mob_Bawii|84|Guardian de Tierra Restric...
+3573|m_dR2Dun1_02_a01|84|Guardian de Fuego Restrictivo
+3574|M_A8B8_32_A01|84|Observador de Reliquia Magna
+3575|M_A8B8_31_A01|84|Sacerdote Mayor Magna
+3576|Mob_elwr1|84|Francotirador de la Luz
+3577|Mob_dewr1|84|Francotirador de la Furia
+3578|Mob_Ape_01|0|??????
+3579|TreasureBox_03|15|??? ??? ??
+3580|M_ev12_01_a01|1|Duendon Navideno
+3581|M_ev12_01_a01|15|Duendon Navideno Jefe Lv15
+3582|M_ev12_01_a01|30|Duendon Navideno Jefe Lv30
+3583|M_ev12_01_a01|60|Duendon Navideno Jefe Lv60
+3584|Mob_Ape_01|0|??? ??? 3584
+3585|Mob_Ape_01|0|???? ??
+3586|Mob_Ape_01|0|???? ??
+3587|Mob_Ape_01|0|???
+3588|Mob_Ape_01|0|??? ???
+3589|Mob_Ape_01|0|?????
+3590|Mob_Ape_01|0|??
+3591|Mob_Ape_01|0|????
+3592|Mob_Ape_01|0|??? ??? ?
+3593|Mob_Ape_01|0|??? ????
+3594|Mob_Ape_01|0|?? ???
+3595|Mob_Ape_01|0|??????
+3596|Mob_Ape_01|0|??? ????
+3597|Mob_Ape_01|0|???? ??? ???
+3598|Mob_Ape_01|0|??? ???? ???
+3599|Mob_Ape_01|0|???? ?? ????
+3600|Mob_Ape_01|0|???? ?????
+3601|Mob_Ape_01|0|???? ????
+3602|Mob_Ape_01|0|???? ?? ???
+3603|Mob_Ape_01|0|?????
+3604|Mob_Ape_01|0|???? ????
+3605|Mob_Ape_01|0|??? ?????
+3606|Mob_Ape_01|0|???? ???
+3607|Mob_Ape_01|0|???? ???
+3608|Mob_Ape_01|0|???? ??
+3609|Mob_Ape_01|0|???? ??
+3610|Mob_Ape_01|0|???
+3611|Mob_Ape_01|0|??? ???
+3612|Mob_Ape_01|0|?????
+3613|Mob_Ape_01|0|??
+3614|Mob_Ape_01|0|????
+3615|Mob_Ape_01|0|??? ??? ?
+3616|Mob_Ape_01|0|??? ????
+3617|Mob_Ape_01|0|?? ???
+3618|Mob_Ape_01|0|??????
+3619|Mob_Ape_01|0|??? ????
+3620|Mob_Ape_01|0|???? ??? ???
+3621|Mob_Ape_01|0|??? ???? ???
+3622|Mob_Ape_01|0|???? ?? ????
+3623|Mob_Ape_01|0|???? ?????
+3624|Mob_Ape_01|0|???? ????
+3625|Mob_Ape_01|0|???? ?? ???
+3626|Mob_Ape_01|0|?????
+3627|Mob_Ape_01|0|???? ????
+3628|Mob_Ape_01|0|??? ?????
+3629|Mob_Ape_01|0|???? ???
+3630|Mob_Ape_01|0|???? ???
+3631|Mob_Ape_01|0|??? ??? 3631
+3632|Mob_Ape_01|0|??? ??? 3632
+3633|Mob_Ape_01|0|??? ??? 3633
+3634|Mob_Ape_01|0|??? ??? 3634
+3635|Mob_Ape_01|0|??? ??? 3635
+3636|Mob_Ape_01|0|??? ??? 3636
+3637|Mob_Ape_01|0|??? ??? 3637
+3638|Mob_Ape_01|0|??? ??? 3638
+3639|Mob_Ape_01|0|??? ??? 3639
+3640|Mob_Ape_01|0|??? ??? 3640
+3641|Mob_Ape_01|0|??? ??? 3641
+3642|Mob_Ape_01|0|??? ??? 3642
+3643|Mob_Ape_01|0|??? ??? 3643
+3644|Mob_Ape_01|0|??? ??? 3644
+3645|Mob_Ape_01|0|??? ??? 3645
+3646|Mob_Ape_01|0|??? ??? 3646
+3647|Mob_Ape_01|0|??? ??? 3647
+3648|Mob_Ape_01|0|??? ??? 3648
+3649|Mob_Ape_01|0|??? ??? 3649
+3650|Mob_Ape_01|0|??? ??? 3650
+3651|Mob_Ape_01|0|??? ??? 3651
+3652|Mob_Ape_01|0|??? ??? 3652
+3653|Mob_Ape_01|0|??? ??? 3653
+3654|Mob_Ape_01|0|??? ??? 3654
+3655|Mob_Ape_01|0|??? ??? 3655
+3656|Mob_Ape_01|0|??? ??? 3656
+3657|Mob_Ape_01|0|??? ??? 3657
+3658|Mob_Ape_01|0|??? ??? 3658
+3659|Mob_Ape_01|0|??? ??? 3659
+3660|Mob_Ape_01|0|??? ??? 3660
+3661|Mob_Ape_01|0|??? ??? 3661
+3662|Mob_Ape_01|0|??? ??? 3662
+3663|Mob_Ape_01|0|??? ??? 3663
+3664|Mob_Ape_01|0|??? ??? 3664
+3665|Mob_Ape_01|0|??? ??? 3665
+3666|Mob_Ape_01|0|??? ??? 3666
+3667|Mob_Ape_01|0|??? ??? 3667
+3668|Mob_Ape_01|0|??? ??? 3668
+3669|Mob_Ape_01|0|??? ??? 3669
+3670|Mob_Ape_01|0|??? ??? 3670
+3671|Mob_Ape_01|0|??? ??? 3671
+3672|Mob_Ape_01|0|??? ??? 3672
+3673|Mob_Ape_01|0|??? ??? 3673
+3674|Mob_Ape_01|0|??? ??? 3674
+3675|Mob_Ape_01|0|??? ??? 3675
+3676|Mob_Ape_01|0|??? ??? 3676
+3677|Mob_Ape_01|0|??? ??? 3677
+3678|Mob_Ape_01|0|??? ??? 3678
+3679|Mob_Ape_01|0|??? ??? 3679
+3680|Mob_Ape_01|0|??? ??? 3680
+3681|Mob_Ape_01|0|??? ??? 3681
+3682|Mob_Ape_01|0|??? ??? 3682
+3683|Mob_Ape_01|0|??? ??? 3683
+3684|Mob_Ape_01|0|??? ??? 3684
+3685|Mob_Ape_01|0|??? ??? 3685
+3686|Mob_Ape_01|0|??? ??? 3686
+3687|Mob_Ape_01|0|??? ??? 3687
+3688|Mob_Ape_01|0|??? ??? 3688
+3689|Mob_Ape_01|0|??? ??? 3689
+3690|Mob_Ape_01|0|??? ??? 3690
+3691|Mob_Ape_01|0|??? ??? 3691
+3692|Mob_Ape_01|0|??? ??? 3692
+3693|Mob_Ape_01|0|??? ??? 3693
+3694|Mob_Ape_01|0|??? ??? 3694
+3695|Mob_Ape_01|0|??? ??? 3695
+3696|Mob_Ape_01|0|??? ??? 3696
+3697|Mob_Ape_01|0|??? ??? 3697
+3698|Mob_Ape_01|0|??? ??? 3698
+3699|Mob_Ape_01|0|??? ??? 3699
+3700|Mob_Ape_01|0|??? ??? 3700
+3701|Mob_Ape_01|0|??? ??? 3701
+3702|Mob_Ape_01|0|??? ??? 3702
+3703|Mob_Ape_01|0|??? ??? 3703
+3704|Mob_Ape_01|0|??? ??? 3704
+3705|Mob_Ape_01|0|??? ??? 3705
+3706|Mob_Ape_01|0|??? ??? 3706
+3707|Mob_Ape_01|0|??? ??? 3707
+3708|Mob_Ape_01|0|??? ??? 3708
+3709|Mob_Ape_01|0|??? ??? 3709
+3710|Mob_Ape_01|0|??? ??? 3710
+3711|Mob_Ape_01|0|??? ??? 3711
+3712|Mob_Ape_01|0|??? ??? 3712
+3713|Mob_Ape_01|0|??? ??? 3713
+3714|Mob_Ape_01|0|??? ??? 3714
+3715|Mob_Ape_01|0|??? ??? 3715
+3716|Mob_Ape_01|0|??? ??? 3716
+3717|Mob_Ape_01|0|??? ??? 3717
+3718|Mob_Ape_01|0|??? ??? 3718
+3719|Mob_Ape_01|0|??? ??? 3719
+3720|Mob_Ape_01|0|??? ??? 3720
+3721|Mob_Ape_01|0|??? ??? 3721
+3722|Mob_Ape_01|0|??? ??? 3722
+3723|Mob_Ape_01|0|??? ??? 3723
+3724|Mob_Ape_01|0|??? ??? 3724
+3725|Mob_Ape_01|0|??? ??? 3725
+3726|Mob_Ape_01|0|??? ??? 3726
+3727|Mob_Ape_01|0|??? ??? 3727
+3728|Mob_Ape_01|0|??? ??? 3728
+3729|Mob_Ape_01|0|??? ??? 3729
+3730|Mob_Ape_01|0|??? ??? 3730
+3731|Mob_Ape_01|0|??? ??? 3731
+3732|Mob_Ape_01|0|??? ??? 3732
+3733|Mob_Ape_01|0|??? ??? 3733
+3734|Mob_Ape_01|0|??? ??? 3734
+3735|Mob_Ape_01|0|??? ??? 3735
+3736|Mob_Ape_01|0|??? ??? 3736
+3737|Mob_Ape_01|0|??? ??? 3737
+3738|Mob_Ape_01|0|??? ??? 3738
+3739|Mob_Ape_01|0|??? ??? 3739
+3740|Mob_Ape_01|0|??? ??? 3740
+3741|Mob_Ape_01|0|??? ??? 3741
+3742|Mob_Ape_01|0|??? ??? 3742
+3743|Mob_Ape_01|0|??? ??? 3743
+3744|Mob_Ape_01|0|??? ??? 3744
+3745|Mob_Ape_01|0|??? ??? 3745
+3746|Mob_Ape_01|0|??? ??? 3746
+3747|Mob_Ape_01|0|??? ??? 3747
+3748|Mob_Ape_01|0|??? ??? 3748
+3749|Mob_Ape_01|0|??? ??? 3749
+3750|Mob_Ape_01|0|??? ??? 3750
+3751|Mob_Ape_01|0|??? ??? 3751
+3752|Mob_Ape_01|0|??? ??? 3752
+3753|Mob_Ape_01|0|??? ??? 3753
+3754|Mob_Ape_01|0|??? ??? 3754
+3755|Mob_Ape_01|0|??? ??? 3755
+3756|Mob_Ape_01|0|??? ??? 3756
+3757|Mob_Ape_01|0|??? ??? 3757
+3758|Mob_Ape_01|0|??? ??? 3758
+3759|Mob_Ape_01|0|??? ??? 3759
+3760|Mob_Ape_01|0|??? ??? 3760
+3761|Mob_Ape_01|0|??? ??? 3761
+3762|Mob_Ape_01|0|??? ??? 3762
+3763|Mob_Ape_01|0|??? ??? 3763
+3764|Mob_Ape_01|0|??? ??? 3764
+3765|Mob_Ape_01|0|??? ??? 3765
+3766|Mob_Ape_01|0|??? ??? 3766
+3767|Mob_Ape_01|0|??? ??? 3767
+3768|Mob_Ape_01|0|??? ??? 3768
+3769|Mob_Ape_01|0|??? ??? 3769
+3770|Mob_Ape_01|0|??? ??? 3770
+3771|Mob_Ape_01|0|??? ??? 3771
+3772|Mob_Ape_01|0|??? ??? 3772
+3773|Mob_Ape_01|0|??? ??? 3773
+3774|Mob_Ape_01|0|??? ??? 3774
+3775|Mob_Ape_01|0|??? ??? 3775
+3776|Mob_Ape_01|0|??? ??? 3776
+3777|Mob_Ape_01|0|??? ??? 3777
+3778|Mob_Ape_01|0|??? ??? 3778
+3779|Mob_Ape_01|0|??? ??? 3779
+3780|Mob_Ape_01|0|??? ??? 3780
+3781|Mob_Ape_01|0|??? ??? 3781
+3782|Mob_Ape_01|0|??? ??? 3782
+3783|Mob_Ape_01|0|Tyros E-01
+3784|Mob_Ape_01|0|Tyros H-01
+3785|Mob_Ape_01|0|Tyros E-02
+3786|Mob_Ape_01|0|Tyros F-02
+3787|Mob_Ape_01|0|Tyros A-01
+3788|Mob_Ape_01|0|Tyros C-01
+3789|Mob_Ape_01|0|Tyros B-01
+3790|Mob_Ape_01|0|Tyros F-01
+3791|Mob_Ape_01|0|Tyros G-01
+3792|Mob_Ape_01|0|Tyros H-02
+3793|Mob_Ape_01|0|Tyros A-03
+3794|Mob_Ape_01|0|Tyros B-02
+3795|Mob_Ape_01|0|Tyros B-04
+3796|Mob_Ape_01|0|Tyros C-02
+3797|Mob_Ape_01|0|Tyros A-02
+3798|Mob_Ape_01|0|Tyros A-03
+3799|Mob_Ape_01|0|Tyros C-02
+3800|Mob_Ape_01|0|Tyros C-04
+3801|Mob_Ape_01|0|Tyros C-05
+3802|Mob_Ape_01|0|Tyros D-01
+3803|Mob_Ape_01|0|Tyros D-03
+3804|Mob_Ape_01|0|??? ??? 3804
+3805|Mob_Ape_01|0|??? ??? 3805
+3806|Mob_Ape_01|0|??? ??? 3806
+3807|Mob_Ape_01|0|??? ??? 3807
+3808|Mob_Ape_01|0|??? ??? 3808
+3809|Mob_Ape_01|0|??? ??? 3809
+3810|Mob_Ape_01|0|??? ??? 3810
+3811|Mob_Ape_01|0|??? ??? 3811
+3812|Mob_Ape_01|0|??? ??? 3812
+3813|Mob_Ape_01|0|??? ??? 3813
+3814|Mob_Ape_01|0|??? ??? 3814
+3815|Mob_Ape_01|0|??? ??? 3815
+3816|Mob_Ape_01|0|??? ??? 3816
+3817|Mob_Ape_01|0|??? ??? 3817
+3818|Mob_Ape_01|0|??? ??? 3818
+3819|Mob_Ape_01|0|??? ??? 3819
+3820|Mob_Ape_01|0|??? ??? 3820
+3821|Mob_Ape_01|0|??? ??? 3821
+3822|Mob_Ape_01|0|??? ??? 3822
+3823|Mob_Ape_01|0|??? ??? 3823
+3824|Mob_Ape_01|0|??? ??? 3824
+3825|Mob_Ape_01|0|??? ??? 3825
+3826|Mob_Ape_01|0|??? ??? 3826
+3827|Mob_Ape_01|0|??? ??? 3827
+3828|Mob_Ape_01|0|??? ??? 3828
+3829|Mob_Ape_01|0|??? ??? 3829
+3830|Mob_Ape_01|0|??? ??? 3830
+3831|Mob_Ape_01|0|??? ??? 3831
+3832|Mob_Ape_01|0|??? ??? 3832
+3833|Mob_Ape_01|0|??? ??? 3833
+3834|Mob_Ape_01|0|??? ??? 3834
+3835|Mob_Ape_01|0|??? ??? 3835
+3836|Mob_Ape_01|0|??? ??? 3836
+3837|Mob_Ape_01|0|??? ??? 3837
+3838|Mob_Ape_01|0|??? ??? 3838
+3839|Mob_Ape_01|0|??? ??? 3839
+3840|Mob_Ape_01|0|??? ??? 3840
+3841|Mob_Ape_01|0|??? ??? 3841
+3842|Mob_Ape_01|0|??? ??? 3842
+3843|Mob_Ape_01|0|??? ??? 3843
+3844|Mob_Ape_01|0|??? ??? 3844
+3845|Mob_Ape_01|0|??? ??? 3845
+3846|Mob_Ape_01|0|??? ??? 3846
+3847|Mob_Ape_01|0|??? ??? 3847
+3848|Mob_Ape_01|0|??? ??? 3848
+3849|Mob_Ape_01|0|??? ??? 3849
+3850|Mob_Ape_01|0|??? ??? 3850
+3851|Mob_Ape_01|0|??? ??? 3851
+3852|Mob_Ape_01|0|??? ??? 3852
+3853|Mob_Ape_01|0|??? ??? 3853
+3854|Mob_Ape_01|0|??? ??? 3854
+3855|Mob_Ape_01|0|??? ??? 3855
+3856|Mob_Ape_01|0|Old Stash
+3857|Mob_Ape_01|0|??? ??? 3857
+3858|Mob_Ape_01|0|??? ??? 3858
+3859|Mob_Ape_01|0|??? ??? 3859
+3860|Mob_Ape_01|0|??? ??? 3860
+3861|Mob_Ape_01|0|??? ??? 3861
+3862|Mob_Ape_01|0|??? ??? 3862
+3863|Mob_Ape_01|0|??? ??? 3863
+3864|Mob_Ape_01|0|??? ??? 3864
+3865|Mob_Ape_01|0|??? ??? 3865
+3866|Mob_Ape_01|0|??? ??? 3866
+3867|Mob_Ape_01|0|??? ??? 3867
+3868|Mob_Ape_01|0|??? ??? 3868
+3869|Mob_Ape_01|0|??? ??? 3869
+3870|Mob_Ape_01|0|??? ??? 3870
+3871|Mob_Ape_01|0|??? ??? 3871
+3872|Mob_Ape_01|0|??? ??? 3872
+3873|Mob_Ape_01|0|??? ??? 3873
+3874|Mob_Ape_01|0|??? ??? 3874
+3875|Mob_Ape_01|0|??? ??? 3875
+3876|Mob_Ape_01|0|??? ??? 3876
+3877|Mob_Ape_01|0|??? ??? 3877
+3878|Mob_Ape_01|0|??? ??? 3878
+3879|Mob_Ape_01|0|??? ??? 3879
+3880|Mob_Ape_01|0|??? ??? 3880
+3881|Mob_Ape_01|0|??? ??? 3881
+3882|Mob_Ape_01|0|??? ??? 3882
+3883|Mob_Ape_01|0|??? ??? 3883
+3884|Mob_Ape_01|0|??? ??? 3884
+3885|Mob_Ape_01|0|??? ??? 3885
+3886|Mob_Ape_01|0|??? ??? 3886
+3887|Mob_Ape_01|0|??? ??? 3887
+3888|Mob_Ape_01|0|??? ??? 3888
+3889|Mob_Ape_01|0|??? ??? 3889
+3890|Mob_Ape_01|0|??? ??? 3890
+3891|Mob_Ape_01|0|??? ??? 3891
+3892|Mob_Ape_01|0|??? ??? 3892
+3893|Mob_Ape_01|0|??? ??? 3893
+3894|Mob_Ape_01|0|??? ??? 3894
+3895|Mob_Ape_01|0|??? ??? 3895
+3896|Mob_Ape_01|0|??? ??? 3896
+3897|Mob_Ape_01|0|??? ??? 3897
+3898|Mob_Ape_01|0|??? ??? 3898
+3899|Mob_Ape_01|0|??? ??? 3899
+3900|Mob_Ape_01|0|??? ??? 3900
+3901|Mob_Ape_01|0|??? ??? 3901
+3902|Mob_Ape_01|0|??? ??? 3902
+3903|Mob_Ape_01|0|??? ??? 3903
+3904|Mob_Ape_01|0|??? ??? 3904
+3905|Mob_Ape_01|0|??? ??? 3905
+3906|Mob_Ape_01|0|??? ??? 3906
+3907|Mob_Ape_01|0|??? ??? 3907
+3908|Mob_Ape_01|0|??? ??? 3908
+3909|Mob_Ape_01|0|??? ??? 3909
+3910|Mob_Ape_01|0|??? ??? 3910
+3911|Mob_Ape_01|0|??? ??? 3911
+3912|Mob_Ape_01|0|??? ??? 3912
+3913|Mob_Ape_01|0|??? ??? 3913
+3914|Mob_Ape_01|0|??? ??? 3914
+3915|Mob_Ape_01|0|??? ??? 3915
+3916|Mob_Ape_01|0|??? ??? 3916
+3917|Mob_Ape_01|0|??? ??? 3917
+3918|Mob_Ape_01|0|??? ??? 3918
+3919|Mob_Ape_01|0|??? ??? 3919
+3920|Mob_Ape_01|0|??? ??? 3920
+3921|Mob_Ape_01|0|??? ??? 3921
+3922|Mob_Ape_01|0|??? ??? 3922
+3923|Mob_Ape_01|0|??? ??? 3923
+3924|Mob_Ape_01|0|??? ??? 3924
+3925|Mob_Ape_01|0|??? ??? 3925
+3926|Mob_Ape_01|0|??? ??? 3926
+3927|Mob_Ape_01|0|??? ??? 3927
+3928|Mob_Ape_01|0|??? ??? 3928
+3929|Mob_Ape_01|0|??? ??? 3929
+3930|Mob_Ape_01|0|??? ??? 3930
+3931|Mob_Ape_01|0|??? ??? 3931
+3932|Mob_Ape_01|0|??? ??? 3932
+3933|Mob_Ape_01|0|??? ??? 3933
+3934|Mob_Ape_01|0|??? ??? 3934
+3935|Mob_Ape_01|0|??? ??? 3935
+3936|Mob_Ape_01|0|??? ??? 3936
+3937|Mob_Ape_01|0|??? ??? 3937
+3938|Mob_Ape_01|0|??? ??? 3938
+3939|Mob_Ape_01|0|??? ??? 3939
+3940|Mob_Ape_01|0|??? ??? 3940
+3941|Mob_Ape_01|0|??? ??? 3941
+3942|Mob_Ape_01|0|??? ??? 3942
+3943|Mob_Ape_01|0|??? ??? 3943
+3944|Mob_Ape_01|0|??? ??? 3944
+3945|Mob_Ape_01|0|??? ??? 3945
+3946|Mob_Ape_01|0|??? ??? 3946
+3947|Mob_Ape_01|0|??? ??? 3947
+3948|Mob_Ape_01|0|??? ??? 3948
+3949|Mob_Ape_01|0|??? ??? 3949
+3950|Mob_Ape_01|0|??? ??? 3950
+3951|Mob_Ape_01|0|??? ??? 3951
+3952|Mob_Ape_01|0|??? ??? 3952
+3953|Mob_Ape_01|0|??? ??? 3953
+3954|Mob_Ape_01|0|??? ??? 3954
+3955|Mob_Ape_01|0|??? ??? 3955
+3956|Mob_Ape_01|0|??? ??? 3956
+3957|Mob_Ape_01|0|??? ??? 3957
+3958|Mob_Ape_01|0|??? ??? 3958
+3959|Mob_Ape_01|0|??? ??? 3959
+3960|Mob_Ape_01|0|??? ??? 3960
+3961|Mob_Ape_01|0|??? ??? 3961
+3962|Mob_Ape_01|0|??? ??? 3962
+3963|Mob_Ape_01|0|??? ??? 3963
+3964|Mob_Ape_01|0|??? ??? 3964
+3965|Mob_Ape_01|0|??? ??? 3965
+3966|Mob_Ape_01|0|??? ??? 3966
+3967|Mob_Ape_01|0|??? ??? 3967
+3968|Mob_Ape_01|0|??? ??? 3968
+3969|Mob_Ape_01|0|??? ??? 3969
+3970|Mob_Ape_01|0|??? ??? 3970
+3971|Mob_Ape_01|0|??? ??? 3971
+3972|Mob_Ape_01|0|??? ??? 3972
+3973|Mob_Ape_01|0|??? ??? 3973
+3974|Mob_Ape_01|0|??? ??? 3974
+3975|Mob_Ape_01|0|??? ??? 3975
+3976|Mob_Ape_01|0|??? ??? 3976
+3977|Mob_Ape_01|0|??? ??? 3977
+3978|M_ev12_01_a01|60|Trol del Polo (Furia)
+3979|Mob_Trol1_santa|60|Trol Polo (Luz)
+3980|M_ev12_01_a01|79|Trol Maligno (Furia)
+3981|Mob_Trol1_santa|79|Trol Maligno (Luz)
+3982|M_13CM_01|83|Cabra Navidena (Furia)
+3983|M_13CM_01|83|Cabra Navidena (Luz)
+3984|Mob_Ape_01|0|??? ??? 3984
+3985|Mob_Ape_01|0|??? ??? 3985
+3986|Mob_Ape_01|0|??? ??? 3986
+3987|Mob_Ape_01|0|??? ??? 3987
+3988|Mob_Ape_01|0|??? ??? 3988
+3989|Mob_Ape_01|0|??? ??? 3989
+3990|Mob_Ape_01|0|??? ??? 3990
+3991|Mob_Ape_01|0|??? ??? 3991
+3992|Mob_Ape_01|0|??? ??? 3992
+3993|Mob_Ape_01|0|??? ??? 3993
+3994|Mob_Ape_01|0|??? ??? 3994
+3995|Mob_Ape_01|0|??? ??? 3995
+3996|Mob_Ape_01|0|??? ??? 3996
+3997|Mob_Ape_01|0|??? ??? 3997
+3998|Mob_Ape_01|0|??? ??? 3998
+3999|Mob_Ape_01|0|??? ??? 3999
+4000|pet_01_b01|0|Aguila
+4001|pet_01_a01|1|aquila
+4002|pet_02_a01|1|comadreja
+4003|pet_03_a01|1|buho
+4004|pet_04_a01|1|lobo feroz
+4005|pet_05_a01|1|raptor
+4006|pet_06_a01|1|comadreha blanca
+4007|Mob_Golem10|0|golem rojo
+4008|Mob_Golem3|0|golem verde
+4009|Mob_Golem6|0|golem azul
+4010|Mob_Golem11|0|golem dorado
+4011|mob_Cnmon03|0|leon blanco
+4012|M_ev10_01_a01|0|albitro
+4013|Mob_Scorp04|0|cangrejo
+4014|Mob_chick01|0|gallo
+4015|Mob_Toad_03|0|rana
+4016|Mob_Grudge_01|0|lady
+4017|china13|0|tarantula
+4018|ch4|0|mujer arana
+4019|Mob_Deathknight|0|caballo
+4020|Mob_Trol2_02|0|orco
+4021|Mob_Grudge_03|0|ladyy
+4022|Mob_Forima1|0|espadachin
+4023|Mob_Pilate5|0|gordo
+4024|Mob_Mouse_Gold|0|rata
+4025|Mob_NewYearCow_02|0|toro
+4026|M_A8B8_26_a01|0|franki
+4027|M_14HW_zombi|0|zombi
+4028|ev_13HW_pet_01|1|espanta pajaros
+4029|ev_13HW_pet_02|1|payaso
+4030|M_SheepSmall_a01|1|0veja blanca
+4031|M_SheepSmall_b01|1|oveja maron
+4032|M_SheepSmall_c01|1|oveja negra
+4033|M_ev11_01|1|conejo blanco
+4034|Mob_Hen|1|gallina blanca
+4035|pet_08_a01|0|Panda
+4036|pet_09_a01|0|Bebe PANDA
+4037|pet_10_a01|0|Mk-1
+4038|Mob_73_Bear_02_a01|0|Mk-2
+4039|pet_12_a01|0|MK-3
+4040|Mob_73_Cnmon_a01|0|MK-4
+4041|pet_14_a01|0|MK-5
+4042|pet_15_a01|0|MK-6
+4043|pet_16_a01|0|MK-7
+4044|vlmf_01|0|MK-8
+4045|tyro_mix_01|0|MK-9
+4046|tyro2X_type2_01|0|MK-10
+4047|Mob_Undine|0|Draculina
+4048|Mob_Sylph|0|Corupta
+4049|3yr_TeddyBear_Basic|1|tedy b
+4050|3yr_TeddyBear_Moon|1|tedym
+4051|3yr_TeddyBear_White|1|tedy w
+4052|Mob_Ghost_01|1|gost
+4053|Mob_Hatch_02|1|dragon bebe
+4054|Mob_Wolf_03|1|lobo
+4055|Mob_Wolf_09|1|lobo gris
+4056|pet_maddog_a01|1|pero blanco
+4057|pet_maddog_c01|1|pero verde
+4058|pet_maddog_b01|1|pero lila
+4059|M_Monkey_B01|1|cesar
+4060|chi6|0|MK-11
+4061|M_SheepBoss|0|Cabra
+4062|chi17|0|MK-8
+4063|Mob_Jagu_05|0|tigre blanco
+4064|chi18|0|enano
+4065|chi19|0|pet guardia
+4066|chi20|0|pixi
+4067|chi21|0|bruja
+4068|Mob_DIKE_F_NU|0|diosa furia
+4069|Mob_DIKE_L_NU|0|diosa luz
+4070|chi22|0|buro
+4071|chi23|0|larva
+4072|chi24|0|pantera negra
+4073|chi25|0|habali
+4074|chi27|0|pirata
+4075|Mob_WereBear_01|0|oso armado
+4076|chi28|0|pixi rosa
+4077|Mob_Succubus_07|0|diabla
+4078|Mob_WereTiger_01|0|tigre armado
+4079|chi30|0|serafo
+4080|chi29|0|rex verde
+4081|chi31|0|rex negro
+4082|chi33|0|montura
+4083|chi34|0|boss
+4084|Mob_matew_02|0|serafina
+4085|m_dab7_05_a01|0|vanus
+4086|m_dR2Dun1_01_b01|0|criptic
+4087|m_dab7_04_a01|0|queen
+4088|M_ev10_01_a01_nig|0|buho negro
+4089|pet_01_a01|0|Aguila
+4090|china1|0|dragon
+4091|china4|0|Funko
+4092|china3|0|rana
+4093|china5|0|rex
+4094|china7|0|tigrex
+4095|china8|0|shandocan
+4096|china9|0|ciber rino
+4097|china10|0|ave
+4098|china11|0|3 cabesas
+4099|chi26|0|ice
+4100|china14|0|conejo
+4101|chi1|0|fruta
+4102|chi2|0|huski
+4103|chi3|0|Litle bear
+4104|ch4|0|monster
+4105|chi5|0|oveja
+4106|chi11|0|manga
+4107|china13|0|??? ? 4107
+4108|china6|0|??? ? 4108
+4109|ch4|0|??? ? 4109
+4110|chi6|0|??? ? 4110
+4111|chi7|0|??? ? 4111
+4112|chi8|0|??? ? 4112
+4113|chi9|0|??? ? 4113
+4114|chi10|0|??? ? 4114
+4115|chi12|0|??? ? 4115
+4116|chi13|0|??? ? 4116
+4117|chi14|0|??? ? 4117
+4118|chi15|0|??? ? 4118
+4119|chi16|0|??? ? 4119
+4120|chi17|0|??? ? 4120
+4121|chi18|0|??? ? 4121
+4122|chi19|0|??? ? 4122
+4123|chi20|0|??? ? 4123
+4124|chi21|0|??? ? 4124
+4125|chi22|0|??? ? 4125
+4126|chi23|0|??? ? 4126
+4127|chi24|0|??? ? 4127
+4128|chi25|0|??? ? 4128
+4129|chi26|0|??? ? 4129
+4130|chi27|0|??? ? 4130
+4131|chi28|0|??? ? 4131
+4132|chi29|0|??? ? 4132
+4133|chi30|0|??? ? 4133
+4134|chi31|0|??? ? 4134
+4135|chi32|0|??? ? 4135
+4136|chi33|0|??? ? 4136
+4137|chi34|0|??? ? 4137
+4138|chi35|0|??? ? 4138
+4139|chi37|0|??? ? 4139
+4140|chi39|0|??? ? 4140
+4141|Mob_Gbln_05|0|??? ? 4141
+4142|Mob_Zomb_01|0|??? ? 4142
+4143|Mob_Leopardess_01|0|??? ? 4143
+4144|Mob_Succubus|0|??? ? 4144
+4145|Mob_Mare_01|0|??? ? 4145
+4146|Mob_Shaiyawood_01|0|??? ? 4146
+4147|chi42|0|??? ? 4147
+4148|chi44|0|??? ? 4148
+4149|Mob_Arachne_01|0|??? ? 4149
+4150|Mob_Witch_01|0|??? ? 4150
+4151|Mob_Grudge_01|0|??? ? 4151
+4152|Mob_Asmo_01|0|??? ? 4152
+4153|Mob_Undead3_01|0|??? ? 4153
+4154|Mob_Undead7_01|0|??? ? 4154
+4155|chi45|0|??? ? 4155
+4156|Mob_Ape_01|0|??? ? 4156
+4157|Mob_Ape_01|0|??? ? 4157
+4158|Mob_Ape_01|0|??? ? 4158
+4159|Mob_Ape_01|0|??? ? 4159
+4160|Mob_Ape_01|0|??? ? 4160
+4161|Mob_Ape_01|0|??? ? 4161
+4162|Mob_Ape_01|0|??? ? 4162
+4163|Mob_Ape_01|0|??? ? 4163
+4164|Mob_Ape_01|0|??? ? 4164
+4165|Mob_Ape_01|0|??? ? 4165
+4166|Mob_Ape_01|0|??? ? 4166
+4167|Mob_Ape_01|0|??? ? 4167
+4168|Mob_Ape_01|0|??? ? 4168
+4169|Mob_Ape_01|0|??? ? 4169
+4170|Mob_Ape_01|0|??? ? 4170
+4171|Mob_Ape_01|0|??? ? 4171
+4172|Mob_Ape_01|0|??? ? 4172
+4173|Mob_Ape_01|0|??? ? 4173
+4174|Mob_Ape_01|0|??? ? 4174
+4175|Mob_Ape_01|0|??? ? 4175
+4176|Mob_Ape_01|0|??? ? 4176
+4177|Mob_Ape_01|0|??? ? 4177
+4178|Mob_Ape_01|0|??? ? 4178
+4179|Mob_Ape_01|0|??? ? 4179
+4180|Mob_Ape_01|0|??? ? 4180
+4181|Mob_Ape_01|0|??? ? 4181
+4182|Mob_Ape_01|0|??? ? 4182
+4183|Mob_Ape_01|0|??? ? 4183
+4184|Mob_Ape_01|0|??? ? 4184
+4185|Mob_Ape_01|0|??? ? 4185
+4186|Mob_Ape_01|0|??? ? 4186
+4187|Mob_Ape_01|0|??? ? 4187
+4188|Mob_Ape_01|0|??? ? 4188
+4189|Mob_Ape_01|0|??? ? 4189
+4190|Mob_Ape_01|0|??? ? 4190
+4191|Mob_Ape_01|0|??? ? 4191
+4192|Mob_Ape_01|0|??? ? 4192
+4193|Mob_Ape_01|0|??? ? 4193
+4194|Mob_Ape_01|0|??? ? 4194
+4195|Mob_Ape_01|0|??? ? 4195
+4196|Mob_Ape_01|0|??? ? 4196
+4197|Mob_Ape_01|0|??? ? 4197
+4198|Mob_Ape_01|0|??? ? 4198
+4199|Mob_Ape_01|0|??? ? 4199
+4200|Mob_Ape_01|0|??? ? 4200
+4201|Mob_Ape_01|0|??? ? 4201
+4202|Mob_Ape_01|0|??? ? 4202
+4203|Mob_Ape_01|0|??? ? 4203
+4204|Mob_Ape_01|0|??? ? 4204
+4205|Mob_Ape_01|0|??? ? 4205
+4206|Mob_Ape_01|0|??? ? 4206
+4207|Mob_Ape_01|0|??? ? 4207
+4208|Mob_Ape_01|0|??? ? 4208
+4209|Mob_Ape_01|0|??? ? 4209
+4210|Mob_Ape_01|0|??? ? 4210
+4211|Mob_Ape_01|0|??? ? 4211
+4212|Mob_Ape_01|0|??? ? 4212
+4213|Mob_Ape_01|0|??? ? 4213
+4214|Mob_Ape_01|0|??? ? 4214
+4215|Mob_Ape_01|0|??? ? 4215
+4216|Mob_Ape_01|0|??? ? 4216
+4217|Mob_Ape_01|0|??? ? 4217
+4218|Mob_Ape_01|0|??? ? 4218
+4219|Mob_Ape_01|0|??? ? 4219
+4220|Mob_Ape_01|0|??? ? 4220
+4221|Mob_Ape_01|0|??? ? 4221
+4222|Mob_Ape_01|0|??? ? 4222
+4223|Mob_Ape_01|0|??? ? 4223
+4224|Mob_Ape_01|0|??? ? 4224
+4225|Mob_Ape_01|0|??? ? 4225
+4226|Mob_Ape_01|0|??? ? 4226
+4227|Mob_Ape_01|0|??? ? 4227
+4228|Mob_Ape_01|0|??? ? 4228
+4229|Mob_Ape_01|0|??? ? 4229
+4230|Mob_Ape_01|0|??? ? 4230
+4231|Mob_Ape_01|0|??? ? 4231
+4232|Mob_Ape_01|0|??? ? 4232
+4233|Mob_Ape_01|0|??? ? 4233
+4234|Mob_Ape_01|0|??? ? 4234
+4235|Mob_Ape_01|0|??? ? 4235
+4236|Mob_Ape_01|0|??? ? 4236
+4237|Mob_Ape_01|0|??? ? 4237
+4238|Mob_Ape_01|0|??? ? 4238
+4239|Mob_Ape_01|0|??? ? 4239
+4240|Mob_Ape_01|0|??? ? 4240
+4241|Mob_Ape_01|0|??? ? 4241
+4242|Mob_Ape_01|0|??? ? 4242
+4243|Mob_Ape_01|0|??? ? 4243
+4244|Mob_Ape_01|0|??? ? 4244
+4245|Mob_Ape_01|0|??? ? 4245
+4246|Mob_Ape_01|0|??? ? 4246
+4247|Mob_Ape_01|0|??? ? 4247
+4248|Mob_Ape_01|0|??? ? 4248
+4249|Mob_Ape_01|0|??? ? 4249
+4250|Mob_Ape_01|0|??? ? 4250
+4251|Mob_Ape_01|0|??? ? 4251
+4252|Mob_Ape_01|0|??? ? 4252
+4253|Mob_Ape_01|0|??? ? 4253
+4254|Mob_Ape_01|0|??? ? 4254
+4255|Mob_Ape_01|0|??? ? 4255
+4256|Mob_Ape_01|0|??? ? 4256
+4257|Mob_Ape_01|0|??? ? 4257
+4258|Mob_Ape_01|0|??? ? 4258
+4259|Mob_Ape_01|0|??? ? 4259
+4260|Mob_Ape_01|0|??? ? 4260
+4261|Mob_Ape_01|0|??? ? 4261
+4262|Mob_Ape_01|0|??? ? 4262
+4263|Mob_Ape_01|0|??? ? 4263
+4264|Mob_Ape_01|0|??? ? 4264
+4265|Mob_Ape_01|0|??? ? 4265
+4266|Mob_Ape_01|0|??? ? 4266
+4267|Mob_Ape_01|0|??? ? 4267
+4268|Mob_Ape_01|0|??? ? 4268
+4269|Mob_Ape_01|0|??? ? 4269
+4270|Mob_Ape_01|0|??? ? 4270
+4271|Mob_Ape_01|0|??? ? 4271
+4272|Mob_Ape_01|0|??? ? 4272
+4273|Mob_Ape_01|0|??? ? 4273
+4274|Mob_Ape_01|0|??? ? 4274
+4275|Mob_Ape_01|0|??? ? 4275
+4276|Mob_Ape_01|0|??? ? 4276
+4277|Mob_Ape_01|0|??? ? 4277
+4278|Mob_Ape_01|0|??? ? 4278
+4279|Mob_Ape_01|0|??? ? 4279
+4280|Mob_Ape_01|0|??? ? 4280
+4281|Mob_Ape_01|0|??? ? 4281
+4282|Mob_Ape_01|0|??? ? 4282
+4283|Mob_Ape_01|0|??? ? 4283
+4284|Mob_Ape_01|0|??? ? 4284
+4285|Mob_Ape_01|0|??? ? 4285
+4286|Mob_Ape_01|0|??? ? 4286
+4287|Mob_Ape_01|0|??? ? 4287
+4288|Mob_Ape_01|0|??? ? 4288
+4289|Mob_Ape_01|0|??? ? 4289
+4290|Mob_Ape_01|0|??? ? 4290
+4291|Mob_Ape_01|0|??? ? 4291
+4292|Mob_Ape_01|0|??? ? 4292
+4293|Mob_Ape_01|0|??? ? 4293
+4294|Mob_Ape_01|0|??? ? 4294
+4295|Mob_Ape_01|0|??? ? 4295
+4296|Mob_Ape_01|0|??? ? 4296
+4297|Mob_Ape_01|0|??? ? 4297
+4298|Mob_Ape_01|0|??? ? 4298
+4299|Mob_Ape_01|0|??? ? 4299
+4300|Mob_Ape_01|0|??? ? 4300
+4301|Mob_Ape_01|0|??? ? 4301
+4302|Mob_Ape_01|0|??? ? 4302
+4303|Mob_Ape_01|0|??? ? 4303
+4304|Mob_Ape_01|0|??? ? 4304
+4305|Mob_Ape_01|0|??? ? 4305
+4306|Mob_Ape_01|0|??? ? 4306
+4307|Mob_Ape_01|0|??? ? 4307
+4308|Mob_Ape_01|0|??? ? 4308
+4309|Mob_Ape_01|0|??? ? 4309
+4310|Mob_Ape_01|0|??? ? 4310
+4311|Mob_Ape_01|0|??? ? 4311
+4312|Mob_Ape_01|0|??? ? 4312
+4313|Mob_Ape_01|0|??? ? 4313
+4314|Mob_Ape_01|0|??? ? 4314
+4315|Mob_Ape_01|0|??? ? 4315
+4316|Mob_Ape_01|0|??? ? 4316
+4317|Mob_Ape_01|0|??? ? 4317
+4318|Mob_Ape_01|0|??? ? 4318
+4319|Mob_Ape_01|0|??? ? 4319
+4320|Mob_Ape_01|0|??? ? 4320
+4321|Mob_Ape_01|0|??? ? 4321
+4322|Mob_Ape_01|0|??? ? 4322
+4323|Mob_Ape_01|0|??? ? 4323
+4324|Mob_Ape_01|0|??? ? 4324
+4325|Mob_Ape_01|0|??? ? 4325
+4326|Mob_Ape_01|0|??? ? 4326
+4327|Mob_Ape_01|0|??? ? 4327
+4328|Mob_Ape_01|0|??? ? 4328
+4329|Mob_Ape_01|0|??? ? 4329
+4330|Mob_Ape_01|0|??? ? 4330
+4331|Mob_Ape_01|0|??? ? 4331
+4332|Mob_Ape_01|0|??? ? 4332
+4333|Mob_Ape_01|0|??? ? 4333
+4334|Mob_Ape_01|0|??? ? 4334
+4335|Mob_Ape_01|0|??? ? 4335
+4336|Mob_Ape_01|0|??? ? 4336
+4337|Mob_Ape_01|0|??? ? 4337
+4338|Mob_Ape_01|0|??? ? 4338
+4339|Mob_Ape_01|0|??? ? 4339
+4340|Mob_Ape_01|0|??? ? 4340
+4341|Mob_Ape_01|0|??? ? 4341
+4342|Mob_Ape_01|0|??? ? 4342
+4343|Mob_Ape_01|0|??? ? 4343
+4344|Mob_Ape_01|0|??? ? 4344
+4345|Mob_Ape_01|0|??? ? 4345
+4346|Mob_Ape_01|0|??? ? 4346
+4347|Mob_Ape_01|0|??? ? 4347
+4348|Mob_Ape_01|0|??? ? 4348
+4349|Mob_Ape_01|0|??? ? 4349
+4350|Mob_Ape_01|0|??? ? 4350
+4351|Mob_Ape_01|0|??? ? 4351
+4352|Mob_Ape_01|0|??? ? 4352
+4353|Mob_Ape_01|0|??? ? 4353
+4354|Mob_Ape_01|0|??? ? 4354
+4355|Mob_Ape_01|0|??? ? 4355
+4356|Mob_Ape_01|0|??? ? 4356
+4357|Mob_Ape_01|0|??? ? 4357
+4358|Mob_Ape_01|0|??? ? 4358
+4359|Mob_Ape_01|0|??? ? 4359
+4360|Mob_Ape_01|0|??? ? 4360
+4361|Mob_Ape_01|0|??? ? 4361
+4362|Mob_Ape_01|0|??? ? 4362
+4363|Mob_Ape_01|0|??? ? 4363
+4364|Mob_Ape_01|0|??? ? 4364
+4365|Mob_Ape_01|0|??? ? 4365
+4366|Mob_Ape_01|0|??? ? 4366
+4367|Mob_Ape_01|0|??? ? 4367
+4368|Mob_Ape_01|0|??? ? 4368
+4369|Mob_Ape_01|0|??? ? 4369
+4370|Mob_Ape_01|0|??? ? 4370
+4371|Mob_Ape_01|0|??? ? 4371
+4372|Mob_Ape_01|0|??? ? 4372
+4373|Mob_Ape_01|0|??? ? 4373
+4374|Mob_Ape_01|0|??? ? 4374
+4375|Mob_Ape_01|0|??? ? 4375
+4376|Mob_Ape_01|0|??? ? 4376
+4377|Mob_Ape_01|0|??? ? 4377
+4378|Mob_Ape_01|0|??? ? 4378
+4379|Mob_Ape_01|0|??? ? 4379
+4380|Mob_Ape_01|0|??? ? 4380
+4381|Mob_Ape_01|0|??? ? 4381
+4382|Mob_Ape_01|0|??? ? 4382
+4383|Mob_Ape_01|0|??? ? 4383
+4384|Mob_Ape_01|0|??? ? 4384
+4385|Mob_Ape_01|0|??? ? 4385
+4386|Mob_Ape_01|0|??? ? 4386
+4387|Mob_Ape_01|0|??? ? 4387
+4388|Mob_Ape_01|0|??? ? 4388
+4389|Mob_Ape_01|0|??? ? 4389
+4390|Mob_Ape_01|0|??? ? 4390
+4391|Mob_Ape_01|0|??? ? 4391
+4392|Mob_Ape_01|0|??? ? 4392
+4393|Mob_Ape_01|0|??? ? 4393
+4394|Mob_Ape_01|0|??? ? 4394
+4395|Mob_Ape_01|0|??? ? 4395
+4396|Mob_Ape_01|0|??? ? 4396
+4397|Mob_Ape_01|0|??? ? 4397
+4398|Mob_Ape_01|0|??? ? 4398
+4399|Mob_Ape_01|0|??? ? 4399
+4400|Mob_Ape_01|0|??? ? 4400
+4401|Mob_Ape_01|0|??? ? 4401
+4402|Mob_Ape_01|0|??? ? 4402
+4403|Mob_Ape_01|0|??? ? 4403
+4404|Mob_Ape_01|0|??? ? 4404
+4405|Mob_Ape_01|0|??? ? 4405
+4406|Mob_Ape_01|0|??? ? 4406
+4407|Mob_Ape_01|0|??? ? 4407
+4408|Mob_Ape_01|0|??? ? 4408
+4409|Mob_Ape_01|0|??? ? 4409
+4410|Mob_Ape_01|0|??? ? 4410
+4411|Mob_Ape_01|0|??? ? 4411
+4412|Mob_Ape_01|0|??? ? 4412
+4413|Mob_Ape_01|0|??? ? 4413
+4414|Mob_Ape_01|0|??? ? 4414
+4415|Mob_Ape_01|0|??? ? 4415
+4416|Mob_Ape_01|0|??? ? 4416
+4417|Mob_Ape_01|0|??? ? 4417
+4418|Mob_Ape_01|0|??? ? 4418
+4419|Mob_Ape_01|0|??? ? 4419
+4420|Mob_Ape_01|0|??? ? 4420
+4421|Mob_Ape_01|0|??? ? 4421
+4422|Mob_Ape_01|0|??? ? 4422
+4423|Mob_Ape_01|0|??? ? 4423
+4424|Mob_Ape_01|0|??? ? 4424
+4425|Mob_Ape_01|0|??? ? 4425
+4426|Mob_Ape_01|0|??? ? 4426
+4427|Mob_Ape_01|0|??? ? 4427
+4428|Mob_Ape_01|0|??? ? 4428
+4429|Mob_Ape_01|0|??? ? 4429
+4430|Mob_Ape_01|0|??? ? 4430
+4431|Mob_Ape_01|0|??? ? 4431
+4432|Mob_Ape_01|0|??? ? 4432
+4433|Mob_Ape_01|0|??? ? 4433
+4434|Mob_Ape_01|0|??? ? 4434
+4435|Mob_Ape_01|0|??? ? 4435
+4436|Mob_Ape_01|0|??? ? 4436
+4437|Mob_Ape_01|0|??? ? 4437
+4438|Mob_Ape_01|0|??? ? 4438
+4439|Mob_Ape_01|0|??? ? 4439
+4440|Mob_Ape_01|0|??? ? 4440
+4441|Mob_Ape_01|0|??? ? 4441
+4442|Mob_Ape_01|0|??? ? 4442
+4443|Mob_Ape_01|0|??? ? 4443
+4444|Mob_Ape_01|0|??? ? 4444
+4445|Mob_Ape_01|0|??? ? 4445
+4446|Mob_Ape_01|0|??? ? 4446
+4447|Mob_Ape_01|0|??? ? 4447
+4448|Mob_Ape_01|0|??? ? 4448
+4449|Mob_Ape_01|0|??? ? 4449
+4450|Mob_Ape_01|0|??? ? 4450
+4451|Mob_Ape_01|0|??? ? 4451
+4452|Mob_Ape_01|0|??? ? 4452
+4453|Mob_Ape_01|0|??? ? 4453
+4454|Mob_Ape_01|0|??? ? 4454
+4455|Mob_Ape_01|0|??? ? 4455
+4456|Mob_Ape_01|0|??? ? 4456
+4457|Mob_Ape_01|0|??? ? 4457
+4458|Mob_Ape_01|0|??? ? 4458
+4459|Mob_Ape_01|0|??? ? 4459
+4460|Mob_Ape_01|0|??? ? 4460
+4461|Mob_Ape_01|0|??? ? 4461
+4462|Mob_Ape_01|0|??? ? 4462
+4463|Mob_Ape_01|0|??? ? 4463
+4464|Mob_Ape_01|0|??? ? 4464
+4465|Mob_Ape_01|0|??? ? 4465
+4466|Mob_Ape_01|0|??? ? 4466
+4467|Mob_Ape_01|0|??? ? 4467
+4468|Mob_Ape_01|0|??? ? 4468
+4469|Mob_Ape_01|0|??? ? 4469
+4470|Mob_Ape_01|0|??? ? 4470
+4471|Mob_Ape_01|0|??? ? 4471
+4472|Mob_Ape_01|0|??? ? 4472
+4473|Mob_Ape_01|0|??? ? 4473
+4474|Mob_Ape_01|0|??? ? 4474
+4475|Mob_Ape_01|0|??? ? 4475
+4476|Mob_Ape_01|0|??? ? 4476
+4477|Mob_Ape_01|0|??? ? 4477
+4478|Mob_Ape_01|0|??? ? 4478
+4479|Mob_Ape_01|0|??? ? 4479
+4480|Mob_Ape_01|0|??? ? 4480
+4481|Mob_Ape_01|0|??? ? 4481
+4482|Mob_Ape_01|0|??? ? 4482
+4483|Mob_Ape_01|0|??? ? 4483
+4484|Mob_Ape_01|0|??? ? 4484
+4485|Mob_Ape_01|0|??? ? 4485
+4486|Mob_Ape_01|0|??? ? 4486
+4487|Mob_Ape_01|0|??? ? 4487
+4488|Mob_Ape_01|0|??? ? 4488
+4489|Mob_Ape_01|0|??? ? 4489
+4490|Mob_Ape_01|0|??? ? 4490
+4491|Mob_Ape_01|0|??? ? 4491
+4492|Mob_Ape_01|0|??? ? 4492
+4493|Mob_Ape_01|0|??? ? 4493
+4494|Mob_Ape_01|0|??? ? 4494
+4495|Mob_Ape_01|0|??? ? 4495
+4496|Mob_Ape_01|0|??? ? 4496
+4497|Mob_Ape_01|0|??? ? 4497
+4498|Mob_Ape_01|0|??? ? 4498
+4499|Mob_Ape_01|0|??? ? 4499
+4500|Mob_Ape_01|0|??? ? 4500
+4501|Mob_Ape_01|0|??? ? 4501
+4502|Mob_Ape_01|0|??? ? 4502
+4503|Mob_Ape_01|0|??? ? 4503
+4504|Mob_Ape_01|0|??? ? 4504
+4505|Mob_Ape_01|0|??? ? 4505
+4506|Mob_Ape_01|0|??? ? 4506
+4507|Mob_Ape_01|0|??? ? 4507
+4508|Mob_Ape_01|0|??? ? 4508
+4509|Mob_Ape_01|0|??? ? 4509
+4510|Mob_Ape_01|0|??? ? 4510
+4511|Mob_Ape_01|0|???? ?? CT-11
+4512|Mob_Ape_01|0|???? ?? ST-12
+4513|Mob_Ape_01|0|???? ?? SD-13
+4514|Mob_Ape_01|0|???? ?? SD-14
+4515|Mob_Ape_01|0|???? ?? SD-15
+4516|Mob_Ape_01|0|???? ?? SD-16
+4517|Mob_Ape_01|0|???? A-17
+4518|Mob_Ape_01|0|???? A-18
+4519|Mob_Ape_01|0|???? A-19
+4520|Mob_Ape_01|0|???? A-20
+4521|Mob_Ape_01|0|???? B-21
+4522|Mob_Ape_01|0|???? B-22
+4523|Mob_Ape_01|0|???? B-23
+4524|Mob_Ape_01|0|???? B-24
+4525|Mob_Ape_01|0|???? C-25
+4526|Mob_Ape_01|0|???? C-26
+4527|Mob_Ape_01|0|???? C-27
+4528|Mob_Ape_01|0|???? C-28
+4529|Mob_Ape_01|0|???? D-29
+4530|Mob_Ape_01|0|???? D-30
+4531|Mob_Ape_01|0|???? D-31
+4532|Mob_Ape_01|0|???? E-32
+4533|Mob_Ape_01|0|???? E-33
+4534|Mob_Ape_01|0|???? F-34
+4535|Mob_Ape_01|0|???? F-35
+4536|Mob_Ape_01|0|???? G-36
+4537|Mob_Ape_01|0|???? G-37
+4538|Mob_Ape_01|0|???? H-38
+4539|Mob_Ape_01|0|???? H-39
+4540|Mob_Ape_01|0|???? ?? CT-40
+4541|Mob_Ape_01|0|???? ?? ST-41
+4542|Mob_Ape_01|0|???? ?? CT-42
+4543|Mob_Ape_01|0|???? ?? ST-43
+4544|Mob_Ape_01|0|???? ?? CT-44
+4545|Mob_Ape_01|0|???? ?? ST-45
+4546|Mob_Ape_01|0|???? A-45
+4547|Mob_Ape_01|0|???? A-47
+4548|Mob_Ape_01|0|???? A-48
+4549|Mob_Ape_01|0|???? A-49
+4550|Mob_Ape_01|0|???? B-50
+4551|Mob_Ape_01|0|???? B-51
+4552|Mob_Ape_01|0|???? B-52
+4553|Mob_Ape_01|0|???? B-53
+4554|Mob_Ape_01|0|???? C-54
+4555|Mob_Ape_01|0|???? C-55
+4556|Mob_Ape_01|0|???? C-56
+4557|Mob_Ape_01|0|???? C-57
+4558|Mob_Ape_01|0|???? D-58
+4559|Mob_Ape_01|0|???? D-59
+4560|Mob_Ape_01|0|???? D-60
+4561|Mob_Ape_01|0|???? E-61
+4562|Mob_Ape_01|0|???? E-62
+4563|Mob_Ape_01|0|???? F-63
+4564|Mob_Ape_01|0|???? F-64
+4565|Mob_Ape_01|0|???? G-65
+4566|Mob_Ape_01|0|???? G-66
+4567|Mob_Ape_01|0|???? H-67
+4568|Mob_Ape_01|0|???? H-68
+4569|Mob_Ape_01|0|????-C69
+4570|Mob_Ape_01|0|???? ?? CT-70
+4571|Mob_Ape_01|0|???? ?? ST-71
+4572|Mob_Ape_01|0|???? ?? CT-72
+4573|Mob_Ape_01|0|???? ?? ST-73
+4574|Mob_Ape_01|0|???? ?? CT-74
+4575|Mob_Ape_01|0|???? ?? ST-75
+4576|Mob_Ape_01|0|???? A-76
+4577|Mob_Ape_01|0|???? A-77
+4578|Mob_Ape_01|0|???? A-78
+4579|Mob_Ape_01|0|???? A-79
+4580|Mob_Ape_01|0|???? B-80
+4581|Mob_Ape_01|0|???? B-81
+4582|Mob_Ape_01|0|???? B-82
+4583|Mob_Ape_01|0|???? B-83
+4584|Mob_Ape_01|0|???? C-84
+4585|Mob_Ape_01|0|???? C-85
+4586|Mob_Ape_01|0|???? C-86
+4587|Mob_Ape_01|0|???? C-87
+4588|Mob_Ape_01|0|???? D-88
+4589|Mob_Ape_01|0|???? D-89
+4590|Mob_Ape_01|0|???? D-90
+4591|Mob_Ape_01|0|???? E-91
+4592|Mob_Ape_01|0|???? E-92
+4593|Mob_Ape_01|0|???? F-93
+4594|Mob_Ape_01|0|???? F-94
+4595|Mob_Ape_01|0|???? G-95
+4596|Mob_Ape_01|0|???? G-96
+4597|Mob_Ape_01|0|???? H-97
+4598|Mob_Ape_01|0|???? H-98
+4599|Mob_Ape_01|0|????S-C99
+4600|Mob_Ape_01|0|???? ?? CT-00
+4601|Mob_Ape_01|0|???? ?? ST-01
+4602|Mob_Ape_01|0|???? ?? CT-02
+4603|Mob_Ape_01|0|???? ?? ST-03
+4604|Mob_Ape_01|0|???? ?? CT-04
+4605|Mob_Ape_01|0|???? ?? ST-05
+4606|Mob_Ape_01|0|???? A-6
+4607|Mob_Ape_01|0|???? A-7
+4608|Mob_Ape_01|0|???? A-8
+4609|Mob_Ape_01|0|???? A-9
+4610|Mob_Ape_01|0|???? B-10
+4611|Mob_Ape_01|0|???? B-11
+4612|Mob_Ape_01|0|???? B-12
+4613|Mob_Ape_01|0|???? B-13
+4614|Mob_Ape_01|0|???? C-14
+4615|Mob_Ape_01|0|???? C-15
+4616|Mob_Ape_01|0|???? C-16
+4617|Mob_Ape_01|0|???? C-17
+4618|Mob_Ape_01|0|???? D-18
+4619|Mob_Ape_01|0|???? D-19
+4620|Mob_Ape_01|0|???? D-20
+4621|Mob_Ape_01|0|???? E-21
+4622|Mob_Ape_01|0|???? E-22
+4623|Mob_Ape_01|0|???? F-23
+4624|Mob_Ape_01|0|???? F-24
+4625|Mob_Ape_01|0|???? G-25
+4626|Mob_Ape_01|0|???? G-26
+4627|Mob_Ape_01|0|???? H-27
+4628|Mob_Ape_01|0|???? H-28
+4629|Mob_Ape_01|0|????-B29
+4630|Mob_Ape_01|0|???? ?? CT-30
+4631|Mob_Ape_01|0|???? ?? ST-31
+4632|Mob_Ape_01|0|???? ?? CT-32
+4633|Mob_Ape_01|0|???? ?? ST-33
+4634|Mob_Ape_01|0|???? ?? CT-34
+4635|Mob_Ape_01|0|???? ?? ST-35
+4636|Mob_Ape_01|0|???? A-36
+4637|Mob_Ape_01|0|???? A-37
+4638|Mob_Ape_01|0|???? A-38
+4639|Mob_Ape_01|0|???? A-39
+4640|Mob_Ape_01|0|???? B-40
+4641|Mob_Ape_01|0|???? B-41
+4642|Mob_Ape_01|0|???? B-42
+4643|Mob_Ape_01|0|???? B-43
+4644|Mob_Ape_01|0|???? C-44
+4645|Mob_Ape_01|0|???? C-45
+4646|Mob_Ape_01|0|???? C-46
+4647|Mob_Ape_01|0|???? C-47
+4648|Mob_Ape_01|0|???? D-48
+4649|Mob_Ape_01|0|???? D-49
+4650|Mob_Ape_01|0|???? D-50
+4651|Mob_Ape_01|0|???? E-51
+4652|Mob_Ape_01|0|???? E-52
+4653|Mob_Ape_01|0|???? F-53
+4654|Mob_Ape_01|0|???? F-54
+4655|Mob_Ape_01|0|???? G-55
+4656|Mob_Ape_01|0|???? G-56
+4657|Mob_Ape_01|0|???? H-57
+4658|Mob_Ape_01|0|????S-B58
+4659|Mob_Ape_01|0|???
+4660|Mob_Ape_01|0|???
+4661|Mob_Ape_01|0|???
+4662|Mob_Ape_01|0|???
+4663|Mob_Ape_01|0|???
+4664|Mob_Ape_01|0|???
+4665|Mob_Ape_01|0|???
+4666|Mob_Ape_01|0|???
+4667|Mob_Ape_01|0|???
+4668|Mob_Ape_01|0|???
+4669|Mob_Ape_01|0|???
+4670|Mob_Ape_01|0|???
+4671|Mob_Ape_01|0|???
+4672|Mob_Ape_01|0|???
+4673|Mob_Ape_01|0|???
+4674|Mob_Ape_01|0|???
+4675|Mob_Ape_01|0|???
+4676|Mob_Ape_01|0|???
+4677|Mob_Ape_01|0|???
+4678|Mob_Ape_01|0|???
+4679|Mob_Ape_01|0|???
+4680|Mob_Ape_01|0|???
+4681|ev_13HW_pet_02|67|Chucky 
+4682|Mob_Mago_01|67|ORIANA
+4683|M_13HW_zombi|30|Zombie de Halloween
+4684|M_14HW_zombi|30|Zombie de Halloween
+4685|M_13HW_zombi|60|Zombie de Halloween
+4686|pet_maddog_b01|67|Mascota Maldita 
+4687|M_A8B8_11_a01|67|Diosa del infierno 
+4688|Mob_Phoenx|67|Nereida
+4689|M_ev13_02|15|Calabaza  de evento
+4690|M_ev13_03|15|Calabaza Brillante
+4691|M_ev13_02|30|Calabaza
+4692|M_ev13_03|30|Calabaza Brillante
+4693|M_ev13_02|60|Calabaza
+4694|M_ev13_03|60|Calabaza Brillante
+4695|M_ev13_02|80|Calabaza
+4696|M_ev13_03|80|Calabaza Brillante
+4697|Mob_Ape_01|0|???
+4698|Mob_Ape_01|0|???
+4699|Mob_Ape_01|0|???
+4700|Mob_Ape_01|0|???
+4701|Mob_Ape_01|0|???
+4702|Mob_Ape_01|0|???
+4703|Mob_Ape_01|0|???
+4704|Mob_Ape_01|0|???
+4705|Mob_Ape_01|0|???
+4706|Mob_Ape_01|0|???
+4707|Mob_Ape_01|0|???
+4708|Mob_Ape_01|0|???
+4709|Mob_Ape_01|0|???
+4710|Mob_Ape_01|0|???
+4711|Mob_Ape_01|0|???
+4712|Mob_Ape_01|0|???
+4713|Mob_Ape_01|0|???
+4714|Mob_Ape_01|0|???
+4715|Mob_Ape_01|0|???
+4716|Mob_Ape_01|0|???
+4717|Mob_Ape_01|0|???
+4718|Mob_Ape_01|0|???
+4719|Mob_Ape_01|0|???
+4720|Mob_Ape_01|0|???
+4721|Mob_Ape_01|0|???
+4722|Mob_Ape_01|0|???
+4723|Mob_Ape_01|0|???
+4724|Mob_Ape_01|0|???
+4725|Mob_Ape_01|0|???
+4726|Mob_Ape_01|0|???
+4727|Mob_Ape_01|0|???
+4728|Mob_Ape_01|0|???
+4729|Mob_Ape_01|0|???
+4730|Mob_Ape_01|0|???
+4731|Mob_Ape_01|0|???
+4732|Mob_Ape_01|0|???
+4733|Mob_Ape_01|0|???
+4734|Mob_Ape_01|0|???
+4735|Mob_Ape_01|0|???
+4736|Mob_Ape_01|0|???
+4737|Mob_Ape_01|0|???
+4738|Mob_Ape_01|0|???
+4739|Mob_Ape_01|0|???
+4740|Mob_Ape_01|0|???
+4741|Mob_Ape_01|0|???
+4742|Mob_Ape_01|0|???
+4743|Mob_Ape_01|0|???
+4744|Mob_Ape_01|0|???
+4745|Mob_Ape_01|0|???
+4746|Mob_Ape_01|0|???
+4747|Mob_Ape_01|0|???
+4748|Mob_Ape_01|0|???
+4749|Mob_Ape_01|0|???
+4750|Mob_Ape_01|0|???
+4751|Mob_Ape_01|0|???
+4752|Mob_Ape_01|0|???
+4753|Mob_Ape_01|0|???
+4754|Mob_Ape_01|0|???
+4755|Mob_Ape_01|0|???
+4756|Mob_Ape_01|0|???
+4757|Mob_Ape_01|0|???
+4758|Mob_Ape_01|0|???
+4759|Mob_Ape_01|0|???
+4760|Mob_Ape_01|0|???
+4761|Mob_Ape_01|0|???
+4762|Mob_Ape_01|0|???
+4763|Mob_Ape_01|0|???
+4764|Mob_Ape_01|0|???
+4765|Mob_Ape_01|0|???
+4766|M_13CM_01|15|Una Cabra Especial de Navidad
+4767|M_13CM_01|15|Una Cabra Especial de Navidad
+4768|M_13CM_01|30|Una Cabra Especial de Navidad
+4769|M_13CM_01|60|Una Cabra Especial de Navidad
+4770|M_13CM_01|80|Una Cabra Especial de Navidad
+4771|Mob_Undead1_03|22|Esqueletron
+4772|Mob_Trol1_santa|50|Troll Noel
+4773|Mob_Trol1_santa|75|Troll Noel
+4774|Mob_Ape_01|0|???
+4775|Mob_Ape_01|0|???
+4776|Mob_Ape_01|0|???
+4777|Mob_Ape_01|0|???
+4778|Mob_Ape_01|0|???
+4779|Mob_Ape_01|0|???
+4780|Mob_Ape_01|0|???
+4781|Mob_Ape_01|0|???
+4782|Mob_Zomb_06|15|Zombie de Halloween
+4783|Mob_zomb_10|15|Zombie de Halloween
+4784|Mob_zomb_13|15|Zombie de Halloween
+4785|Mob_Zomb_06|30|Zombie de Halloween
+4786|Mob_zomb_10|30|Zombie de Halloween
+4787|Mob_zomb_13|30|Zombie de Halloween
+4788|Mob_Zomb_06|80|Zombie de Halloween
+4789|Mob_zomb_10|80|Zombie de Halloween
+4790|Mob_zomb_13|80|Zombie de Halloween
+4791|M_ev13_02|15|Calabaza de Halloween
+4792|M_ev13_02|30|Calabaza de Halloween
+4793|M_ev13_02|80|Calabaza de Halloween
+4794|M_ev13_02|80|???
+4795|Mob_elwr1|84|?? ???
+4796|Mob_dewr1|84|??? ???
+4797|M_SheepSmall_a01|15|???
+4798|M_SheepSmall_b01|15|??
+4799|M_SheepSmall_c01|15|??
+4800|M_SheepBoss|15|??
+4801|M_SheepSmall_a01|30|???
+4802|M_SheepSmall_b01|30|??
+4803|M_SheepSmall_c01|30|??
+4804|M_SheepBoss|30|??
+4805|M_SheepSmall_a01|80|???
+4806|M_SheepSmall_b01|80|??
+4807|M_SheepSmall_c01|80|??
+4808|M_SheepBoss|80|??
+4809|M_Monkey_A01|15|Clio
+4810|M_Monkey_B01|30|Sio
+4811|M_Monkey_C01|60|Brio
+4812|M_MonkeyBoss|82|Gran Jefe Papion
+4813|Mob_Ape_01|0|???
+4814|Mob_Ape_01|0|???
+4815|Mob_Ape_01|0|???
+4816|Mob_Ape_01|0|???
+4817|Mob_Ape_01|0|???
+4818|Mob_Ape_01|0|???
+4819|Mob_Ape_01|0|???
+4820|Mob_Ape_01|0|???
+4821|Mob_Ape_01|0|???
+4822|M_MonkeyBoss|37|Cesarr Boss
+4823|M_ev11_01|30|Conejo Vil - Cantabilian
+4824|M_ev11_01|60|Conejo Vil - Medius
+4825|M_ev11_01|80|Conejo Vil - Chaos
+4826|M_Monkey_A01|15|Clio
+4827|Mob_Ape_01|1000|WING1
+4828|Mob_Bear_01|1000|WING2
+4829|Mob_Elk_01|1000|WING3
+4830|Mob_Inst_01|1000|WING4
+4831|Mob_Dragon_06|65|Dragon azul
+4832|Mob_Dragon02|65|Dragon fuego
+4833|Mob_Dragon01|65|Raptor
+4834|Mob_Wyvern|65|Hydra
+4835|Mob_Jagu_01|1000|WING5
+4836|Mob_Undine|100|WING6
+4837|mob_apis_pawn_03|100|WING7
+4838|Mob_Hatch_01|100|WING8
+4839|Mob_Hatch_02|100|WING9
+4840|wing_03|100|WING10
+4841|Mob_Imp_01|100|WING11
+4842|pet_03_a01|100|WING12
+4843|Mob_Rend_01|1000|WING D1
+4844|Mob_Spdr_01|1000|WING D2
+4845|Mob_Toad_01|1000|WING D3
+4846|Mob_Wolf_01|1000|WING D4
+4847|Mob_Fox_01|1000|WING D5
+4848|Mob_Viper_01|1000|WING D6
+4849|Mob_Pexie_01|1000|WING D7
+4850|Mob_Nepen_01|1000|WING D8
+4851|Mob_Boar_01|1000|WING D9
+4852|Mob_Bull_01|1000|WING D10
+4853|Mob_Gbln_01|1000|Wing D11
+4854|Mob_Gbln_02|1000|Wing D12
+4855|Mob_Gbln_03|1000|Wing D13
+4856|Mob_Gbln_04|1000|Wing D14
+4857|Mob_WereTiger_01|67|Neptuno
+4858|Mob_Werewolf_01|67|MORFEO 

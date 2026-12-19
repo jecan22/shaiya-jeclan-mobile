@@ -1,0 +1,166 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    height: 100dvh;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+    background-color: #0e0c09;
+    color: #f2ead7;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior: none;
+  }
+}
+
+.hud-safe-inset {
+  padding-top: max(6px, env(safe-area-inset-top));
+  padding-right: max(8px, env(safe-area-inset-right));
+  padding-bottom: max(6px, env(safe-area-inset-bottom));
+  padding-left: max(8px, env(safe-area-inset-left));
+}
+
+/* Compact mobile landscape layout (phones ~340-490px tall) so HUD matches desktop preview cleanly */
+@media (max-height: 500px) and (orientation: landscape) {
+  .hud-landscape-row {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: flex-end !important;
+    justify-content: space-between !important;
+    gap: 0.5rem !important;
+  }
+  .hud-landscape-order-1 {
+    order: 1;
+  }
+  .hud-landscape-order-2 {
+    order: 2;
+    flex: 1 1 auto !important;
+    width: auto !important;
+    min-width: 0 !important;
+  }
+  .hud-landscape-order-3 {
+    order: 3;
+    margin-left: auto;
+  }
+  .hud-landscape-chat {
+    width: min(215px, 34vw) !important;
+  }
+  .hud-landscape-chat-body {
+    height: 3.25rem !important;
+  }
+  .hud-landscape-hide {
+    display: none !important;
+  }
+  .hud-landscape-compact-logo {
+    max-height: 46px;
+  }
+}
+
+.font-shaiya-title {
+  font-family: "Cinzel", Georgia, serif;
+}
+
+.font-shaiya-num {
+  font-family: "JetBrains Mono", monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Shaiya authentic dark-bronze / charcoal window frame (no backdrop-filter over WebGL) */
+.shaiya-panel {
+  background: linear-gradient(180deg, rgba(28, 25, 21, 0.96) 0%, rgba(18, 16, 14, 0.97) 100%);
+  border: 1px solid #7f6638;
+  box-shadow:
+    inset 0 1px 0 rgba(236, 200, 122, 0.28),
+    inset 0 0 0 1px rgba(12, 10, 8, 0.9),
+    0 12px 32px rgba(0, 0, 0, 0.72);
+}
+
+.shaiya-header {
+  background: linear-gradient(180deg, #3c3224 0%, #241e16 55%, #1a1510 100%);
+  border-bottom: 1px solid #6b542c;
+}
+
+.shaiya-subbox {
+  background: rgba(12, 11, 9, 0.88);
+  border: 1px solid #4c3e26;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.75);
+}
+
+.shaiya-btn {
+  background: linear-gradient(180deg, #4b3d29 0%, #2c2317 52%, #201910 100%);
+  border: 1px solid #8a6e3e;
+  color: #f4e6c3;
+  box-shadow: inset 0 1px 0 rgba(255, 224, 150, 0.2);
+}
+
+.shaiya-btn:hover {
+  border-color: #c8a254;
+  color: #fff5db;
+}
+
+.shaiya-btn:active {
+  transform: scale(0.97);
+}
+
+/* Authentic original Shaiya PC HUD frames & extracted potion_slot_bg.png slot texture */
+.shaiya-pc-frame {
+  background: linear-gradient(180deg, rgba(44, 32, 22, 0.96) 0%, rgba(24, 18, 13, 0.97) 55%, rgba(14, 11, 8, 0.98) 100%);
+  border: 1px solid #8e6f3a;
+  box-shadow:
+    inset 0 1px 0 rgba(248, 214, 132, 0.35),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.8),
+    inset 0 0 0 1px rgba(10, 8, 6, 0.9),
+    0 6px 18px rgba(0, 0, 0, 0.78);
+}
+
+.shaiya-slot-bg {
+  background-color: #0e0b08;
+  background-image: url('/shaiya/ui/hud/sprites/potion_slot_bg.png');
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  border: 1px solid #6b532c;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.85);
+}
+
+.shaiya-slot-bg:hover {
+  border-color: #f4cb66;
+  box-shadow:
+    inset 0 0 6px rgba(244, 203, 102, 0.28),
+    0 0 5px rgba(244, 203, 102, 0.35);
+}
+
+.shaiya-minimap-bezel {
+  background: radial-gradient(circle at 30% 28%, #5b4728 0%, #261e13 55%, #120e09 100%);
+  border: 2px solid #b88f46;
+  box-shadow:
+    inset 0 0 0 2px #1c150c,
+    inset 0 0 0 3px rgba(244, 203, 102, 0.32),
+    0 8px 24px rgba(0, 0, 0, 0.82);
+}
+
+.shaiya-scroll::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+.shaiya-scroll::-webkit-scrollbar-track {
+  background: rgba(14, 12, 10, 0.9);
+  border-radius: 6px;
+}
+
+.shaiya-scroll::-webkit-scrollbar-thumb {
+  background: #8e7344;
+  border: 2px solid #14110d;
+  border-radius: 6px;
+}
+
+.shaiya-scroll::-webkit-scrollbar-thumb:hover {
+  background: #cfa754;
+}

@@ -1,0 +1,5685 @@
+﻿ANEXO C - ESTRUCTURAS DEL SERVIDOR ps_game (offsets en comentarios //0xNNN). Fuente: repo shaiya-episode-6 (sdev/include/shaiya).
+
+==========================================================================================
+AStar.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct AStar
+    {
+        PAD(40);
+        // 0x28
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(AStar) == 0x28);
+}
+
+==========================================================================================
+AdminInfo.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    struct AdminNotice;
+
+    #pragma pack(push, 1)
+    struct AdminInfo
+    {
+        uint32_t questionId;        //0x580C
+        uint32_t chatSendToId;      //0x5810
+        bool visible;               //0x5814
+        bool attackable;            //0x5815
+        PAD(2);
+        tick32_t enableMoveTime;    //0x5818
+        tick32_t enableChatTime;    //0x581C
+        uint32_t chatListenId;      //0x5820
+        uint32_t chatListenIdFrom;  //0x5824
+        AdminNotice* notice;        //0x5828
+        // 0x20
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(AdminInfo) == 0x20);
+}
+
+==========================================================================================
+AesKey.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    // aes_key_st
+    struct AesKey
+    {
+        Array<int32_t, 60> roundKey;
+        int32_t rounds;
+        // 0xF4
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(AesKey) == 0xF4);
+}
+
+==========================================================================================
+Attack.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct Attack
+    {
+        bool32_t disabled;
+        int32_t block;
+        int32_t blockValue;
+        int32_t mirrorSkillId;
+        int32_t mirrorSkillLv;
+        int32_t hitRate;
+        int32_t power;
+        int32_t evasionRate;
+        int32_t defense;
+        int32_t criticalHitRate;
+        int32_t criticalEvasionRate;
+        // 0x2C
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(Attack) == 0x2C);
+}
+
+==========================================================================================
+AttackAdd.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct AttackAdd
+    {
+        int32_t hitRate;
+        int32_t power;
+        int32_t evasionRate;
+        int32_t defense;
+        // 0x10
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(AttackAdd) == 0x10);
+}
+==========================================================================================
+AttackMob.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct AttackMob
+    {
+        bool32_t disabled;
+        int32_t hitRate;
+        int32_t power;
+        int32_t evasionRate;
+        int32_t defense;
+        int32_t criticalHitRate;
+        int32_t criticalEvasionRate;
+        // 0x1C
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(AttackMob) == 0x1C);
+}
+
+==========================================================================================
+BattlefieldMoveInfo.h
+==========================================================================================
+#pragma once
+#include <array>
+#include <cstdint>
+#include <vector>
+#include "MapPos.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct BattlefieldMoveInfo
+    {
+        int32_t levelMin;
+        int32_t levelMax;
+        std::array<MapPos, 4> mapPos;
+    };
+    #pragma pack(pop)
+
+    struct BattlefieldLvInRangeF
+    {
+        explicit BattlefieldLvInRangeF(int level)
+            : m_level(level)
+        {
+        }
+
+        bool operator()(const BattlefieldMoveInfo& info)
+        {
+            return m_level >= info.levelMin
+                && m_level <= info.levelMax;
+        }
+
+    private:
+
+        int m_level;
+    };
+
+    inline std::vector<BattlefieldMoveInfo> g_pvpMoveData{};
+}
+
+==========================================================================================
+BillingItemInfo.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct BillingItemInfo
+    {
+        uint8_t type;
+        uint8_t typeId;
+        uint8_t count;
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(BillingItemInfo) == 0x3);
+}
+
+==========================================================================================
+BlockInfo.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct BlockInfo
+    {
+        uint32_t charId;      //0x00
+        String<21> charName;  //0x04
+        String<51> memo;      //0x19
+        // 0x4C
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(BlockInfo) == 0x4C);
+}
+
+==========================================================================================
+CBitArray.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct CBitArray
+    {
+        PAD(12);
+        // 0xC
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CBitArray) == 0xC);
+}
+
+==========================================================================================
+CClientToDBAgent.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "SConnectionTServerReconnect.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct CClientToDBAgent : SConnectionTServerReconnect
+    {
+        bool connectionReady;  //0xE0
+        PAD(7);
+        // 0xE8
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CClientToDBAgent) == 0xE8);
+    static auto g_pClientToDBAgent = (CClientToDBAgent*)0x10A2628; // 0x58796C
+}
+
+==========================================================================================
+CClientToGameLog.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "SConnectionTBaseReconnect.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct CClientToGameLog : SConnectionTBaseReconnect
+    {
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CClientToGameLog) == 0xE0);
+    static auto g_pClientToGameLog = (CClientToGameLog*)0x10A2818; // 0x587974
+}
+
+==========================================================================================
+CClientToMgr.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "SConnectionTServerReconnect.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct CClientToMgr : SConnectionTServerReconnect
+    {
+        bool connectionReady;  //0xE0
+        PAD(7);
+        // 0xE8
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CClientToMgr) == 0xE8);
+    static auto g_pClientToMgr = (CClientToMgr*)0x10A2540; // 0x587968 (session)
+}
+
+==========================================================================================
+CDamage.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "Damage.h"
+#include "SSyncList.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct CDamage
+    {
+        SSyncList<Damage> list;
+        // 0x2C
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CDamage) == 0x2C);
+}
+
+==========================================================================================
+CDamageMob.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "DamageMob.h"
+#include "SSyncList.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct CDamageMob
+    {
+        bool fairAttack;
+        PAD(3);
+        SSyncList<DamageMob> list;
+        // 0x30
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CDamageMob) == 0x30);
+}
+
+==========================================================================================
+CDoor.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "CObject.h"
+#include "SNode.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct CDoor : CObject, SNode
+    {
+        bool open;               //0x30
+        PAD(3);
+        tick32_t nextCloseTime;  //0x34
+        tick32_t nextUseTime;    //0x38
+        bool32_t autoClose;      //0x3C
+        int32_t closeTime;       //0x40
+        // 0x44
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CDoor) == 0x44);
+}
+
+==========================================================================================
+CExchange.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "ExcItem.h"
+
+namespace shaiya
+{
+    struct CUser;
+
+    enum struct ExchangeStatus : uint32_t
+    {
+        None,
+        RequestSent,
+        RequestRecv,
+        Ready,
+        Confirmed
+    };
+
+    #pragma pack(push, 1)
+    struct CExchange
+    {
+        ExchangeStatus status;    //0x15C0
+        CUser* user;              //0x15C4
+        uint32_t money;           //0x15C8
+        Array<ExcItem, 8> items;  //0x15CC
+        bool ready;               //0x15E4
+        PAD(3);
+        // 0x28
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CExchange) == 0x28);
+}
+
+==========================================================================================
+CExchangePvP.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "CExchange.h"
+
+namespace shaiya
+{
+    struct CItem;
+
+    #pragma pack(push, 1)
+    struct CExchangePvP : CExchange
+    {
+        uint32_t money;          //0x1610
+        Array<CItem*, 8> items;  //0x1614
+        // 0x4C
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CExchangePvP) == 0x4C);
+}
+
+==========================================================================================
+CFriend.h
+==========================================================================================
+#pragma once
+#define WIN32_LEAN_AND_MEAN
+#include <windows.h>
+#include <shaiya/include/common.h>
+#include "BlockInfo.h"
+#include "FriendInfo.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct CFriend
+    {
+        int32_t friendCount;             //0x1838
+        Array<FriendInfo, 100> friends;  //0x183C
+        int32_t blockCount;              //0x377C  0x1F44
+        Array<BlockInfo, 100> blocks;    //0x3780  0x1F48
+        uint32_t requestSenderId;        //0x5530
+        CRITICAL_SECTION cs;             //0x5534
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CFriend) == 0x3D14);
+}
+
+==========================================================================================
+CGameData.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    static unsigned g_GameData = 0x587C68;
+    // item effect 59 (EP5 itemId 100169)
+    static unsigned g_ItemSpecialMoveWar = 0x56E668;
+
+    struct ItemInfo;
+    struct MobInfo;
+    struct ProductInfo;
+    struct SkillInfo;
+
+    struct CGameData
+    {
+        static unsigned GetExp(int grow, int level);
+        static ItemInfo* GetItemInfo(int type/*eax*/, int typeId/*ecx*/);
+        static MobInfo* GetMobInfo(int mobId/*eax*/);
+        static ProductInfo* GetProductInfo(const char* productCode/*eax*/);
+        static SkillInfo* GetSkillInfo(int skillId/*eax*/, int skillLv/*edx*/);
+    };
+}
+
+==========================================================================================
+CGuild.h
+==========================================================================================
+#pragma once
+#define WIN32_LEAN_AND_MEAN
+#include <windows.h>
+#include <shaiya/include/common.h>
+#include <shaiya/include/common/Job.h>
+#include "GuildUserInfo.h"
+#include "SNode.h"
+#include "SSyncMap.h"
+#include "SVector.h"
+
+namespace shaiya
+{
+    struct CItem;
+    struct CUser;
+
+    enum struct GuildPvPStatus : int32_t
+    {
+        None,
+        RequestSent,
+        RequestRecv,
+        Countdown,
+        Start
+    };
+
+    #pragma pack(push, 1)
+    struct GuildNpc
+    {
+        uint16_t type;
+        uint16_t level;
+    };
+    #pragma pack(pop)
+
+    #pragma pack(push, 1)
+    struct CGuild : SNode
+    {
+        uint32_t id;                   //0x08
+        String<25> name;               //0x0C
+        String<21> masterName;         //0x25
+        PAD(2);
+        int32_t adminCount;            //0x3C
+        int32_t country;               //0x40
+        uint32_t rankPoints;           //0x44
+        uint32_t rank;                 //0x48
+        uint32_t etin;                 //0x4C
+        uint32_t keepEtin;             //0x50
+        bool hasHouse;                 //0x54
+        bool buyHouse;                 //0x55
+        String<65> remark;             //0x56
+        PAD(1);
+        uint32_t grbPoints;            //0x98
+        uint32_t etinReturnCount;      //0x9C
+        uint32_t grbJoinCount;         //0xA0
+        Array<CItem*, 240> warehouse;  //0xA4
+        CRITICAL_SECTION csWarehouse;  //0x464
+        Array<GuildNpc, 8> npcs;       //0x47C
+        CRITICAL_SECTION csNpcs;       //0x49C
+        GuildPvPStatus pvpStatus;      //0x4B4
+        uint32_t pvpMasterId;          //0x4B8
+        uint32_t pvpGuildId;           //0x4BC
+        uint32_t pvpGuildMasterId;     //0x4C0
+        SVector pvpPos;                //0x4C4
+        int32_t pvpMapId;              //0x4D0
+        int32_t pvpUserCount;          //0x4D4
+        Array<uint32_t, 7> pvpUsers;   //0x4D8
+        // 0x4F4
+        SSyncMap<uint32_t, GuildUserInfo*> online;
+        // 0x53C
+        SSyncMap<uint32_t, GuildUserInfo*> offline;
+        // 0x584
+        SSyncMap<uint32_t, GuildUserInfo*> join;
+        CRITICAL_SECTION cs;           //0x5CC
+        // 0x5E4
+
+        static void Send(CGuild* guild, void* packet/*ecx*/, int length/*eax*/);
+        static void SendAdmin(CGuild* guild, void* packet/*ecx*/, int length/*eax*/);
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CGuild) == 0x5E4);
+}
+
+==========================================================================================
+CGuildCreate.h
+==========================================================================================
+#pragma once
+#define WIN32_LEAN_AND_MEAN
+#include <windows.h>
+#include <shaiya/include/common.h>
+#include "SNode.h"
+
+namespace shaiya
+{
+    struct CUser;
+
+    #pragma pack(push, 1)
+    struct CGuildCreate : SNode
+    {
+        bool typeCreate;              //0x08
+        String<25> name;              //0x09
+        PAD(2);
+        int32_t okayCount;            //0x24
+        uint32_t masterId;            //0x28
+        CUser* master;                //0x2C
+        Array<uint32_t, 30> userIds;  //0x30
+        Array<CUser*, 30> users;      //0xA8
+        CRITICAL_SECTION cs;          //0x120
+        String<65> remark;            //0x138
+        PAD(3);
+        // 0x17C
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CGuildCreate) == 0x17C);
+}
+
+==========================================================================================
+CInterfaceAI.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct CInterfaceAI
+    {
+        void* vftable;
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CInterfaceAI) == 0x4);
+}
+
+==========================================================================================
+CItem.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include <shaiya/include/common/CraftName.h>
+#include <shaiya/include/common/Gems.h>
+#include <shaiya/include/common/MakeType.h>
+#include "CObject.h"
+#include "SNode.h"
+#include "SVector.h"
+
+namespace shaiya
+{
+    struct CZone;
+    struct ItemInfo;
+
+    enum struct ItemDropType : uint8_t
+    {
+        Mob = 1,
+        User,
+        Death
+    };
+
+    #pragma pack(push, 1)
+    struct CItem : SNode, CObject
+    {
+        ItemInfo* info;              //0x30
+        PAD(4);
+        uint64_t uniqueId;           //0x38
+        uint8_t type;                //0x40
+        uint8_t typeId;              //0x41
+        uint8_t count;               //0x42
+        PAD(1);
+        uint16_t quality;            //0x44
+        Gems gems;                   //0x46
+        CraftName craftName;         //0x4C
+        PAD(3);
+        time32_t makeTime;           //0x64
+        MakeType makeType;           //0x68
+        PAD(3);
+        tick32_t removeTime;         //0x6C
+        uint32_t userId;             //0x70
+        uint32_t partyId;            //0x74
+        ItemDropType dropType;       //0x78
+        PAD(3);
+        // e.g., mobId
+        uint32_t dropId;             //0x7C
+        uint32_t dropMoney;          //0x80
+        uint16_t craftStrength;      //0x84
+        uint16_t craftDexterity;     //0x86
+        uint16_t craftReaction;      //0x88
+        uint16_t craftIntelligence;  //0x8A
+        uint16_t craftWisdom;        //0x8C
+        uint16_t craftLuck;          //0x8E
+        // value * 100
+        uint16_t craftHealth;        //0x90
+        // value * 100
+        uint16_t craftMana;          //0x92
+        // value * 100
+        uint16_t craftStamina;       //0x94
+        uint16_t craftAttackPower;   //0x96
+        uint16_t craftAbsorption;    //0x98
+        PAD(2);
+        // cash shop
+        uint32_t purchaseNumber;     //0x9C
+        // 0xA0
+
+        static char GetEnchantStep(CItem* item/*edx*/);
+        static int GetGemCount(CItem* item/*ecx*/);
+        static int GetGemSlot(CItem* item/*ecx*/);
+        static void InitCraftExpansion(CItem* item/*eax*/);
+        /*itemInfo->itemRealType == 22 or 23 or 25*/
+        static bool IsAccessory(CItem* item/*eax*/);
+        /*itemInfo->itemRealType >= 1 and <= 25*/
+        static bool IsEquipment(CItem* item/*eax*/);
+        static bool IsEquipSex(CItem* item/*eax*/, int sex/*ecx*/);
+        /*itemInfo->type == 43*/
+        static bool IsEtin(CItem* item/*eax*/);
+        /*itemInfo->itemRealType == 27*/
+        static bool IsQuest(CItem* item/*eax*/);
+        /*itemInfo->itemRealType == 1 or 3 or 7 or 9*/
+        static bool IsOneHandWeapon(CItem* item/*eax*/);
+        /*itemInfo->itemRealType == 19*/
+        static bool IsShield(CItem* item/*eax*/);
+        /*itemInfo->itemRealType >= 1 and <= 15*/
+        static bool IsWeapon(CItem* item/*eax*/);
+        static void ReGenerationCraftExpansion(CItem* item/*esi*/, bool compose);
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CItem) == 0xA0);
+}
+
+==========================================================================================
+CItemDrop.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    static unsigned g_ItemDrop = 0x1091878;
+
+    struct ItemInfo;
+
+    #pragma pack(push, 1)
+    struct CItemDrop
+    {
+        static ItemInfo* GetItem(int grade/*eax*/);
+        static ItemInfo* GetItemPlz(int grade/*eax*/);
+    };
+    #pragma pack(pop)
+}
+
+==========================================================================================
+CLogConnection.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "SConnectionTBaseReconnect.h"
+#include "SLog.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct CLogConnection : SConnectionTBaseReconnect, SLog
+    {
+        bool logNetSend;  //0x100
+        PAD(7);
+        // 0x108
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CLogConnection) == 0x108);
+    static auto g_pClientToLog = (CLogConnection*)0x10A2710; // 0x587970 (userLog)
+}
+
+==========================================================================================
+CMap.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include <shaiya/include/common/Country.h>
+#include "CBitArray.h"
+#include "MapCurse.h"
+#include "MapOpenTime.h"
+#include "MapPos.h"
+#include "MapWeather.h"
+#include "MobRespawn.h"
+#include "SVector.h"
+
+namespace shaiya
+{
+    struct CZone;
+    struct MapBind;
+    struct MapBoss;
+    struct MapDoor;
+    struct MobInfo;
+    struct MapMob;
+    struct MapNpc;
+    struct MapObelisk;
+    struct MapOther;
+    struct MapPortal;
+    struct MapSadari;
+
+    enum struct MapCreateType : int32_t
+    {
+        Dungeon,    // D
+        Static,     // S
+        Field,      // F
+        Party,      // P
+        Guild,      // G
+        Restricted, // R
+        House       // H
+    };
+
+    enum struct MapType : int32_t
+    {
+        Dungeon, // D
+        Field    // F
+    };
+
+    enum struct WarType : int32_t
+    {
+        Default,
+        Peace    // P
+    };
+
+    #pragma pack(push, 1)
+    struct CMap
+    {
+        CZone* zone;               //0x00
+        int32_t size;              //0x04
+        CBitArray tile;            //0x08
+        int32_t mobCount;          //0x14
+        MapMob* mobs;              //0x18
+        int32_t bossMobCount;      //0x1C
+        MapBoss* bosses;           //0x20
+        MapWeather weather;        //0x24
+        int32_t npcCount;          //0x40
+        MapNpc* nps;               //0x44
+        int32_t gmNpcCount;        //0x48
+        MapNpc* gmNpcs;            //0x4C
+        int32_t portalCount;       //0x50 
+        MapPortal* portals;        //0x54
+        int32_t bindCount;         //0x58
+        MapBind* bindings;         //0x5C
+        int32_t ladderCount;       //0x60
+        MapSadari* ladders;        //0x64
+        int32_t doorCount;         //0x68
+        MapDoor* doors;            //0x6C
+        int32_t otherCount;        //0x70
+        MapOther* others;          //0x74
+        int32_t id;                //0x78
+        WarType warType;           //0x7C
+        MapType mapType;           //0x80
+        // e.g., 0.svmap
+        String<256> name;          //0x84
+        MapPos rebirthPos1;        //0x184
+        MapPos rebirthPos2;        //0x194
+        MapCreateType createType;  //0x1A4
+        // 0x1A8
+        Array<MapOpenTime, 7> openTimes;
+        PAD(2);
+        // value * 60000 + 30000
+        int32_t expireTime;        //0x1D4
+        int32_t createMinUser;     //0x1D8
+        int32_t enterMaxUser;      //0x1DC
+        bool32_t enableMarket;     //0x1E0
+        MapCurse curse;            //0x1E4
+        // 0x1EC
+        PAD(4);
+        double expMultiplier;      //0x1F0
+        uint32_t pvpKillAdd;       //0x1F8
+        bool obeliskResetSend;     //0x1FC
+        PAD(3);
+        int32_t obeliskCount;      //0x200
+        MapObelisk* obelisks;      //0x200
+        // 0x208
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CMap) == 0x208);
+}
+
+==========================================================================================
+CMapRegion.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "CObject.h"
+#include "SBoxAxis.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct CMapRegion : CObject
+    {
+        SBoxAxis area;   //0x28
+        int type;        //0x40
+        int32_t value1;  //0x44
+        int32_t value2;  //0x48
+        int32_t value3;  //0x4C
+        // 0x50
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CMapRegion) == 0x50);
+}
+
+==========================================================================================
+CMiniGame.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    struct CUser;
+
+    enum struct MiniGameStatus : int32_t
+    {
+        GameExit,
+        GameEnter,
+        SlotStart,
+        CardStart,
+        CardNext
+    };
+
+    #pragma pack(push, 1)
+    struct CMiniGame
+    {
+        MiniGameStatus status;     //0x00
+        int32_t npcHouseId;        //0x04
+        int32_t bettingMoney;      //0x08
+        int32_t bettingSlotCount;  //0x0C
+        int32_t changeMoney;       //0x10
+        int32_t cardGameGrade;     //0x14
+        int32_t npcCard;           //0x18
+        CUser* user;               //0x1C
+        // 0x20
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CMiniGame) == 0x20);
+}
+
+==========================================================================================
+CMob.h
+==========================================================================================
+#pragma once
+#define WIN32_LEAN_AND_MEAN
+#include <windows.h>
+#include <shaiya/include/common.h>
+#include "AttackAdd.h"
+#include "AttackMob.h"
+#include "AStar.h"
+#include "ChasePathList.h"
+#include "CDamageMob.h"
+#include "CInterfaceAI.h"
+#include "CObjectMoveable.h"
+#include "SNode.h"
+#include "SSyncList.h"
+#include "StackStateMachine.h"
+#include "SVector.h"
+#include "Target.h"
+
+namespace shaiya
+{
+    struct CDoor;
+    struct CSkill;
+    struct CUser;
+    struct CZone;
+    struct MobInfo;
+    struct MobRespawn;
+    struct SkillInfo;
+
+    enum struct MobFuncType : int32_t
+    {
+        OnMoveEnd,
+        OnAttacked,
+        OnAttackable,
+        OnNormalReset,
+        OnDeath,
+        OnReturnHome
+    };
+
+    enum struct MobStatus : int32_t
+    {
+        Idle,
+        Chase,
+        Death,
+        ReturnHome,
+        Unknown100 = 100
+    };
+
+    #pragma pack(push, 1)
+    struct CMob : CInterfaceAI, StackStateMachine<CMob, -1>, SNode, CObjectMoveable
+    {
+        PAD(88);
+        MobInfo* info;                       //0xD4
+        PAD(208);
+        MobStatus status;                    //0x1A8
+        Target target;                       //0x1AC
+        int32_t currentAttack;               //0x1B4
+        AttackMob attack;                    //0x1B8
+        AttackMob attackRanged;              //0x1D4
+        AttackMob attackMagic;               //0x1F0
+        AttackAdd attackAdd;                 //0x20C
+        AttackAdd attackRangedAdd;           //0x21C
+        AttackAdd attackMagicAdd;            //0x22C
+        uint32_t attackTime1;                //0x23C
+        uint32_t attackTime2;                //0x240
+        uint32_t attackTime3;                //0x244
+        SSyncList<CSkill> applySkills;       //0x248
+        CDamageMob damage;                   //0x274
+        uint32_t mobId;                      //0x2A4
+        uint32_t health;                     //0x2A8
+        uint16_t stamina;                    //0x2AC
+        uint16_t mana;                       //0x2AE
+        uint32_t dexterity;                  //0x2B0
+        uint32_t wisdom;                     //0x2B4
+        uint32_t luck;                       //0x2B8
+        uint32_t attributeDefense;           //0x2BC
+        uint32_t moveSpeed;                  //0x2C0
+        uint32_t attackSpeed;                //0x2C4
+        bool32_t immobilized;                //0x2C8
+        bool32_t unconscious;                //0x2CC
+        bool32_t sleeping;                   //0x2D0
+        PAD(56);
+        tick32_t retargetingTime;            //0x30C
+        uint32_t attackedCount;              //0x310
+        bool32_t onlyLuaAttack;              //0x314
+        bool32_t holdPosition;               //0x318
+        bool32_t unbeatable;                 //0x31C
+        uint32_t luaOrderTime;               //0x320
+        int32_t moveMode;                    //0x324
+        SVector targetMovePos;               //0x328
+        tick32_t lockOnTime;                 //0x334
+        MobFuncType funcType;                //0x338
+        PAD(2516);
+        MobRespawn* respawn;                 //0xD10
+        SVector respawnPos;                  //0xD14
+        SVector exitPos;                     //0xD20
+        SVector selectedPos;                 //0xD2C
+        bool deathRemove;                    //0xD38
+        PAD(3);
+        tick32_t deathTime;                  //0xD3C
+        tick32_t nextAttackTime;             //0xD40
+        tick32_t nextChaseTime;              //0xD44
+        tick32_t nextMoveTime;               //0xD48
+        tick32_t nextMobCreateTime;          //0xD4C
+        tick32_t nextTargetingTime;          //0xD50
+        tick32_t nextNewTargetingTime;       //0xD54
+        tick32_t nextRecoverTime;            //0xD58
+        tick32_t currentTime;                //0xD5C
+        SVector prevPos;                     //0xD60
+        SVector moveDir;                     //0xD6C
+        tick32_t prevMoveTime;               //0xD78
+        float moveRange;                     //0xD7C
+        PAD(28);
+        CRITICAL_SECTION cs;                 //0xD9C
+        String<32> prevAttackCharName;       //0xDB4
+        String<32> prevAttackSkillName;      //0xDD4
+        // 0xDF4
+        
+        static bool IsBossMob(CMob* mob/*eax*/);
+        static bool IsObelisk(CMob* mob/*eax*/);
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CMob) == 0xDF4);
+}
+
+==========================================================================================
+CMonitorNet.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct CMonitorNet
+    {
+        PAD(136);
+        // 0x88
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CMonitorNet) == 0x88);
+    static auto g_pMonitorNet = (CMonitorNet*)0x10A28F8;
+}
+
+==========================================================================================
+CNpc.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "AStar.h"
+#include "ChasePathList.h"
+#include "CObjectMoveable.h"
+#include "SNode.h"
+#include "Target.h"
+
+namespace shaiya
+{
+    struct CUser;
+    struct MapNpc;
+    struct Npc;
+
+    enum struct NpcStatus : int
+    {
+        Idle,
+        Chase,
+        FindTarget,
+        ReturnHome
+    };
+
+    #pragma pack(push, 1)
+    struct CNpc : SNode, CObjectMoveable
+    {
+        int32_t type;                 //0x34
+        int32_t typeId;               //0x38
+        int32_t angle;                //0x3C
+        int32_t usingCount;           //0x40
+        bool unknown;                 //0x44
+        PAD(3);
+        int32_t nextPos;              //0x48
+        tick32_t nextMoveTime;        //0x4C
+        Npc* info;                    //0x50
+        MapNpc* posInfo;              //0x54
+        NpcStatus status;             //0x58
+        Target target;                //0x5C
+        tick32_t nextChaseTime;       //0x64
+        tick32_t disableTime;         //0x68
+        AStar star;                   //0x6C
+        ChasePathList chasePathList;  //0x94
+        // 0x98
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CNpc) == 0x98);
+}
+
+==========================================================================================
+CNpcData.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    template<typename T>
+    struct CNpcData
+    {
+        static T GetNpc(int npcType/*ecx*/, int npcTypeId/*eax*/);
+    };
+
+    template<typename T>
+    T CNpcData<T>::GetNpc(int npcType/*ecx*/, int npcTypeId/*eax*/)
+    {
+        unsigned u0x424450 = 0x424450;
+
+        __asm
+        {
+            mov eax,npcTypeId
+            mov ecx,npcType
+            call u0x424450
+        }
+    }
+}
+
+==========================================================================================
+CObject.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "CObjectLink.h"
+#include "SVector.h"
+
+namespace shaiya
+{
+    struct CUser;
+    struct CZone;
+
+    #pragma pack(push, 1)
+    struct CObject
+    {
+        //                   this  CUser CItem CMob  CNpc
+        SVector pos;       //0x00  0xD0  0x08  0x7C  0x08
+        uint32_t id;       //0x0C  0xDC  0x14  0x88  0x14
+        CZone* zone;       //0x10  0xE0  0x18  0x8C  0x18
+        int32_t cellX;     //0x14  0xE4  0x1C  0x90  0x1C
+        int32_t cellZ;     //0x18  0xE8  0x20  0x94  0x20
+        CObjectLink link;  //0x1C  0xEC  0x24  0x98  0x24
+        // 0x28
+
+        static void PSendViewCombat(CUser* user, void* packet, int length);
+        static void SendView(CObject* object/*ecx*/, void* packet, int length/*edx*/);
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CObject) == 0x28);
+}
+
+==========================================================================================
+CObjectConnection.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "CObject.h"
+#include "SConnectionCustomRecv.h"
+#include "SSyncQueueBufferPriority.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct CObjectConnection : SConnectionCustomRecv, CObject
+    {
+        // 0xF8
+        SSyncQueueBufferPriority sendPriorityQueue;
+        PAD(8);
+        // 0x128
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CObjectConnection) == 0x128);
+}
+
+==========================================================================================
+CObjectLink.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "SNode.h"
+
+namespace shaiya
+{
+    struct CObject;
+
+    #pragma pack(push, 1)
+    struct CObjectLink : SNode
+    {
+        CObject* object;
+        // 0xC
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CObjectLink) == 0xC);
+}
+
+==========================================================================================
+CObjectMgr.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "SSyncHeap.h"
+
+namespace shaiya
+{
+    struct AdminNotice;
+    struct CDead;
+    struct CItem;
+    struct CloneUser;
+    struct CMob;
+    struct CNpc;
+    struct CQuest;
+    struct CSkill;
+    struct CTrap;
+    struct CUser;
+
+    #pragma pack(push, 1)
+    // 00411260 ctor
+    struct CObjectMgr
+    {
+        uint32_t allocUserIdCount;          //0x00
+        uint32_t allocItemIdCount;          //0x04
+        uint32_t allocMobIdCount;           //0x08
+        uint32_t allocNpcIdCount;           //0x0C
+        uint32_t allocSkillIdCount;         //0x10
+        uint32_t allocTrapIdCount;          //0x14
+        SSyncHeap<CUser> userHeap;          //0x18
+        SSyncHeap<CMob> mobHeap;            //0x3C
+        SSyncHeap<CNpc> npcHeap;            //0x60
+        SSyncHeap<CItem> itemHeap;          //0x84
+        SSyncHeap<CDead> deadHeap;          //0xA8
+        SSyncHeap<CTrap> trapHeap;          //0xCC
+        SSyncHeap<CQuest> questHeap;        //0xF0
+        SSyncHeap<CSkill> skillHeap;        //0x114
+        SSyncHeap<AdminNotice> noticeHeap;  //0x138
+        SSyncHeap<CloneUser> cloneHeap;     //0x15C
+        // not implemented
+        SSyncHeap<void> heap180;            //0x180
+        // 0x1A4
+
+        static void FreeItem(CItem* item/*edi*/);
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CObjectMgr) == 0x1A4);
+    static auto g_pObjectMgr = (CObjectMgr*)0x10A239C; // 0x587964
+}
+
+==========================================================================================
+CObjectMoveable.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "CObject.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct CObjectMoveable : CObject
+    {
+        int32_t sendMoveCount;  //0x28
+        // 0x2C
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CObjectMoveable) == 0x2C);
+}
+
+==========================================================================================
+CParty.h
+==========================================================================================
+#pragma once
+#define WIN32_LEAN_AND_MEAN
+#include <windows.h>
+#include <shaiya/include/common.h>
+#include <shaiya/include/common/DivType.h>
+#include "PartyUser.h"
+#include "SNode.h"
+
+namespace shaiya
+{
+    struct CUser;
+
+    #pragma pack(push, 1)
+    struct CParty : SNode
+    {
+        uint32_t id;                 //0x08
+        int32_t bossIndex;           //0x0C
+        int32_t userCount;           //0x10
+        // 0x14
+        Array<PartyUser, 30> users;  //0x14
+        DivType divType;             //0x104
+        int32_t divSeq;              //0x108
+        int32_t maxUserLevel;        //0x10C
+        int32_t subBossIndex;        //0x110
+        bool isUnion;                //0x114
+        bool isAutoJoin;             //0x115
+        PAD(2);
+        CRITICAL_SECTION cs;         //0x118
+        PAD(32);
+        // 0x150
+
+        static CUser* FindUser(CParty* party/*edi*/, unsigned objectId);
+        static bool IsPartyBoss(CParty* party/*esi*/, CUser* user);
+        static bool IsPartySubBoss(CParty* party/*esi*/, CUser* user);
+        static int GetGroup(CParty* party/*eax*/, CUser* user);
+        static CUser* GetPartyBoss(CParty* party/*esi*/);
+        static CUser* GetPartySubBoss(CParty* party/*esi*/);
+        static void LeaveParty(CUser* user/*eax*/, CParty* party/*ecx*/);
+        static void Send(CParty* party/*esi*/, void* packet/*ecx*/, int length/*eax*/);
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CParty) == 0x150);
+}
+
+==========================================================================================
+CQuest.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "SNode.h"
+
+namespace shaiya
+{
+    struct QuestInfo;
+
+    #pragma pack(push, 1)
+    struct CQuest : SNode
+    {
+        uint32_t id;              //0x08
+        bool success;             //0x0C
+        PAD(3);
+        tick32_t startTime;       //0x10
+        tick32_t endTime;         //0x14
+        tick32_t endSuccessTime;  //0x18
+        uint8_t count1;           //0x1C
+        uint8_t count2;           //0x1D
+        uint8_t count3;           //0x1E
+        PAD(1);
+        QuestInfo* info;          //0x20
+        // 0x24
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CQuest) == 0x24);
+}
+
+==========================================================================================
+CServer.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "CClientToDBAgent.h"
+#include "CClientToGameLog.h"
+#include "CClientToMgr.h"
+#include "CLogConnection.h"
+#include "CObjectMgr.h"
+#include "CMonitorNet.h"
+#include "CWorld.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct CServer
+    {
+        PAD(20808);                            //0x109CED0
+        CWorld world;                          //0x10A2018  0x5148
+        CObjectMgr objectMgr;                  //0x10A239C  0x54CC
+        CClientToMgr clientToMgr;              //0x10A2540  0x5670
+        CClientToDBAgent clientToDBAgent;      //0x10A2628  0x5758
+        CLogConnection clientToLog;            //0x10A2710  0x5840
+        CClientToGameLog clientToGameLog;      //0x10A2818  0x5948
+        CMonitorNet monitorNet;                //0x10A28F8  0x5A28
+        //
+    };
+    #pragma pack(pop)
+
+    static auto g_Server = (CServer*)0x109CED0;
+}
+
+==========================================================================================
+CSkill.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "SNode.h"
+#include "Target.h"
+
+namespace shaiya
+{
+    struct SkillInfo;
+
+    #pragma pack(push, 1)
+    struct CSkill : SNode
+    {
+        uint32_t id;          //0x08
+        int32_t skillId;      //0x0C
+        int32_t skillLv;      //0x10
+        int32_t index;        //0x14
+        tick32_t attackTime;  //0x18
+        tick32_t resetTime;   //0x1C
+        tick32_t endTime;     //0x20
+        tick32_t prevTime;    //0x24
+        PAD(4);
+        Target attacker;      //0x2C
+        SkillInfo* info;      //0x34
+        // 0x38
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CSkill) == 0x38);
+}
+
+==========================================================================================
+CTrap.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include <shaiya/include/common/Country.h>
+#include "CObject.h"
+#include "SNode.h"
+
+namespace shaiya
+{
+    struct SkillInfo;
+
+    #pragma pack(push, 1)
+    struct CTrap : SNode, CObject
+    {
+        uint32_t userId;       //0x30
+        Country country;       //0x34
+        PAD(3);
+        tick32_t endTime;      //0x38
+        SkillInfo* skillInfo;  //0x3C
+        // 0x40
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CTrap) == 0x40);
+}
+
+==========================================================================================
+CUser.h
+==========================================================================================
+#pragma once
+#define WIN32_LEAN_AND_MEAN
+#include <windows.h>
+#include <shaiya/include/common.h>
+#include <shaiya/include/common/AuthStatus.h>
+#include <shaiya/include/common/Country.h>
+#include <shaiya/include/common/Family.h>
+#include <shaiya/include/common/Grow.h>
+#include <shaiya/include/common/Job.h>
+#include <shaiya/include/common/PartyType.h>
+#include <shaiya/include/common/Sex.h>
+#include <shaiya/include/common/ShapeType.h>
+#include <shaiya/include/common/ToggleType.h>
+#include "AdminInfo.h"
+#include "Attack.h"
+#include "AttackAdd.h"
+#include "BillingItemInfo.h"
+#include "CExchange.h"
+#include "CExchangePvP.h"
+#include "CFriend.h"
+#include "CharmType.h"
+#include "CMiniGame.h"
+#include "CObjectConnection.h"
+#include "CUserCrypto.h"
+#include "CDamage.h"
+#include "HPAbility.h"
+#include "MoveType.h"
+#include "MyShop.h"
+#include "PointLog.h"
+#include "SSyncList.h"
+#include "StoredPointItemInfo.h"
+#include "SVector.h"
+#include "Target.h"
+#include "UserInfo.h"
+
+namespace shaiya
+{
+    struct CDamage;
+    struct CGuild;
+    struct CGuildCreate;
+    struct CItem;
+    struct CloneUser;
+    struct CNpc;
+    struct CParty;
+    struct CZone;
+    struct ItemInfo;
+    struct SkillInfo;
+
+    using ProductLog = Array<PointLog, 10>;
+    using StoredPointItems = Array<StoredPointItemInfo, 640>;
+
+    #pragma pack(push, 1)
+    struct UserKillCountStatus
+    {
+        PAD(4);                     //0x14D4
+        int32_t health;             //0x14D8
+        int32_t stamina;            //0x14DC
+        int32_t mana;               //0x14E0
+        int32_t strength;           //0x14E4
+        int32_t reaction;           //0x14E8
+        int32_t intelligence;       //0x14EC
+        int32_t wisdom;             //0x14F0
+        int32_t dexterity;          //0x14F4
+        int32_t luck;               //0x14F8
+        int32_t sitRecoveryHP;      //0x14FC
+        int32_t sitRecoverySP;      //0x1500
+        int32_t sitRecoveryMP;      //0x1504
+        int32_t combatRecoveryHP;   //0x1508
+        int32_t combatRecoverySP;   //0x150C
+        int32_t combatRecoveryMP;   //0x1510
+        int32_t criticalHitRate;    //0x1514
+        int32_t hitRate;            //0x1518
+        int32_t defense;            //0x151C
+        int32_t rangedDefense;      //0x1520
+        int32_t magicDefense;       //0x1524
+        int32_t evasionRate;        //0x1528
+        int32_t rangedEvasionRate;  //0x152C
+        int32_t magicEvasionRate;   //0x1530
+        PAD(16);
+        // 0x70
+    };
+    #pragma pack(pop)
+
+    #pragma pack(push, 1)
+    struct UserWeaponMasterySpeed
+    {
+        PAD(1);
+        uint8_t oneHandedSword;
+        uint8_t twoHandedSword;
+        uint8_t oneHandedAxe;
+        uint8_t twoHandedAxe;
+        uint8_t dualWield;
+        uint8_t spear;
+        uint8_t oneHandedBlunt;
+        uint8_t twoHandedBlunt;
+        uint8_t reverseDagger;
+        uint8_t dagger;
+        uint8_t crossbow;
+        uint8_t staff;
+        uint8_t bow;
+        uint8_t javelin;
+        uint8_t knuckles;
+        PAD(4);
+    };
+    #pragma pack(pop)
+
+    #pragma pack(push, 1)
+    struct UserWeaponMasteryPower
+    {
+        PAD(1);
+        uint8_t oneHandedSword;
+        uint8_t twoHandedSword;
+        uint8_t oneHandedAxe;
+        uint8_t twoHandedAxe;
+        uint8_t dualWield;
+        uint8_t spear;
+        uint8_t oneHandedBlunt;
+        uint8_t twoHandedBlunt;
+        uint8_t reverseDagger;
+        uint8_t dagger;
+        uint8_t crossbow;
+        uint8_t staff;
+        uint8_t bow;
+        uint8_t javelin;
+        uint8_t knuckles;
+        PAD(4);
+    };
+    #pragma pack(pop)
+
+    enum struct UserAttackType : int32_t
+    {
+        None, 
+        Basic, 
+        Skill
+    };
+
+    enum struct UserHPAssistType : int32_t
+    {
+        Sp, Mp, SpMp
+    };
+
+    enum struct UserLogoutType : int32_t
+    {
+        None,
+        CharacterScreen,
+        Exit
+    };
+
+    enum struct UserPvPStatus : int32_t
+    {
+        None,
+        RequestSent,
+        RequestRecv,
+        Countdown,
+        Start,
+        Exchange
+    };
+
+    enum struct UserRecoveryStatus : int32_t
+    {
+        Sit,
+        Normal,
+        Combat
+    };
+
+    enum struct UserStatus : int32_t
+    {
+        None,
+        Death,
+        Combat,
+        Casting
+    };
+
+    enum struct UserTargetType : int32_t
+    {
+        None, 
+        User, 
+        Mob
+    };
+
+    enum struct UserVehicleStatus : int32_t
+    {
+        None, 
+        Casting,
+        Riding
+    };
+
+    enum struct UserWhere : int32_t
+    {
+        Default,
+        WorldLeave,
+        ZoneWait,
+        ZoneLeave,
+        ZoneEnter
+    };
+
+    #pragma pack(push, 1)
+    struct CUser : CObjectConnection, UserInfo
+    {
+        int32_t abilityStrength;                 //0x121C
+        int32_t abilityDexterity;                //0x1220
+        int32_t abilityIntelligence;             //0x1224
+        int32_t abilityWisdom;                   //0x1228
+        int32_t abilityReaction;                 //0x122C
+        int32_t abilityLuck;                     //0x1230
+        int32_t health;                          //0x1234
+        int32_t mana;                            //0x1238
+        int32_t stamina;                         //0x123C
+        int32_t combatRecoveryHP;                //0x1240
+        int32_t combatRecoverySP;                //0x1244
+        int32_t combatRecoveryMP;                //0x1248
+        int32_t sitRecoveryHP;                   //0x124C
+        int32_t sitRecoverySP;                   //0x1250
+        int32_t sitRecoveryMP;                   //0x1254
+        int32_t sitRecoveryAddHP;                //0x1258
+        int32_t sitRecoveryAddSP;                //0x125C
+        int32_t sitRecoveryAddMP;                //0x1260
+        int32_t recoveryHP;                      //0x1264
+        int32_t recoverySP;                      //0x1268
+        int32_t recoveryMP;                      //0x126C
+        UserRecoveryStatus recoveryStatus;       //0x1270
+        int32_t decreaseUseMP;                   //0x1274
+        int32_t decreaseUseSP;                   //0x1278
+        int32_t attributeAttack;                 //0x127C
+        int32_t attributeDefense;                //0x1280
+        PAD(92);
+        int32_t itemAttackPower;                 //0x12E0
+        int32_t itemAttackPowerAdd;              //0x12E4
+        int32_t itemDefense;                     //0x12E8
+        int32_t itemMagicDefense;                //0x12EC
+        int32_t abilityAttackRange;              //0x12F0
+        int32_t abilityAttackSpeed;              //0x12F4
+        int32_t abilityMoveSpeed;                //0x12F8
+        int32_t abilityCriticalHitRate;          //0x12FC
+        int32_t decreaseSkillWaitTime;           //0x1300
+        int32_t abilityAbsorption;               //0x1304
+        int32_t interpretationLv;                //0x1308
+        int32_t bagsUnlocked;                    //0x130C
+        UserWeaponMasterySpeed weaponSpeed;      //0x1310
+        UserWeaponMasteryPower weaponPower;      //0x1324
+        int32_t crossRoad;                       //0x1338
+        uint8_t shieldMasteryDefense;            //0x133C
+        PAD(3);
+        UserHPAssistType assistType;             //0x1340
+        bool32_t immobilized;                    //0x1344
+        bool32_t unconscious;                    //0x1348
+        bool32_t sleeping;                       //0x134C
+        bool32_t degenerated;                    //0x1350
+        uint16_t transformMobId;                 //0x1354
+        PAD(2);
+        uint32_t debuffTypeDetail;               //0x1358
+        PAD(4);
+        ShapeType shapeType;                     //0x1360
+        PAD(3);
+        int32_t shapeMobId;                      //0x1364
+        CloneUser* clone;                        //0x1368
+        bool32_t invincible;                     //0x136C
+        bool preventDeath;                       //0x1370
+        bool preventDying;                       //0x1371
+        bool preventAggro;                       //0x1372
+        bool danceOfDeath;                       //0x1373
+        bool etainShield;                        //0x1374
+        PAD(3);
+        HPAbility passiveAbility;                //0x1378
+        AttackAdd attackAdd;                     //0x1384
+        AttackAdd attackAddRanged;               //0x1394
+        AttackAdd attackAddMagic;                //0x13A4
+        Attack attack;                           //0x13B4
+        Attack attackRanged;                     //0x13E0
+        Attack attackMagic;                      //0x140C
+        PAD(4);
+        uint32_t mapCurseSkillId;                //0x143C
+        uint8_t mapCursePvPKillCountAdd;         //0x1440
+        uint8_t mapCursePvPExpAdd;               //0x1441
+        PAD(2);
+        UserStatus status;                       //0x1444
+        int statusLife;                          //0x1448
+        uint8_t motion;                          //0x144C
+        uint8_t moveMotion;                      //0x144D
+        PAD(2);
+        bool32_t run;                            //0x1450
+        int32_t attackMode;                      //0x1454
+        UserAttackType attackType;               //0x1458
+        uint32_t prevSkillUseIndex;              //0x145C
+        PAD(4);
+        int32_t itemQualityDecreaseSlot;         //0x1464
+        tick32_t nextAttackTime;                 //0x1468
+        tick32_t prevAttackTime;                 //0x146C
+        tick32_t rebirthExpireTime;              //0x1470
+        int32_t rebirthType;                     //0x1474
+        int32_t expDropRate;                     //0x1478
+        UserVehicleStatus vehicleStatus;         //0x147C
+        tick32_t vehicleUseTime;                 //0x1480
+        uint32_t vehicleShapeType;               //0x1484
+        uint32_t vehicleShapeTypeAdd;            //0x1488
+        uint32_t vehicle2ReqTargetId;            //0x148C
+        uint32_t vehicle2ReqSenderId;            //0x1490
+        tick32_t vehicle2ReqExpireTime;          //0x1494
+        uint32_t partyCallSenderId;              //0x1498
+        tick32_t partyCallExpireTime;            //0x149C
+        tick32_t nextRecoverTime;                //0x14A0
+        Array<tick32_t, 12> nextItemUseTimes;    //0x14A4
+        UserKillCountStatus kcStatus;            //0x14D4
+        Target target;                           //0x1544
+        PAD(8);
+        Target prevTarget;                       //0x1554
+        PAD(20);
+        CDamage attackDamage;                    //0x1570
+        PAD(32);
+        CNpc* useNpc;                            //0x15BC
+        CExchange exchange;                      //0x15C0
+        CExchangePvP exchangePvP;                //0x15E8
+        MyShop myShop;                           //0x1634
+        CParty* party;                           //0x17F4
+        uint32_t partyReqSenderId;               //0x17F8
+        bool partySearchRegistered;              //0x17FC
+        PAD(3);
+        uint32_t guildId;                        //0x1800
+        uint32_t guildLv;                        //0x1804
+        uint32_t guildReqSenderId;               //0x1808
+        uint32_t guildMasterReqSenderId;         //0x180C
+        CGuild* guild;                           //0x1810
+        CGuildCreate* guildCreate;               //0x1814
+        CMiniGame miniGame;                      //0x1818
+        CFriend friend_;                         //0x1838
+        // 0x554C
+        PAD(52);
+        // 259200000
+        tick32_t nextGuildJoinTime;              //0x5580
+        bool32_t grbZoneEnterFlag;               //0x5584
+        bool32_t insZoneEnterFlag;               //0x5588
+        UserPvPStatus pvpStatus;                 //0x558C
+        tick32_t pvpReqExpireTime;               //0x5590
+        uint32_t pvpReqTargetId;                 //0x5594
+        SVector pvpPos;                          //0x5598
+        uint32_t gvgReqTargetId;                 //0x55A4
+        SVector gvgPos;                          //0x55A8
+        tick32_t gvgReqExpireTime;               //0x55B4
+        bool pvpJoin;                            //0x55B8
+        PAD(3);
+        bool32_t gvgReady;                       //0x55BC
+        CUserCrypto crypto;                      //0x55C0
+        UserWhere where;                         //0x57F4
+        PAD(8);
+        uint64_t sessionId;                      //0x5800
+        AuthStatus authStatus;                   //0x5808
+        PAD(3);
+        AdminInfo adminInfo;                     //0x580C
+        uint32_t billingId;                      //0x582C
+        int32_t serverId;                        //0x5830
+        String<32> username;                     //0x5834
+        bool itemAttackFlag;                     //0x5854
+        bool initStatusFlag;                     //0x5855
+        PAD(2);
+        bool32_t closeBySession;                 //0x5858
+        bool32_t closeByDBAgent;                 //0x585C
+        bool enableDBCharSelect;                 //0x5860
+        bool enableDBCharRename;                 //0x5861
+        PAD(2);
+        int32_t questPvPKillCount;               //0x5864
+        int32_t questMobKillCount;               //0x5868
+        tick32_t prevMoveTime;                   //0x586C
+        tick32_t questLastUseItemTime;           //0x5870
+        uint8_t questLastUseItemId;              //0x5874
+        PAD(3);
+        UserLogoutType logoutType;               //0x5878
+        tick32_t logoutTime;                     //0x587C
+        bool32_t reconnectReady;                 //0x5880
+        uint8_t moveByWarResult;                 //0x5884
+        PAD(43);
+        uint32_t undefinedPacketErrorCount;      //0x58B0
+        MoveType moveType;                       //0x58B4
+        tick32_t moveTime;                       //0x58B8
+        uint32_t moveMapId;                      //0x58BC
+        SVector movePos;                         //0x58C0
+        tick32_t exchangeReqExpireTime;          //0x58CC
+        tick32_t partyReqExpireTime;             //0x58D0
+        tick32_t guildReqExpireTime;             //0x58D4
+        tick32_t friendReqExpireTime;            //0x58D8
+        bool chatItemUse;                        //0x58DC
+        PAD(3);
+        tick32_t nextChatItemUseTime;            //0x58E0
+        tick32_t nextChatShoutTime;              //0x58E4
+        uint8_t statusResetCount;                //0x58E8
+        uint8_t skillResetCount;                 //0x58E9
+        bool disableResetStatus;                 //0x58EA
+        bool disableResetSkill;                  //0x58EB
+        tick32_t lockOnTime;                     //0x58EC
+        int billingType;                         //0x58F0
+        time32_t billingRemainTime;              //0x58F4
+        time32_t secondCharDisconnectTime;       //0x58F8
+        int32_t savePosUseBag;                   //0x58FC
+        int32_t savePosUseSlot;                  //0x5900
+        int32_t savePosUseIndex;                 //0x5904
+        uint32_t nextItemUseTimeIndex;           //0x5908
+        Array<int32_t, 4> saveMapId;             //0x590C
+        Array<SVector, 4> savePos;               //0x591C
+        CharmType charmType;                     //0x594C
+        uint32_t increaseGoldDropRate;           //0x5950
+        bool32_t eternalEndurance;               //0x5954
+        bool32_t preventExpLoss;                 //0x5958
+        bool32_t preventItemDrop;                //0x595C
+        bool32_t preventEquipmentDrop;           //0x5960
+        bool32_t recallWarehouse;                //0x5964
+        bool32_t doubleWarehouse;                //0x5968
+        // exp *= 2.0 (see 00574080)
+        bool32_t multiplyExp2;                   //0x596C
+        // exp *= 1.5 (see 00574090)
+        bool32_t multiplyExp1;                   //0x5970
+        bool32_t continuousRebirth;              //0x5974
+        bool32_t nameChange;                     //0x5978
+        bool32_t battlefieldRune;                //0x597C
+        ProductLog productLog;                   //0x5980
+        uint32_t points;                         //0x5AC0
+        volatile unsigned pointsLock;            //0x5AC4
+        // 40000
+        tick32_t nextPointReloadTime;            //0x5AC8
+        StoredPointItems storedPointItems;       //0x5ACC
+        CRITICAL_SECTION csStoredPointItems;     //0x624C
+        // 0x6264
+        PAD(32);
+        CRITICAL_SECTION cs;                     //0x6284
+        PAD(4);
+        // 0x62A0
+
+        // custom
+        ItemQualityLv<24> itemQualityLvEx;       //0x62A0
+        ItemQuality<24> itemQualityEx;           //0x62B8
+        uint32_t multiplyQuestExpRate;           //0x62E8
+        bool ability70Triggered;                 //0x62EC
+        bool ability71Triggered;                 //0x62ED
+        bool ability72Triggered;                 //0x62EE
+        PAD(1);
+        // 0x62F0
+
+        static void AddExpFromUser(CUser* user/*esi*/, unsigned lastTargetId, int exp, bool isQuest);
+        static void CancelActionExc(CUser* user/*edi*/);
+        static void ChkAddMoneyGet(CUser* user/*ecx*/, unsigned money/*edx*/);
+        static void ExchangeCancelReady(CUser* user/*ecx*/, CUser* exchangeUser/*esi*/);
+        static void GemEquipmentAdd(CUser* user/*eax*/, int slot/*esi*/, int gem/*ecx*/);
+        static void GemEquipmentRem(CUser* user/*eax*/, int slot/*esi*/, int gem/*ecx*/);
+        static void GetGuildName(CUser* user/*ebx*/, char* output);
+        static PartyType GetPartyType(CUser* user);
+        static void InitEquipment(CUser* user/*ecx*/);
+        static void InitEquipment(CUser* user/*ecx*/, bool reset);
+        static void ItemBagToBag(CUser* user/*ecx*/, int srcBag, int srcSlot, int destBag, int destSlot);
+        static void ItemBagToBank(CUser* user/*edx*/, int srcBag, int srcSlot, int destBag/*100*/, int destSlot/*ecx*/);
+        static void ItemBankToBag(CUser* user/*edx*/, int srcBag/*100*/, int srcSlot/*ecx*/, int destBag, int destSlot);
+        static void ItemBankToBank(CUser* user/*esi*/, int srcBag/*100*/, int srcSlot, int destBag/*100*/, int destSlot/*ecx*/);
+        static bool ItemCreate(CUser* user/*ecx*/, ItemInfo* info, int count);
+        static bool ItemDelete(CUser* user, int type, int typeId);
+        static void ItemEquipmentAdd(CUser* user/*edi*/, CItem* item/*eax*/, int slot);
+        static void ItemEquipmentRem(CUser* user/*edx*/, CItem* item/*ecx*/, int slot);
+        static void ItemEquipmentOptionAdd(CUser* user/*eax*/, CItem* item/*esi*/);
+        static void ItemEquipmentOptionRem(CUser* user/*eax*/, CItem* item/*esi*/);
+        static void ItemGet(CUser* user/*ecx*/, CItem* item);
+        static void ItemGetMoney(CUser* user/*edx*/, unsigned money/*ecx*/);
+        static void ItemRemove(CUser* user/*ecx*/, int bag, int slot/*ebx*/);
+        static void ItemUse(CUser* user, int bag, int slot, unsigned targetId, int targetType);
+        static void ItemUseNSend(CUser* user, int bag, int slot, bool moveMap);
+        static void ItemUseError(CUser* user);
+        static void LevelChange(CUser* user, int prevLv, int currLv);
+        static void LevelUp(CUser* user, bool event);
+        static void LevelUpStatus(CUser* user);
+        static bool QuestAddItem(CUser* user, int type, int typeId/*ecx*/, int count, int* outBag, int* outSlot/*edx*/, ItemInfo** outInfo);
+        static CQuest* QuestFind(CUser* user/*edi*/, int questId);
+        static void QuestRemove(CUser* user/*esi*/, CQuest* quest/*eax*/, bool success);
+        static void SendCharacterHonor(CUser* user/*ecx*/);
+        static void SendDBExp(CUser* user/*eax*/);
+        static void SendDBMoney(CUser* user/*eax*/);
+        static void SendDBBankMoney(CUser* user/*eax*/);
+        static void SendDBStatusUp(CUser* user/*eax*/);
+        static void SendDBGrow(CUser* user/*eax*/);
+        static void SendDBLevel(CUser* user/*eax*/);
+        static void SendDBSkillPoint(CUser* user/*eax*/);
+        static void SendDBStatPoint(CUser* user/*eax*/);
+        static void SendDBAgentQuickSlot(CUser* user/*eax*/);
+        static void SendEnergyAllToParty(CUser* user/*eax*/);
+        static void SendEquipment(CUser* user/*ecx*/, int slot);
+        static void SendMaxHP(CUser* user/*esi*/);
+        static void SendMaxMP(CUser* user/*esi*/);
+        static void SendMaxSP(CUser* user/*esi*/);
+        static void SendRecoverChange(CUser* user/*esi*/, int health/*ecx*/, int stamina/*edx*/, int mana);
+        static void SendRecoverMe(CUser* user/*ecx*/, int health, int stamina, int mana);
+        static void SendRecoverAdd(CUser* user/*eax*/, int health/*ecx*/, int stamina/*edx*/, int mana);
+        static void SendRecoverSet(CUser* user/*esi*/, int health/*ecx*/, int stamina/*edx*/, int mana);
+        static void SendShape(CUser* user/*ecx*/);
+        static void SendSpeed(CUser* user/*ecx*/);
+        static void SendUserShape(CUser* user);
+        static void SendUseSPMP(CUser* user/*esi*/, int stamina, int mana);
+        static void SetAttack(CUser* user/*esi*/);
+        static void SetGameLogMain(CUser* user/*edi*/, void* packet/*esi*/);
+        static void StatResetSkill(CUser* user/*eax*/, bool event);
+        static void StatResetStatus(CUser* user/*edi*/, bool event);
+        static void TauntMob(CUser* user, float dist, int aggro);
+        static void UpdateKCStatus(CUser* user/*eax*/);
+        static bool UseItemSkill(CUser* user/*edi*/, SkillInfo* info/*eax*/);
+    };
+    #pragma pack(pop)
+
+    //static_assert(sizeof(CUser) == 0x62A0);
+    static_assert(sizeof(CUser) == 0x62F0);
+}
+
+==========================================================================================
+CUserCrypto.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "SAes.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct CUserCrypto
+    {
+        SAes aesDec;    //0x00
+        SAes aesEnc;    //0x118
+        bool initDec;   //0x230
+        bool initEnc;   //0x231
+        bool initGame;  //0x232
+        PAD(1);
+        // 0x234
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CUserCrypto) == 0x234);
+}
+
+==========================================================================================
+CWorld.h
+==========================================================================================
+#pragma once
+#define WIN32_LEAN_AND_MEAN
+#include <windows.h>
+#include <shaiya/include/common.h>
+#include "KillCountInfo.h"
+#include "SSyncList.h"
+#include "SSyncMap.h"
+
+namespace shaiya
+{
+    struct CDead;
+    struct CMap;
+    struct CUser;
+    struct CZone;
+    struct CZoneNode;
+    struct SNodeSendAll;
+
+    #pragma pack(push, 1)
+    struct CWorld
+    {
+        uint32_t allocZoneIdCount;                 //0x00
+        CZoneNode* zoneList;                       //0x04
+        int32_t mapCount;                          //0x08
+        CMap* maps;                                //0x0C
+        SSyncMap<uint32_t, CUser*> userMap;        //0x10
+        SSyncMap<String<32>, CUser*> charNameMap;  //0x58
+        SSyncMap<uint32_t, CUser*> billMap;        //0xA0
+        SSyncMap<String<32>, CUser*> billNameMap;  //0xE8
+        SSyncList<CUser> connectedList;            //0x130
+        SSyncList<CUser> selectedServerList;       //0x15C
+        SSyncList<CUser> waitList;                 //0x188
+        SSyncMap<uint32_t, CDead> deadMap;         //0x1B4
+        CRITICAL_SECTION cs;                       //0x1FC
+        SSyncList<SNodeSendAll> sendAllQueue;      //0x214
+        time32_t startWorldTime;                   //0x240
+        tick32_t startWorldTick;                   //0x244
+        // AoL, UoF
+        Array<KillCountInfo, 2> kcInfo;            //0x248
+        CRITICAL_SECTION kc;                       //0x350
+        uint32_t guildHouseZoneCount;              //0x368
+        uint32_t guildRankZoneCount;               //0x36C
+        uint32_t guildHouseZoneMaxCount;           //0x370
+        uint32_t guildRankZoneMaxCount;            //0x374
+        uint32_t partyZoneCount;                   //0x378
+        uint32_t partyZoneMaxCount;                //0x37C
+        uint32_t instanceZoneCount;                //0x380
+        // 0x384
+
+        static CUser* FindUser(unsigned objectId);
+        static CUser* FindUser(const char* charName/*eax*/);
+        static CUser* FindUserBill(unsigned billingId);
+        static CZone* GetZone(int mapId/*eax*/);
+        static void SendAll(void* packet/*ecx*/, int length/*eax*/);
+        static void SendAllCountry(void* packet/*ecx*/, int length/*eax*/, int country);
+        static void ZoneLeaveUserMove(CUser* user/*edi*/, int mapId, float x, float y, float z);
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CWorld) == 0x384);
+    static auto g_pWorld = (CWorld*)0x10A2018; // 0x587960
+}
+
+==========================================================================================
+CZone.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "CZoneLink.h"
+#include "InsZonePortal.h"
+#include "MapWeather.h"
+#include "SNode.h"
+#include "SSyncList.h"
+#include "SSyncMap.h"
+
+namespace shaiya
+{
+    struct CCell;
+    struct CDoor;
+    struct CItem;
+    struct CMap;
+    struct CMapRegion;
+    struct CMob;
+    struct CNpc;
+    struct CObjectLink;
+    struct CTrap;
+    struct CUser;
+    struct CZoneNode;
+    struct MapBoss;
+    struct MapMob;
+    struct SNodeSendAll;
+    struct SVector;
+
+    #pragma pack(push, 1)
+    struct CZone : SNode
+    {
+        CZoneLink link;                        //0x08
+        CZoneNode* node;                       //0x14
+        int32_t id;                            //0x18
+        PAD(12);
+        CMap* map;                             //0x28
+        int32_t cellXCount;                    //0x2C
+        int32_t cellZCount;                    //0x30
+        CCell** cell;
+        SSyncList<CUser> waitList;             //0x38
+        SSyncMap<uint32_t, CUser*> userMap;    //0x64
+        SSyncMap<uint32_t, CMob*> mobMap;      //0xAC
+        SSyncMap<uint32_t, CNpc*> npcMap;      //0xF4
+        SSyncMap<uint32_t, CItem*> itemMap;    //0x13C
+        SSyncList<CObjectLink> userList;       //0x184
+        SSyncList<CObjectLink> mobList;        //0x1B0
+        SSyncList<CObjectLink> npcList;        //0x1DC
+        SSyncList<CObjectLink> itemList;       //0x208
+        SSyncList<CTrap> trapList;             //0x234
+        SSyncList<SNodeSendAll> sendAllQueue;  //0x260
+        Array<InsZonePortal, 10> portals;      //0x28C
+        int32_t mapMobCount;                   //0x2DC
+        MapMob* mapMobs;                       //0x2E0
+        int32_t mapBossCount;                  //0x2E4
+        MapBoss* mapBosses;                    //0x2E8
+        MapWeather mapWeather;                 //0x2EC
+        int32_t doorCount;                     //0x308
+        CDoor* doors;                          //0x30C
+        int32_t mapRegionCount;                //0x310
+        CMapRegion* mapRegions;                //0x314
+        // 0x318
+
+        static CMob* FindMob(CZone* zone/*ecx*/, unsigned objectId);
+        static CNpc* FindNpc(CZone* zone/*ecx*/, unsigned objectId);
+        static CUser* FindUser(CZone* zone/*ecx*/, unsigned objectId);
+        static bool MobGen(CZone* zone, int mobId/*ecx*/, int count/*eax*/, SVector* pos/*ebx*/);
+        static unsigned MobGenEx(CZone* zone, unsigned objectId, int mobId/*ecx*/, int count/*eax*/, SVector* pos/*ebx*/);
+        static bool MobRemove(CZone* zone, int mobId, int count, int cellX, int cellZ, SVector* pos);
+        static bool MobRemoveById(CZone* zone/*ecx*/, unsigned objectId);
+        static void MoveAllBindPos(CZone* zone/*edi*/);
+        static bool MoveUser(CZone* zone, CUser* user/*edi*/, float x, float y, float z);
+        static bool NpcCreate(CZone* zone/*ecx*/, int npcType, int npcTypeId, SVector* pos/*edi*/);
+        static bool NpcRemove(CZone* zone, int npcType, int npcTypeId, int count, int cellX/*eax*/, int cellZ/*ecx*/, SVector* pos);
+        static void PSendView(CZone* zone, void* packet, int length, SVector* base, float radius, unsigned senderId, unsigned targetId, int priority);
+        static void SendView(CZone* zone, void* packet, int length, int cellX/*ecx*/, int cellZ/*eax*/);
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CZone) == 0x318);
+}
+
+==========================================================================================
+CZoneLink.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "SNode.h"
+
+namespace shaiya
+{
+    struct CZone;
+
+    #pragma pack(push, 1)
+    struct CZoneLink : SNode
+    {
+        CZone* zone;  //0x08
+        // 0xC
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CZoneLink) == 0xC);
+}
+
+==========================================================================================
+CZoneNode.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "SSyncHeap.h"
+#include "SSyncList.h"
+#include "SSyncMap.h"
+
+namespace shaiya
+{
+    struct CMap;
+    struct CZone;
+
+    #pragma pack(push, 1)
+    struct CZoneNode
+    {
+        CMap* map;                  //0x00
+        CZone* zone;                //0x04
+        // 0x08
+        SSyncMap<uint32_t, CZone*> zoneMap;
+        SSyncList<CZone> zoneList;  //0x50
+        SSyncHeap<CZone> zoneHeap;  //0x7C
+        // 0xA0
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CZoneNode) == 0xA0);
+}
+
+==========================================================================================
+ChaoticSquare.h
+==========================================================================================
+#pragma once
+#include <array>
+#include <cstdint>
+#include <vector>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct ChaoticSquareResult
+    {
+        uint8_t type;
+        uint8_t typeId;
+        uint8_t count;
+    };
+    #pragma pack(pop)
+
+    #pragma pack(push, 1)
+    struct ChaoticSquareRecipe
+    {
+        int32_t chance;
+        std::array<uint8_t, 24> materialType;
+        std::array<uint8_t, 24> materialTypeId;
+        std::array<uint8_t, 24> materialCount;
+        uint8_t resultType;
+        uint8_t resultTypeId;
+        uint8_t resultCount;
+        bool hidden;
+    };
+    #pragma pack(pop)
+
+    struct ChaoticSquare
+    {
+        uint32_t itemId{ 0 };
+        std::array<ChaoticSquareResult, 24> results{};
+        std::vector<ChaoticSquareRecipe> recipes;
+
+        ChaoticSquare() = default;
+
+        static ChaoticSquare* Find(uint32_t itemId);
+    };
+
+    inline std::vector<ChaoticSquare> g_chaoticSquares{};
+    inline uint32_t g_chaoticSquareFortuneMoney{ 100'000'000 };
+}
+
+==========================================================================================
+CharacterList.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include <shaiya/include/common/Country.h>
+#include <shaiya/include/common/Family.h>
+#include <shaiya/include/common/Gems.h>
+#include <shaiya/include/common/Grow.h>
+#include <shaiya/include/common/ItemList.h>
+#include <shaiya/include/common/Job.h>
+#include <shaiya/include/common/Sex.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    // 8 items (5.4, 6.0)
+    struct CharacterList_EP5
+    {
+        uint32_t charId;
+        time32_t createDate;
+        uint16_t level;
+        Family family;
+        Grow grow;
+        uint8_t hair;
+        uint8_t face;
+        uint8_t size;
+        Job job;
+        Sex sex;
+        uint16_t mapId;
+        uint16_t strength;
+        uint16_t dexterity;
+        uint16_t reaction;
+        uint16_t intelligence;
+        uint16_t wisdom;
+        uint16_t luck;
+        uint16_t health;
+        uint16_t mana;
+        uint16_t stamina;
+        ItemList_EP5 equipment;
+        String<19> charName;
+        bool deleted;
+        bool enableRename;
+        CloakInfo cloakInfo;
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CharacterList_EP5) == 0x50);
+
+    #pragma pack(push, 1)
+    // 17 items (6.4)
+    struct CharacterList_EP6_4
+    {
+        uint32_t charId;
+        time32_t createDate;
+        uint16_t level;
+        Family family;
+        Grow grow;
+        uint8_t hair;
+        uint8_t face;
+        uint8_t size;
+        Job job;
+        Sex sex;
+        uint16_t mapId;
+        uint16_t strength;
+        uint16_t dexterity;
+        uint16_t reaction;
+        uint16_t intelligence;
+        uint16_t wisdom;
+        uint16_t luck;
+        uint16_t health;
+        uint16_t mana;
+        uint16_t stamina;
+        ItemList_EP6_4 equipment;
+        String<19> charName;
+        bool deleted;
+        bool enableRename;
+        CloakInfo cloakInfo;
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CharacterList_EP6_4) == 0x62);
+}
+
+==========================================================================================
+CharmType.h
+==========================================================================================
+#pragma once
+#include <cstdint>
+
+namespace shaiya
+{
+    enum struct CharmType : int32_t
+    {
+        None,
+        BlueDragon,
+        WhiteTiger,
+        RedPhoenix
+    };
+}
+
+==========================================================================================
+ChasePathList.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    struct ChasePathNode;
+
+    #pragma pack(push, 1)
+    struct ChasePathList
+    {
+        ChasePathNode* head;
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(ChasePathList) == 0x4);
+}
+
+==========================================================================================
+ChasePathNode.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct ChasePathNode
+    {
+        int32_t posX;
+        int32_t posZ;
+        ChasePathNode* next;
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(ChasePathNode) == 0xC);
+}
+
+==========================================================================================
+CloneUser.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include <shaiya/include/common/Country.h>
+#include <shaiya/include/common/Family.h>
+#include <shaiya/include/common/Gems.h>
+#include <shaiya/include/common/Grow.h>
+#include <shaiya/include/common/ItemList.h>
+#include <shaiya/include/common/Job.h>
+#include <shaiya/include/common/PartyType.h>
+#include <shaiya/include/common/Sex.h>
+#include <shaiya/include/network/game/GetInfoItemType.h>
+#include "SNode.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    // 8 items (5.4, 6.0)
+    struct CloneUser_EP5 : SNode
+    {
+        bool dead;                //0x08
+        uint8_t motion;           //0x09
+        Country country;          //0x0A
+        Family family;            //0x0B
+        uint8_t hair;             //0x0C
+        uint8_t face;             //0x0D
+        uint8_t size;             //0x0E
+        Job job;                  //0x0F
+        Sex sex;                  //0x10
+        PartyType partyType;      //0x11
+        Grow grow;                //0x12
+        PAD(1);
+        uint32_t kills;           //0x14
+        // 0x18
+        Array<GetInfoItemType, 8> equipment;
+        String<21> charName;      //0x30
+        CloakInfo cloakInfo;      //0x45
+        String<25> guildName;     //0x4B
+        uint8_t packetLength;     //0x64
+        PAD(3);
+        // 0x68
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CloneUser_EP5) == 0x68);
+
+    #pragma pack(push, 1)
+    // 17 items (6.4)
+    struct CloneUser : SNode
+    {
+        bool dead;                //0x08
+        uint8_t motion;           //0x09
+        Country country;          //0x0A
+        Family family;            //0x0B
+        uint8_t hair;             //0x0C
+        uint8_t face;             //0x0D
+        uint8_t size;             //0x0E
+        Job job;                  //0x0F
+        Sex sex;                  //0x10
+        PartyType partyType;      //0x11
+        Grow grow;                //0x12
+        PAD(1);
+        uint32_t kills;           //0x14
+        // 0x18
+        Array<GetInfoItemType, 17> equipment;
+        String<21> charName;      //0x4B
+        CloakInfo cloakInfo;      //0x60
+        String<25> guildName;     //0x66
+        uint8_t packetLength;     //0x7F
+        // 0x80
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(CloneUser) == 0x80);
+}
+
+==========================================================================================
+Configuration.h
+==========================================================================================
+#pragma once
+#include <filesystem>
+
+namespace shaiya
+{
+    class Configuration final
+    {
+    public:
+
+        static void Init();
+        static void LoadBattlefieldMoveData();
+        static void LoadChaoticSquareData();
+        static void LoadItemSetData();
+        static void LoadOnlineTimePrizeData();
+        static void LoadMapData();
+
+    private:
+
+        inline static std::filesystem::path m_root{};
+    };
+}
+
+==========================================================================================
+DBCharacterList.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include <shaiya/include/common/Family.h>
+#include <shaiya/include/common/Gems.h>
+#include <shaiya/include/common/Grow.h>
+#include <shaiya/include/common/ItemList.h>
+#include <shaiya/include/common/Job.h>
+#include <shaiya/include/common/Sex.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct DBCharacterList_EP5
+    {
+        uint32_t charId;
+        time32_t createDate;
+        bool enableRename;
+        uint8_t slot;
+        Family family;
+        Grow grow;
+        uint8_t hair;
+        uint8_t face;
+        uint8_t size;
+        Job job;
+        Sex sex;
+        uint16_t level;
+        uint16_t strength;
+        uint16_t dexterity;
+        uint16_t reaction;
+        uint16_t intelligence;
+        uint16_t wisdom;
+        uint16_t luck;
+        uint16_t health;
+        uint16_t mana;
+        uint16_t stamina;
+        uint16_t mapId;
+        time32_t deleteDate;
+        ItemList_EP5 equipment;
+        CloakInfo cloakInfo;
+        String<21> charName;
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(DBCharacterList_EP5) == 0x56);
+
+    #pragma pack(push, 1)
+    struct DBCharacterList_EP6_4
+    {
+        uint32_t charId;
+        time32_t createDate;
+        bool enableRename;
+        uint8_t slot;
+        Family family;
+        Grow grow;
+        uint8_t hair;
+        uint8_t face;
+        uint8_t size;
+        Job job;
+        Sex sex;
+        uint16_t level;
+        uint16_t strength;
+        uint16_t dexterity;
+        uint16_t reaction;
+        uint16_t intelligence;
+        uint16_t wisdom;
+        uint16_t luck;
+        uint16_t health;
+        uint16_t mana;
+        uint16_t stamina;
+        uint16_t mapId;
+        time32_t deleteDate;
+        ItemList_EP6_4 equipment;
+        CloakInfo cloakInfo;
+        String<21> charName;
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(DBCharacterList_EP6_4) == 0x68);
+}
+
+==========================================================================================
+Damage.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "SNode.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct Damage : SNode
+    {
+        uint8_t type;    //0x08
+        PAD(3);
+        uint32_t id;     //0x0C
+        int32_t damage;  //0x10
+        // 0x14
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(Damage) == 0x14);
+}
+
+==========================================================================================
+DamageMob.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "SNode.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct DamageMob : SNode
+    {
+        uint8_t type;      //0x08
+        PAD(3);
+        uint32_t userId;   //0x0C
+        uint32_t damage;   //0x10
+        uint32_t aggro;    //0x14
+        uint32_t partyId;  //0x18
+        // 0x1C
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(DamageMob) == 0x1C);
+}
+
+==========================================================================================
+ExcItem.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct ExcItem
+    {
+        uint8_t bag;
+        uint8_t slot;
+        uint8_t count;
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(ExcItem) == 0x3);
+}
+
+==========================================================================================
+FriendInfo.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include <shaiya/include/common/Family.h>
+#include <shaiya/include/common/Grow.h>
+#include <shaiya/include/common/Job.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct FriendInfo
+    {
+        uint32_t charId;      //0x00
+        Family family;        //0x04
+        Grow grow;            //0x05
+        Job job;              //0x06
+        String<21> charName;  //0x07
+        String<51> memo;      //0x1C
+        PAD(1);
+        // 0x50
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(FriendInfo) == 0x50);
+}
+
+==========================================================================================
+GateLink.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct GateLink
+    {
+        uint16_t mapId;    //0x00
+        PAD(2);
+        float x;           //0x04
+        float y;           //0x08
+        float z;           //0x0C
+        String<256> name;  //0x10
+        uint32_t money;    //0x110
+        // 0x114
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(GateLink) == 0x114);
+}
+
+==========================================================================================
+GuildUserInfo.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "SNode.h"
+
+namespace shaiya
+{
+    struct CUser;
+
+    #pragma pack(push, 1)
+    struct GuildUserInfo : SNode
+    {
+        uint32_t charId;            //0x08
+        String<21> charName;        //0x0C
+        PAD(3);
+        int32_t job;                //0x24
+        int32_t level;              //0x28
+        int32_t rank;               //0x2C
+        CUser* user;                //0x30
+        uint32_t gameWarBillingId;  //0x34
+        bool32_t grbZoneEnterFlag;  //0x38
+        // 0x3C
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(GuildUserInfo) == 0x3C);
+}
+
+==========================================================================================
+HPAbility.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct HPAbility
+    {
+        bool applied;       //0x1378
+        PAD(1);
+        uint16_t skillId;   //0x137A
+        uint8_t skillLv;    //0x137C
+        PAD(3);
+        tick32_t prevTime;  //0x1380
+        // 0xC
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(HPAbility) == 0xC);
+}
+
+==========================================================================================
+Ini.h
+==========================================================================================
+#pragma once
+#include <filesystem>
+#include <fstream>
+#include <map>
+#include <sstream>
+#include <string>
+#define WIN32_LEAN_AND_MEAN
+#include <windows.h>
+
+namespace shaiya
+{
+    class Ini
+    {
+    public:
+
+        Ini() = default;
+
+        static Ini Parse(const std::filesystem::path& path);
+        static Ini Parse(std::wifstream& stream);
+        static Ini Parse(const std::wstring& rawData);
+        static Ini Parse(std::wstringstream& rawData);
+        static Ini Parse(std::ifstream& stream);
+        static Ini Parse(const std::string& rawData);
+        static Ini Parse(std::stringstream& rawData);
+
+        std::wstring GetValueOrDefault(const std::wstring& key, const std::wstring& defaultValue) const;
+        int GetValueOrDefault(const std::wstring& key, int defaultValue) const;
+
+    private:
+
+        struct key_compare
+        {
+            bool operator()(const std::wstring& lhs, const std::wstring& rhs) const
+            {
+                return CompareStringOrdinal(
+                    lhs.data(), lhs.size(), rhs.data(), rhs.size(), true) == CSTR_LESS_THAN;
+            }
+        };
+
+        std::map<std::wstring, std::wstring, key_compare> data;
+    };
+}
+
+==========================================================================================
+InsZonePortal.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct InsZonePortal
+    {
+        int32_t id;
+        int32_t country;
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(InsZonePortal) == 0x8);
+}
+
+==========================================================================================
+ItemEnchant.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    inline constexpr int ItemEnchant_MAX = 20;
+
+    #pragma pack(push, 1)
+    struct LapisianEnchantStep16
+    {
+        uint16_t weapon;
+        uint16_t defense;
+    };
+    #pragma pack(pop)
+
+    #pragma pack(push, 1)
+    struct LapisianEnchantStep32
+    {
+        uint32_t weapon;
+        uint32_t defense;
+    };
+    #pragma pack(pop)
+
+    #pragma pack(push, 1)
+    struct LapisianEnchantSuccessRate
+    {
+        Array<LapisianEnchantStep32, 21> step;
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(LapisianEnchantSuccessRate) == 0xA8);
+
+    #pragma pack(push, 1)
+    struct LapisianEnchantAddValue
+    {
+        Array<LapisianEnchantStep16, 21> step;
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(LapisianEnchantAddValue) == 0x54);
+
+    static auto g_LapisianEnchantSuccessRate = (LapisianEnchantSuccessRate*)0x581C88;
+    static auto g_LapisianEnchantAddValue = (LapisianEnchantAddValue*)0x581D30;
+}
+
+==========================================================================================
+ItemFinder.h
+==========================================================================================
+#pragma once
+#include "CUser.h"
+
+namespace shaiya
+{
+    /// <summary>
+    /// Finds the first instance of an item in the inventory that satisfies the unary predicate. 
+    /// The bag and slot are returned in output parameters.
+    /// </summary>
+    template<class UnaryPred>
+    inline bool ItemFinder(CUser* user, int& outBag, int& outSlot, UnaryPred pred)
+    {
+        for (outBag = 1; outBag <= user->bagsUnlocked; ++outBag)
+        {
+            for (outSlot = 0; outSlot < 24; ++outSlot)
+            {
+                auto& item = user->inventory[outBag][outSlot];
+                if (!item)
+                    continue;
+
+                if (pred(item))
+                    return true;
+            }
+        }
+
+        return false;
+    }
+
+    /// <summary>
+    /// Finds the first instance of an item in the warehouse that satisfies the unary predicate. 
+    /// The slot is returned in an output parameter.
+    /// </summary>
+    template<class UnaryPred>
+    inline bool StoredItemFinder(CUser* user, int& outSlot, UnaryPred pred)
+    {
+        for (outSlot = 0; outSlot < 240; ++outSlot)
+        {
+            auto& item = user->warehouse[outSlot];
+            if (!item)
+                continue;
+
+            if (pred(item))
+                return true;
+        }
+
+        return false;
+    }
+}
+
+==========================================================================================
+ItemHelper.h
+==========================================================================================
+#pragma once
+
+namespace shaiya
+{
+    struct CItem;
+    struct CUser;
+
+    struct ItemHelper
+    {
+        static void SetCraftStrength(CItem* item, int value);
+        static void SetCraftDexterity(CItem* item, int value);
+        static void SetCraftReaction(CItem* item, int value);
+        static void SetCraftIntelligence(CItem* item, int value);
+        static void SetCraftWisdom(CItem* item, int value);
+        static void SetCraftLuck(CItem* item, int value);
+        static void SetCraftHealth(CItem* item, int value);
+        static void SetCraftMana(CItem* item, int value);
+        static void SetCraftStamina(CItem* item, int value);
+        static void SetCraftAttackPower(CItem* item, int step);
+        static void SetCraftAbsorption(CItem* item, int step);
+
+        static void CopyCraftExpansion(CItem* item, CItem* dest);
+        static void InitCraftExpansion(CItem* item);
+
+        static void SendDBAgentCraftName(CUser* user, CItem* item, int bag, int slot);
+        static void SendDBAgentGems(CUser* user, CItem* item, int bag, int slot);
+        static void SendDBAgentCloakInfo(CUser* user, CItem* item, int bag, int slot);
+    };
+}
+
+==========================================================================================
+ItemInfo.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include <shaiya/include/common/Attribute.h>
+#include <shaiya/include/common/Country.h>
+#include <shaiya/include/common/Grow.h>
+#include <shaiya/include/common/ItemEffect.h>
+
+namespace shaiya
+{
+    inline constexpr int ItemCraft_MAX = 99;   // ReqWis
+    inline constexpr int ItemGrade_MAX = 3072;
+
+    inline constexpr int ItemId_MIN = 1 * 1000 + 1;
+    inline constexpr int ItemId_MAX = UINT8_MAX * 1000 + UINT8_MAX;
+
+    // notes: item types
+    enum struct RealType : int32_t
+    {
+        // 1,45
+        OneHandedSword = 1,
+        // 2,46
+        TwoHandedSword,
+        // 3,47
+        OneHandedAxe,
+        // 4,48
+        TwoHandedAxe,
+        // 5,49,50
+        DualWeapon,
+        // 6,51,52
+        Spear,
+        // 7,53,54
+        OneHandedBlunt,
+        // 8,55,56
+        TwoHandedBlunt,
+        // 9,57
+        ReverseDagger,
+        // 10,58
+        Dagger,
+        // 11,59
+        Javelin,
+        // 12,60,61
+        Staff,
+        // 13,62,63
+        Bow,
+        // 14,64
+        Crossbow,
+        // 15,65
+        Knuckles,
+        // 16,31,66,72,81,87
+        Helmet,
+        // 17,32,67,73,82,88
+        UpperArmor,
+        // 18,33,68,74,83,89
+        LowerArmor,
+        // 19,34,69,75,84,90
+        Shield,
+        // 20,35,70,76,85,91
+        Gloves,
+        // 21,36,71,77,86,92
+        Boots,
+        // 22,37
+        Ring,
+        // 23,96
+        Necklace,
+        // 24,39
+        Cloak,
+        // 40,97
+        Bracelet,
+        // 25,44,100,38,41,101,102,103
+        Consumable,
+        // 27,28,29,99
+        Quest,
+        // 30,95
+        Upgrade
+    };
+
+    // notes: item types
+    enum struct MarketType : uint8_t
+    {
+        All,
+        // 2,4,46,48
+        TwoHandedWeapon,
+        // 1,3,45,47
+        OneHandedWeapon,
+        // 5,49,50
+        DualWeapon,
+        // 6,51,52
+        Spear,
+        // 7,8,53,54,55,56
+        HeavyWeapon,
+        // 9,15,57,65
+        Knuckles,
+        // 10,58
+        Dagger,
+        // 12,60,61
+        Staff,
+        // 13,62,63
+        Bow,
+        // 11,14,59,64
+        Projectile,
+        // 16,31,66,72,81,87
+        Helmet,
+        // 17,32,67,73,82,88
+        UpperArmor,
+        // 18,33,68,74,83,89
+        LowerArmor,
+        // 20,35,70,76,85,91
+        Gloves,
+        // 21,36,71,77,86,92
+        Boots,
+        // 24,39
+        Cloak,
+        // 19,34,69,75,84,90
+        Shield,
+        // 23,96
+        Necklace,
+        // 22,37
+        Ring,
+        // 40,97
+        Bracelet,
+        // 30
+        Lapis,
+        // 95
+        Lapisian,
+        // 25,44,38,41
+        Consumable,
+        // 42
+        Mount,
+        // 100,101,102,103
+        Other,
+        // ?
+        Max
+    };
+
+    enum struct ReqOg : uint8_t
+    {
+        Tradable,
+        AccountBound,
+        CharacterBound
+    };
+
+    #pragma pack(push, 1)
+    struct ItemInfo
+    {
+        uint32_t itemId;            //0x00
+        String<32> itemName;        //0x04
+        uint8_t type;               //0x24
+        uint8_t typeId;             //0x25
+        Faction country;            //0x26
+        bool fighter;               //0x27
+        bool defender;              //0x28
+        bool ranger;                //0x29
+        bool archer;                //0x2A
+        bool mage;                  //0x2B
+        bool priest;                //0x2C
+        PAD(1);
+        uint16_t level;             //0x2E
+        Grow grow;                  //0x30
+        ReqOg reqOg;                //0x31
+        uint8_t reqIg;              //0x32
+        PAD(1);
+        uint16_t reqVg;             //0x34
+        uint16_t reqStr;            //0x36
+        uint16_t reqDex;            //0x38
+        uint16_t reqRec;            //0x3A
+        uint16_t reqInt;            //0x3C
+        uint16_t reqWis;            //0x3E
+        uint16_t reqLuc;            //0x40
+        uint16_t range;             //0x42
+        uint8_t attackTime;         //0x44
+        Attribute attribute;        //0x45
+        ItemEffect effect;          //0x46
+        uint8_t slots;              //0x47
+        uint8_t speed;              //0x48
+        uint8_t exp;                //0x49
+        uint8_t craftExpansions;    //0x4A
+        uint8_t count;              //0x4B
+        uint16_t maxQuality;        //0x4C
+        uint16_t midQuality;        //0x4E
+        uint16_t lowQuality;        //0x50
+        uint16_t maxAtkPower;       //0x52
+        uint16_t maxAtkPowerMidQ;   //0x54
+        uint16_t maxAtkPowerLowQ;   //0x56
+        uint16_t minAtkPower;       //0x58
+        uint16_t minAtkPowerMidQ;   //0x5A
+        uint16_t minAtkPowerLowQ;   //0x5C
+        uint16_t defense;           //0x5E
+        uint16_t defenseMidQ;       //0x60
+        uint16_t defenseLowQ;       //0x62
+        uint16_t resistance;        //0x64
+        uint16_t resistanceMidQ;    //0x66
+        uint16_t resistanceLowQ;    //0x68
+        uint16_t health;            //0x6A
+        uint16_t stamina;           //0x6C
+        uint16_t mana;              //0x6E
+        uint16_t strength;          //0x70
+        uint16_t dexterity;         //0x72
+        uint16_t reaction;          //0x74
+        uint16_t intelligence;      //0x76
+        uint16_t wisdom;            //0x78
+        uint16_t luck;              //0x7A
+        uint16_t grade;             //0x7C
+        uint16_t drop;              //0x7E
+        uint32_t buy;               //0x80
+        uint32_t sell;              //0x84
+        PAD(4);
+        int32_t dropCount;          //0x8C
+        uint32_t dropDelay;         //0x90
+        uint32_t dropRandom;        //0x94
+        tick32_t nextDropTime;      //0x98
+        bool questStart;            //0x9C
+        PAD(3);
+        RealType realType;          //0xA0
+        MarketType marketType;      //0xA4
+        PAD(3);
+        // 0xA8
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(ItemInfo) == 0xA8);
+}
+
+==========================================================================================
+ItemPredicate.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common/ItemEffect.h>
+#include "CItem.h"
+#include "ItemInfo.h"
+
+namespace shaiya
+{
+    struct ItemMinCountF
+    {
+        ItemMinCountF(int type, int typeId, int count)
+            : m_type(type), m_typeId(typeId), m_count(count)
+        {
+        }
+
+        bool operator()(const CItem* item) const
+        {
+            if (!item)
+                return false;
+
+            return item->type == m_type 
+                && item->typeId == m_typeId 
+                && item->count >= m_count;
+        }
+
+    private:
+
+        int m_type;
+        int m_typeId;
+        int m_count;
+    };
+
+    struct ItemEqualToF
+    {
+        ItemEqualToF(int type, int typeId)
+            : m_type(type), m_typeId(typeId)
+        {
+        }
+
+        bool operator()(const CItem* item) const
+        {
+            if (!item)
+                return false;
+
+            return item->type == m_type && item->typeId == m_typeId;
+        }
+
+    private:
+
+        int m_type;
+        int m_typeId;
+    };
+
+    struct ItemEffectEqualToF
+    {
+        explicit ItemEffectEqualToF(ItemEffect effect)
+            : m_effect(effect)
+        {
+        }
+
+        bool operator()(const CItem* item) const
+        {
+            if (!item)
+                return false;
+
+            return item->info->effect == m_effect;
+        }
+
+    private:
+
+        ItemEffect m_effect;
+    };
+
+    struct ItemSetEqualToF
+    {
+        explicit ItemSetEqualToF(int id)
+            : m_id(id)
+        {
+        }
+
+        bool operator()(const CItem* item) const
+        {
+            if (!item)
+                return false;
+
+            return item->info->drop == m_id;
+        }
+
+    private:
+
+        int m_id;
+    };
+}
+
+==========================================================================================
+KillCountInfo.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    // stKCInfo
+    struct KillCountInfo
+    {
+        int32_t index;       //0x00
+        int32_t count;       //0x04
+        int32_t countNext;   //0x08
+        tick32_t resetTime;  //0x0C
+        tick32_t sendTime;   //0x10
+        PAD(112);
+        // 0x84
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(KillCountInfo) == 0x84);
+}
+
+==========================================================================================
+MapBind.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "SBoxAxis.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    // spawn area
+    struct MapBind
+    {
+        int32_t count;    //0x00
+        int32_t country;  //0x04
+        int32_t attr;     //0x08
+        SBoxAxis area;    //0x0C
+        // 0x24
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(MapBind) == 0x24);
+}
+
+==========================================================================================
+MapBoss.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "MapBossMob.h"
+
+namespace shaiya
+{
+    struct MapPortal;
+
+    #pragma pack(push, 1)
+    struct MapBoss
+    {
+        uint32_t id;           //0x00
+        int32_t changeCount;   //0x04
+        uint32_t respawnTime;  //0x08
+        int32_t portalMapId;   //0x0C
+        int32_t portalId;      //0x10
+        MapPortal* mapPortal;  //0x14
+        int32_t mobCount;      //0x18
+        MapBossMob bossMob;    //0x1C
+        // 0x148
+        Array<MapBossMob, 32> mobs;
+        int32_t currentIndex;  //0x26C8
+        // 0x26CC
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(MapBoss) == 0x26CC);
+}
+
+==========================================================================================
+MapBossMob.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "MobRespawn.h"
+#include "SVector.h"
+
+namespace shaiya
+{
+    struct CMob;
+    struct MobInfo;
+
+    #pragma pack(push, 1)
+    struct MapBossMob
+    {
+        SVector center;             //0x00
+        float radius;               //0x0C
+        int32_t radius2x;           //0x10
+        int32_t mobCount;           //0x14
+        Array<int32_t, 16> mobIds;  //0x18
+        // 0x58
+        Array<MobInfo*, 16> mobInfo;
+        Array<CMob*, 16> mobs;      //0x98
+        MobRespawn respawn;         //0xBC
+        bool32_t randomBossMob;     //0xFC
+        // 0x100
+        uint32_t randomMinRespawnTime;
+        // 0x104
+        uint32_t randomMaxRespawnTime;
+        // 0x108
+        Array<SVector, 3> randomCenter;
+        // 0x12C
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(MapBossMob) == 0x12C);
+}
+
+==========================================================================================
+MapCurse.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include <shaiya/include/common/Country.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct MapCurse
+    {
+        uint16_t skillId;
+        Country country;
+        uint8_t addPvPKillCount;
+        uint8_t addPvPKillExpPercentage;
+        PAD(3);
+        // 0x8
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(MapCurse) == 0x8);
+}
+
+==========================================================================================
+MapDoor.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "SVector.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct MapDoor
+    {
+        SVector pos;         //0x00
+        bool32_t autoClose;  //0x0C
+        int32_t closeTime;   //0x10
+        // 0x14
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(MapDoor) == 0x14);
+}
+
+==========================================================================================
+MapMob.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "SBoxAxis.h"
+
+namespace shaiya
+{
+    struct MobRespawn;
+
+    #pragma pack(push, 1)
+    struct MapMob
+    {
+        SBoxAxis area;        //0x00
+        int32_t deltaX;       //0x18
+        int32_t deltaZ;       //0x1C
+        int32_t count;        //0x20
+        MobRespawn* respawn;  //0x24
+        // 0x28
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(MapMob) == 0x28);
+}
+
+==========================================================================================
+MapNpc.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    struct SVector;
+
+    #pragma pack(push, 1)
+    struct MapNpc
+    {
+        int32_t type;           //0x00
+        int32_t typeId;         //0x04
+        int32_t positionCount;  //0x08
+        SVector* positions;     //0x0C
+        float* angles;          //0x10
+        // 0x14
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(MapNpc) == 0x14);
+}
+
+==========================================================================================
+MapOpenTime.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct MapOpenTime
+    {
+        // 0:6
+        uint16_t dayOfWeek;
+        // 0:23
+        uint16_t startHour;
+        // hours
+        uint16_t duration;
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(MapOpenTime) == 0x6);
+}
+
+==========================================================================================
+MapOther.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "SBoxAxis.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    // named area
+    struct MapOther
+    {
+        SBoxAxis area;  //0x00
+        int32_t type;   //0x18
+        int32_t attr1;  //0x1C
+        int32_t attr2;  //0x20
+        int32_t attr3;  //0x24
+        // 0x28
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(MapOther) == 0x28);
+}
+
+==========================================================================================
+MapPortal.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "SVector.h"
+
+namespace shaiya
+{
+    enum struct MapPortalCountry : int32_t
+    {
+        Neutral,
+        Light,
+        Fury,
+        Invasion
+    };
+
+    enum struct BaseCountry : int32_t
+    {
+        Neutral,
+        Light,
+        Fury,
+        // Invasion
+        StableErdeLight = 1010,
+        DeepDesertLight = 1011,
+        StableErdeFury = 1020,
+        DeepDesertFury = 1021,
+        PalaionRegnumLight = 1060,
+        ValdemarRegnumFury = 1061,
+        OpalusLight = 1065,
+        OpalusFury = 1066
+    };
+
+    #pragma pack(push, 1)
+    struct MapPortal
+    {
+        int32_t id;        //0x00
+        SVector pos;       //0x04
+        // 0x10
+        BaseCountry baseCountry;
+        // 0x14
+        MapPortalCountry country;
+        int32_t minLevel;  //0x18
+        int32_t maxLevel;  //0x1C
+        int32_t mapId;     //0x20
+        float destX;       //0x24
+        float destY;       //0x28
+        float destZ;       //0x2C
+        // 0x30
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(MapPortal) == 0x30);
+}
+
+==========================================================================================
+MapPos.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct MapPos
+    {
+        int32_t mapId;
+        float x;
+        float y;
+        float z;
+        // 0x10
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(MapPos) == 0x10);
+}
+
+==========================================================================================
+MapSadari.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "SVector.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    // ladder
+    struct MapSadari
+    {
+        SVector pos;
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(MapSadari) == 0xc);
+}
+
+==========================================================================================
+MapWeather.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct MapWeather
+    {
+        int32_t state;      //0x00
+        int32_t power;      //0x04
+        int32_t rate;       //0x08
+        int32_t delay;      //0x0C
+        int32_t noneDelay;  //0x10
+        bool currentState;  //0x14
+        PAD(3);
+        // 0x18
+        tick32_t nextUpdateTime;
+        // 0x1C
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(MapWeather) == 0x1C);
+}
+
+==========================================================================================
+MobAttackInfo.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include <shaiya/include/common/Attribute.h>
+
+namespace shaiya
+{
+    struct SkillInfo;
+
+    #pragma pack(push, 1)
+    struct MobAttackInfo
+    {
+        uint16_t type;          //0x00
+        uint8_t okay;           //0x02
+        PAD(1);
+        uint32_t time;          //0x04
+        uint8_t range;          //0x08
+        PAD(1);
+        uint16_t damage;        //0x0A
+        uint16_t damageAdd;     //0x0C
+        Attribute attribute;    //0x0E
+        uint8_t special;        //0x0F
+        SkillInfo* skillInfo;   //0x10
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(MobAttackInfo) == 0x14);
+}
+
+==========================================================================================
+MobInfo.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include <shaiya/include/common/Attribute.h>
+#include "MobAttackInfo.h"
+#include "MobItemDropInfo.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct MobInfo
+    {
+        uint16_t mobId;           //0x00
+        String<32> mobName;       //0x02
+        uint16_t level;           //0x22
+        uint16_t exp;             //0x24
+        uint8_t ai;               //0x26
+        PAD(1);
+        uint16_t money;           //0x28
+        uint16_t moneyAdd;        //0x2A
+        uint8_t questItemType;    //0x2C
+        uint8_t questItemTypeId;  //0x2D
+        PAD(2);
+        uint32_t health;          //0x30
+        uint16_t stamina;         //0x34
+        uint16_t mana;            //0x36
+        uint16_t dexterity;       //0x38
+        uint16_t wisdom;          //0x3A
+        uint16_t luck;            //0x3C
+        // Day
+        uint8_t height;           //0x3E
+        uint8_t size;             //0x3F
+        Attribute attribute;      //0x40
+        PAD(1);
+        uint16_t defense;         //0x42
+        uint16_t resistance;      //0x44
+        // 0x46
+        Array<bool, 15> resistStates;
+        // 0x55
+        Array<uint8_t, 6> resistSkills;
+        PAD(1);
+        uint32_t normalTime;      //0x5C
+        uint8_t normalStep;       //0x60
+        PAD(3);
+        uint32_t chaseTime;       //0x64
+        uint8_t chaseStep;        //0x68
+        uint8_t chaseRange;       //0x69
+        PAD(2);
+        // 0x4A1A53
+        uint32_t respawnTime;     //0x6C
+        // AttackTime3
+        uint32_t defenseAdd;      //0x70
+        // Attack3
+        uint32_t recoverValue;    //0x74
+        int32_t country;          //0x78
+        bool isObelisk;           //0x7C
+        PAD(3);
+        // 0x80
+        Array<MobAttackInfo, 3> attacks;
+        // 0xBC
+        Array<MobItemDropInfo, 10> dropInfo;
+        // 0x10C
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(MobInfo) == 0x10C);
+}
+
+==========================================================================================
+MobItemDropInfo.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct MobItemDropInfo
+    {
+        uint16_t grade;
+        PAD(2);
+        uint32_t rate;
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(MobItemDropInfo) == 0x8);
+}
+
+==========================================================================================
+MobRespawn.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    struct MapBossMob;
+    struct MapObeliskMob;
+    struct MobInfo;
+
+    #pragma pack(push, 1)
+    struct MobRespawn
+    {
+        int32_t mobId;         //0x00
+        int32_t count;         //0x04
+        int32_t currentCount;  //0x08
+        uint32_t respawnTime;  //0x0C
+        MobInfo* mobInfo;      //0x10
+        bool isObelisk;        //0x14
+        PAD(3);
+        // 0x18
+        MapObeliskMob* obeliskMob;
+        bool isBossMob;        //0x1C
+        PAD(3);
+        MapBossMob* bossMob;   //0x20
+        // 0x24
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(MobRespawn) == 0x24);
+}
+
+==========================================================================================
+MoveType.h
+==========================================================================================
+#pragma once
+#include <cstdint>
+
+namespace shaiya
+{
+    enum struct MoveType : int32_t
+    {
+        Default,
+        GateKeeper = 1,
+        Portal = 1,
+        SavePoint,
+        RecallRune,
+        PartyCall,
+        PartyMove,
+        // itemId 100169 (EP5)
+        MoveWar,
+        MoveMapId200 = 10,
+        MoveChar = 0xF904,
+        MoveCharZone = 0xF905,
+        MoveParty = 0xF90C,
+        MoveTo = 0xFA09,
+        MoveZone = 0xFA0A,
+        MoveMap = 0xFA11,
+        MoveInsZone = 0xFA12
+    };
+}
+
+==========================================================================================
+MyShop.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    struct CUser;
+
+    enum struct MyShopStatus : int32_t
+    {
+        None,
+        Closed,
+        Open
+    };
+
+    #pragma pack(push, 1)
+    struct MyShop
+    {
+        CUser* user;                  //0x1634  0x00
+        MyShopStatus status;          //0x1638  0x04
+        Array<int32_t, 20> srcBag;    //0x163C  0x08
+        Array<int32_t, 20> srcSlot;   //0x168C  0x58
+        Array<int32_t, 20> money;     //0x16DC  0xA8
+        int32_t messageLength;        //0x172C  0xF8
+        String<121> message;          //0x1730  0xFC
+        PAD(3);
+        int32_t usingCount;           //0x17AC  0x178
+        Array<uint32_t, 16> userIds;  //0x17B0  0x17C
+        uint32_t usingMyShopUserId;   //0x17F0  0x1BC
+        // 0x1C0
+
+        static void Ended(MyShop* myShop);
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(MyShop) == 0x1C0);
+}
+
+==========================================================================================
+Network.h
+==========================================================================================
+#pragma once
+
+namespace shaiya
+{
+    struct Network
+    {
+        static void SendDBAgent(void* packet, int length);
+        static void SendGameLog(void* packet, int length);
+        static void SendSession(void* packet, int length);
+        static void SendUserLog(void* packet, int length);
+    };
+}
+
+==========================================================================================
+Npc.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "QuestLink.h"
+
+namespace shaiya
+{
+    enum struct NpcType : uint8_t
+    {
+        Merchant = 1,
+        GateKeeper,
+        Blacksmith,
+        VetManager,
+        GamblingHouse,
+        Warehouse,
+        Normal,
+        Guard,
+        Animal,
+        Apprentice,
+        GuildMaster,
+        Dead,
+        SkillReset
+    };
+
+    #pragma pack(push, 1)
+    struct Npc
+    {
+        NpcType type;          //0x00
+        PAD(1);
+        uint16_t typeId;       //0x02
+        int32_t model;         //0x04
+        int32_t moveDistance;  //0x08
+        int32_t moveSpeed;     //0x0C
+        int32_t country;       //0x10
+        String<256> name;      //0x14
+        QuestLink questLink;   //0x114
+        // 0x124
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(Npc) == 0x124);
+}
+
+==========================================================================================
+NpcGateKeeper.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "GateLink.h"
+#include "Npc.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct NpcGateKeeper : Npc
+    {
+        Array<GateLink, 3> gates;  //0x124
+        // 0x460
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(NpcGateKeeper) == 0x460);
+}
+
+==========================================================================================
+NpcShop.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "Npc.h"
+#include "ShopItem.h"
+
+namespace shaiya
+{
+    // Source: matigramirez (GitHub)
+    enum struct NpcShopType : uint8_t
+    {
+        GenericMerchant,
+        WeaponMerchant,
+        ProtectionMerchant,
+        AccessoryMerchant,
+        LiquidMedicineMerchant,
+        ProfessionalTrader,
+        RidingMerchant,
+        MantleMerchant,
+        BadgeMerchant,
+        BankTeller,
+        GoldBarMerchant,
+        ProfessionalBlacksmith1 = 15,
+        ProfessionalBlacksmith2,
+        Alchemist = 20,
+        EtinManager = 100,
+        EtinMerchant,
+        AuctionBoard = 117
+    };
+
+    #pragma pack(push, 1)
+    struct NpcShop : Npc
+    {
+        NpcShopType type;   //0x124
+        PAD(3);
+        int32_t itemCount;  //0x128
+        ShopItem* items;    //0x12C
+        // 0x130
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(NpcShop) == 0x130);
+}
+
+==========================================================================================
+PartyUser.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    struct CUser;
+
+    #pragma pack(push, 1)
+    struct PartyUser
+    {
+        int32_t index;
+        CUser* user;
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(PartyUser) == 0x8);
+}
+
+==========================================================================================
+PointLog.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+   #pragma pack(push, 1)
+    struct PointLog
+    {
+        String<21> productCode;   //0x00
+        PAD(3);
+        time32_t purchaseDate;    //0x18
+        uint32_t purchasePoints;  //0x1C
+        // 0x20
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(PointLog) == 0x20);
+}
+
+==========================================================================================
+ProductInfo.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct ProductInfo
+    {
+        String<21> productCode;         //0x00
+        PAD(3);
+        Array<uint32_t, 24> itemIds;    //0x18
+        Array<uint8_t, 24> itemCounts;  //0x78
+        uint32_t purchasePoints;        //0x90
+        String<51> productName;         //0x94
+        PAD(1);
+        // 0xC8
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(ProductInfo) == 0xC8);
+}
+
+==========================================================================================
+QuestInfo.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include <shaiya/include/common/Country.h>
+#include <shaiya/include/common/Grow.h>
+#include "QuestResult.h"
+
+namespace shaiya
+{
+    using QuestResults_EP5 = Array<QuestResult_EP5, 3>;
+    using QuestResults_EP6 = Array<QuestResult_EP6, 6>;
+
+    #pragma pack(push, 1)
+    struct QuestInfo_EP5
+    {
+        uint16_t questId;            //0x00
+        String<256> questName;       //0x02
+        uint16_t minLevel;           //0x102
+        uint16_t maxLevel;           //0x104
+        Faction country;             //0x106
+        Grow grow;                   //0x107
+        bool male;                   //0x108
+        bool female;                 //0x109
+        bool fighter;                //0x10A
+        bool defender;               //0x10B
+        bool ranger;                 //0x10C
+        bool archer;                 //0x10D
+        bool mage;                   //0x10E
+        bool priest;                 //0x10F
+        uint16_t hg;                 //0x110
+        int16_t vg;                  //0x112
+        uint8_t cg;                  //0x114
+        uint8_t og;                  //0x115
+        uint8_t ig;                  //0x116
+        PAD(1);
+        uint16_t prevQuestId;        //0x118
+        bool party;                  //0x11A
+        bool partyFighter;           //0x11B
+        bool partyDefender;          //0x11C
+        bool partyRanger;            //0x11D
+        bool partyArcher;            //0x11E
+        bool partyMage;              //0x11F
+        bool partyPriest;            //0x120
+        PAD(3);
+        tick32_t minimumTime;        //0x124
+        tick32_t time;               //0x128
+        tick32_t startTime;          //0x12C
+        tick32_t keepTime;           //0x130
+        tick32_t recvTime;           //0x134
+        uint8_t startType;           //0x138
+        uint8_t startNpcType;        //0x139
+        uint16_t startNpcTypeId;     //0x13A
+        uint8_t startItemType;       //0x13C
+        uint8_t startItemTypeId;     //0x13D
+        uint8_t getItemType1;        //0x13E
+        uint8_t getItemTypeId1;      //0x13F
+        uint8_t getItemCount1;       //0x140
+        uint8_t getItemType2;        //0x141
+        uint8_t getItemTypeId2;      //0x142
+        uint8_t getItemCount2;       //0x143
+        uint8_t getItemType3;        //0x144
+        uint8_t getItemTypeId3;      //0x145
+        uint8_t getItemCount3;       //0x146
+        uint8_t endType;             //0x147
+        uint8_t endNpcType;          //0x148
+        PAD(1);
+        uint16_t endNpcTypeId;       //0x14A
+        uint8_t endItemType1;        //0x14C
+        uint8_t endItemTypeId1;      //0x14D
+        uint8_t endItemCount1;       //0x14E
+        uint8_t endItemType2;        //0x14F
+        uint8_t endItemTypeId2;      //0x150
+        uint8_t endItemCount2;       //0x151
+        uint8_t endItemType3;        //0x152
+        uint8_t endItemTypeId3;      //0x153
+        uint8_t endItemCount3;       //0x154
+        uint8_t pvpKillCount;        //0x155
+        uint16_t needMobId1;         //0x156
+        uint16_t needMobId2;         //0x158
+        uint8_t needMobCount1;       //0x15A
+        uint8_t needMobCount2;       //0x15B
+        uint8_t resultType;          //0x15C
+        uint8_t resultUserSelect;    //0x15D
+        PAD(2);
+        QuestResults_EP5 results;    //0x160
+        tick32_t nextQuestStartTime; //0x1C0
+        tick32_t questEndTime;       //0x1C4
+        tick32_t questRemainTime;    //0x1C8
+        bool enableQuest;            //0x1CC
+        PAD(3);
+        // 0x1D0
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(QuestInfo_EP5) == 0x1D0);
+
+    #pragma pack(push, 1)
+    struct QuestInfo
+    {
+        uint16_t questId;            //0x00
+        String<256> questName;       //0x02
+        uint16_t minLevel;           //0x102
+        uint16_t maxLevel;           //0x104
+        Faction country;             //0x106
+        Grow grow;                   //0x107
+        bool male;                   //0x108
+        bool female;                 //0x109
+        bool fighter;                //0x10A
+        bool defender;               //0x10B
+        bool ranger;                 //0x10C
+        bool archer;                 //0x10D
+        bool mage;                   //0x10E
+        bool priest;                 //0x10F
+        uint16_t hg;                 //0x110
+        int16_t vg;                  //0x112
+        uint8_t cg;                  //0x114
+        uint8_t og;                  //0x115
+        uint8_t ig;                  //0x116
+        PAD(1);
+        uint16_t prevQuestId;        //0x118
+        bool party;                  //0x11A
+        bool partyFighter;           //0x11B
+        bool partyDefender;          //0x11C
+        bool partyRanger;            //0x11D
+        bool partyArcher;            //0x11E
+        bool partyMage;              //0x11F
+        bool partyPriest;            //0x120
+        PAD(3);
+        tick32_t minimumTime;        //0x124
+        tick32_t time;               //0x128
+        tick32_t startTime;          //0x12C
+        tick32_t keepTime;           //0x130
+        tick32_t recvTime;           //0x134
+        uint8_t startType;           //0x138
+        uint8_t startNpcType;        //0x139
+        uint16_t startNpcTypeId;     //0x13A
+        uint8_t startItemType;       //0x13C
+        uint8_t startItemTypeId;     //0x13D
+        uint8_t getItemType1;        //0x13E
+        uint8_t getItemTypeId1;      //0x13F
+        uint8_t getItemCount1;       //0x140
+        uint8_t getItemType2;        //0x141
+        uint8_t getItemTypeId2;      //0x142
+        uint8_t getItemCount2;       //0x143
+        uint8_t getItemType3;        //0x144
+        uint8_t getItemTypeId3;      //0x145
+        uint8_t getItemCount3;       //0x146
+        uint8_t endType;             //0x147
+        uint8_t endNpcType;          //0x148
+        PAD(1);
+        uint16_t endNpcTypeId;       //0x14A
+        uint8_t endItemType1;        //0x14C
+        uint8_t endItemTypeId1;      //0x14D
+        uint8_t endItemCount1;       //0x14E
+        uint8_t endItemType2;        //0x14F
+        uint8_t endItemTypeId2;      //0x150
+        uint8_t endItemCount2;       //0x151
+        uint8_t endItemType3;        //0x152
+        uint8_t endItemTypeId3;      //0x153
+        uint8_t endItemCount3;       //0x154
+        uint8_t pvpKillCount;        //0x155
+        uint16_t needMobId1;         //0x156
+        uint16_t needMobId2;         //0x158
+        uint8_t needMobCount1;       //0x15A
+        uint8_t needMobCount2;       //0x15B
+        uint8_t resultType;          //0x15C
+        uint8_t resultUserSelect;    //0x15D
+        PAD(2);
+        QuestResults_EP6 results;    //0x160
+        // 0x250
+        PAD(16);
+        // 0x260
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(QuestInfo) == 0x260);
+}
+
+==========================================================================================
+QuestItem.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct QuestItem
+    {
+        uint8_t type;
+        uint8_t typeId;
+        uint8_t count;
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(QuestItem) == 0x3);
+}
+
+==========================================================================================
+QuestLink.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct QuestLink
+    {
+        int32_t startCount;
+        uint16_t* startIds;
+        int32_t endCount;
+        uint16_t* endIds;
+        // 0x10
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(QuestLink) == 0x10);
+}
+
+==========================================================================================
+QuestResult.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "QuestItem.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct QuestResult_EP5
+    {
+        uint16_t needMobId;     //0x00
+        uint8_t needMobCount;   //0x02
+        uint8_t needItemId;     //0x03
+        uint8_t needItemCount;  //0x04
+        PAD(3);
+        uint32_t needTime;      //0x08
+        uint16_t needHg;        //0x0C
+        int16_t needVg;         //0x0E
+        uint8_t needOg;         //0x10
+        PAD(3);
+        uint32_t exp;           //0x14
+        uint32_t money;         //0x18
+        uint8_t itemType;       //0x1C
+        uint8_t itemTypeId;     //0x1D
+        uint16_t nextQuestId;   //0x1E
+        // 0x20
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(QuestResult_EP5) == 0x20);
+
+    #pragma pack(push, 1)
+    struct QuestResult_EP6
+    {
+        uint16_t needMobId;     //0x00
+        uint8_t needMobCount;   //0x02
+        uint8_t needItemId;     //0x03
+        uint8_t needItemCount;  //0x04
+        PAD(3);
+        uint32_t needTime;      //0x08
+        uint16_t needHg;        //0x0C
+        int16_t needVg;         //0x0E
+        uint8_t needOg;         //0x10
+        PAD(3);
+        uint32_t exp;           //0x14
+        uint32_t money;         //0x18
+        // 0x1C
+        Array<QuestItem, 3> itemList;
+        // 0x25
+        PAD(1);
+        uint16_t nextQuestId;   //0x26
+        // 0x28
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(QuestResult_EP6) == 0x28);
+}
+
+==========================================================================================
+Quick.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct Quick
+    {
+        uint8_t quickBar;
+        uint8_t quickSlot;
+        uint8_t bag;
+        PAD(1);
+        uint16_t number;
+        // 0x6
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(Quick) == 0x6);
+}
+
+==========================================================================================
+RevengeMark.h
+==========================================================================================
+#pragma once
+#include <cstdint>
+#include <map>
+
+namespace shaiya
+{
+    using CharId = uint32_t;
+
+    struct CUser;
+
+    struct RevengeMark
+    {
+        static void SendKillCount(CUser* user, unsigned killerId, unsigned killCount);
+        static void SendRevengeSuccess(CUser* user, unsigned targetId);
+    };
+
+    inline std::map<CharId, std::map<CharId, unsigned/*KillCount*/>> g_revengeMarks{};
+}
+
+==========================================================================================
+RewardItem.h
+==========================================================================================
+#pragma once
+#include <array>
+#include <cstdint>
+#include <shaiya/include/network/game/RewardItemUnit.h>
+
+namespace shaiya
+{
+    struct CUser;
+
+    struct RewardItemEvent
+    {
+        static void send(CUser* user);
+        static void sendEnded(CUser* user);
+        static void sendItemList(CUser* user);
+        static void sendItemListIndex(CUser* user);
+    };
+
+    inline uint32_t g_rewardItemCount{ 0 };
+    inline std::array<RewardItemUnit, 20> g_rewardItemList{};
+}
+
+==========================================================================================
+RewardItemProgress.h
+==========================================================================================
+#pragma once
+#include <atomic>
+#include <chrono>
+#include <cstdint>
+#include <map>
+
+namespace shaiya
+{
+    using BillingId = uint32_t;
+
+    struct RewardItemProgress
+    {
+        uint32_t index{ 0 };
+        std::chrono::system_clock::time_point timeout;
+        std::atomic<bool> completed;
+
+        RewardItemProgress() = default;
+        RewardItemProgress(const RewardItemProgress& other);
+        RewardItemProgress(RewardItemProgress&& other) noexcept;
+
+        RewardItemProgress& operator=(const RewardItemProgress& other);
+        RewardItemProgress& operator=(RewardItemProgress&& other) noexcept;
+    };
+
+    inline std::map<BillingId, RewardItemProgress> g_rewardItemProgress{};
+}
+
+
+==========================================================================================
+SAes.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "AesKey.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    // AES-128-CTR
+    struct SAes
+    {
+        AesKey key;                 //0x00
+        Array<uint8_t, 16> iv;      //0xF4
+        int32_t ivPos;              //0x104
+        Array<uint8_t, 16> encCtr;  //0x108
+        // 0x118
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(SAes) == 0x118);
+}
+
+==========================================================================================
+SBoxAxis.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "SVector.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct SBoxAxis
+    {
+        SVector min;  //0x00
+        SVector max;  //0x0C
+        // 0x18
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(SBoxAxis) == 0x18);
+}
+
+==========================================================================================
+SConnection.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "SConnectionParam.h"
+#include "SInternetAddress.h"
+#include "SNode.h"
+#include "SSyncQueueBuffer.h"
+#include "SSyncQueueBufferSend.h"
+
+namespace shaiya
+{
+    struct SAgent;
+
+    #pragma pack(push, 1)
+    struct SConnection_vtbl
+    {
+        void* vftable;
+        PAD(4);
+    };
+    #pragma pack(pop)
+
+    #pragma pack(push, 1)
+    struct SConnection : SConnection_vtbl, SConnectionParam
+    {
+        int socket;                      //0x68
+        SInternetAddress address;        //0x6C
+        SSyncQueueBuffer recvQueue;      //0x7C
+        SSyncQueueBufferSend sendQueue;  //0xA0
+        SAgent* agent;                   //0xC8
+        PAD(4);
+        // 0xD0
+
+        static void Send(SConnection* connection/*ecx*/, void* packet, int length);
+        static void Close(SConnection* connection/*ecx*/, int closeType, int closeError);
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(SConnection) == 0xD0);
+}
+
+==========================================================================================
+SConnectionCustomRecv.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "SConnection.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct SConnectionCustomRecv : SConnection
+    {
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(SConnectionCustomRecv) == 0xD0);
+}
+
+==========================================================================================
+SConnectionCustomRecvTBase.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "SConnectionCustomRecv.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct SConnectionCustomRecvTBase : SConnectionCustomRecv
+    {
+        int type;  //0xD0
+        PAD(4);
+        // 0xD8
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(SConnectionCustomRecvTBase) == 0xD8);
+}
+
+==========================================================================================
+SConnectionParam.h
+==========================================================================================
+#pragma once
+#define WIN32_LEAN_AND_MEAN
+#include <windows.h>
+#include <shaiya/include/common.h>
+#include "SNode.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct SConnectionParam : SNode2
+    {
+        int closeType;                //0x10
+        int closeError;               //0x14
+        uint64_t sendCount;           //0x18
+        uint64_t recvCount;           //0x20
+        uint64_t totalSendBytes;      //0x28
+        uint64_t totalRecvBytes;      //0x30
+        tick32_t connectTime;         //0x38
+        int32_t sendProcessingCount;  //0x3C
+        int32_t dispatchJobCount;     //0x40
+        tick32_t recvReplyTime;       //0x44
+        CRITICAL_SECTION cs;          //0x48
+        // 0x60
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(SConnectionParam) == 0x60);
+}
+
+==========================================================================================
+SConnectionTBase.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "SConnection.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct SConnectionTBase : SConnection
+    {
+        int type;  //0xD0
+        PAD(4);
+        // 0xD8
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(SConnectionTBase) == 0xD8);
+}
+
+==========================================================================================
+SConnectionTBaseReconnect.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "SConnectionTBase.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct SConnectionTBaseReconnect : SConnectionTBase
+    {
+        bool enableSend;  //0xD8
+        PAD(7);
+        // 0xE0
+
+        static void Send(SConnection* connection, void* packet, int length);
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(SConnectionTBaseReconnect) == 0xE0);
+}
+
+==========================================================================================
+SConnectionTServer.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "SConnectionCustomRecvTBase.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct SConnectionTServer : SConnectionCustomRecvTBase
+    {
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(SConnectionTServer) == 0xD8);
+}
+
+==========================================================================================
+SConnectionTServerReconnect.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "SConnectionTServer.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct SConnectionTServerReconnect : SConnectionTServer
+    {
+        bool enableSend;  //0xD8
+        PAD(7);
+        // 0xE0
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(SConnectionTServerReconnect) == 0xE0);
+}
+
+==========================================================================================
+SDatabase.h
+==========================================================================================
+#pragma once
+#define WIN32_LEAN_AND_MEAN
+#include <windows.h>
+#include <sql.h>
+#include <sqlext.h>
+#include <shaiya/include/common.h>
+#include "SNode.h"
+
+namespace shaiya
+{
+    struct SLog;
+
+    #pragma pack(push, 1)
+    struct SDatabase : SNode
+    {
+        bool transacting;             //0x08
+        PAD(3);
+        SQLINTEGER queryError;        //0x0C
+        SQLINTEGER* nativeError;      //0x10
+        Array<SQLCHAR, 16> sqlState;  //0x14
+        String<2048> errorMessage;    //0x24
+        SLog* log;                    //0x824
+        SQLHENV env;                  //0x828
+        SQLHDBC dbc;                  //0x82C
+        SQLHSTMT stmt;                //0x830
+        bool disconnectRequested;     //0x834
+        bool disconnectError;         //0x835
+        PAD(2);
+        // 0x838
+
+        static int Prepare(SDatabase* db/*ecx*/);
+        static void WriteErrorLog(SDatabase* db/*ecx*/);
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(SDatabase) == 0x838);
+}
+
+==========================================================================================
+SDatabasePool.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "SSyncList.h"
+
+namespace shaiya
+{
+    struct SDatabase;
+    struct SLog;
+
+    #pragma pack(push, 1)
+    struct SDatabasePool
+    {
+        SDatabase* db;               //0x00
+        SSyncList<SDatabase> pool;   //0x04
+        HANDLE semaphore;            //0x30
+        int32_t connectionCount;     //0x34
+        uint32_t connectionTimeout;  //0x38
+        uint32_t queryTimeout;       //0x3C
+        // e.g., 127.0.0.1
+        String<256> serverName;      //0x40
+        String<256> dbName;          //0x140
+        String<256> username;        //0x240
+        String<256> password;        //0x340
+        // 0: SQLDriverConnect
+        // 1: SQLConnect
+        bool connectionString;       //0x440
+        PAD(3);
+        CRITICAL_SECTION cs;         //0x444
+        SLog* log;                   //0x45C
+        // 0x460
+
+        static SDatabase* AllocDB();
+        static void FreeDB(SDatabase* db);
+        static bool Connect(
+            int connectionCount,
+            const char* serverName,
+            const char* dbName,
+            const char* username,
+            const char* password,
+            unsigned queryTimeout,
+            unsigned connectionTimeout
+        );
+        static void Disconnect();
+        static void Release();
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(SDatabasePool) == 0x460);
+}
+
+==========================================================================================
+SInternetAddress.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    // SOCKADDR_IN
+    struct SInternetAddress
+    {
+        // AF_INET
+        uint16_t family;
+        uint16_t port;
+        uint32_t ipv4;
+        char zero[8];
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(SInternetAddress) == 0x10);
+}
+
+==========================================================================================
+SLog.h
+==========================================================================================
+#pragma once
+#include <cstdio>
+#define WIN32_LEAN_AND_MEAN
+#include <windows.h>
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct SLog
+    {
+        void* vftable;        //0x00
+        FILE* stream;         //0x04
+        CRITICAL_SECTION cs;  //0x08
+        // 0x20
+
+        static bool PrintFileDirect(SLog* log, const char* format, ...);
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(SLog) == 0x20);
+}
+
+==========================================================================================
+SNode.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct SNode
+    {
+        SNode* prev;  //0x00
+        SNode* next;  //0x04
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(SNode) == 0x8);
+
+    #pragma pack(push, 1)
+    struct SNode2 : SNode
+    {
+        SNode2* prev2;  //0x08
+        SNode2* next2;  //0x0C
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(SNode2) == 0x10);
+}
+
+==========================================================================================
+SNodeSendAll.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include <shaiya/include/common/Country.h>
+#include "SNode.h"
+
+namespace shaiya
+{
+    struct SPacketBufferSend;
+
+    #pragma pack(push, 1)
+    struct SNodeSendAll : SNode
+    {
+        int32_t type;               //0x08
+        SPacketBufferSend* buffer;  //0x0C
+        Country country;            //0x10
+        PAD(3);
+        uint32_t sid;               //0x14
+        uint32_t did;               //0x18
+        int32_t priority;           //0x1C
+        // 0x20
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(SNodeSendAll) == 0x20);
+}
+
+==========================================================================================
+SPacketBufferSend.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct SPacketBufferSend
+    {
+        void* vftable;            //0x00
+        void* data;               //0x04
+        int32_t refCount;         //0x08
+        int32_t customRefCount;   //0x0C
+        SPacketBufferSend* next;  //0x10
+        // 0x14
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(SPacketBufferSend) == 0x14);
+}
+
+==========================================================================================
+SQueuePrioritySendNode.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    struct SPacketBufferSend;
+    struct SQueuePrioritySendNode;
+
+    #pragma pack(push, 1)
+    struct SQueuePrioritySendNode
+    {
+        int32_t priority;
+        SPacketBufferSend* data;
+        SQueuePrioritySendNode* next;
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(SQueuePrioritySendNode) == 0xC);
+}
+
+==========================================================================================
+SQueueSendNode.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    struct SPacketBufferSend;
+
+    #pragma pack(push, 1)
+    struct SQueueSendNode
+    {
+        SPacketBufferSend* data;
+        SQueueSendNode* next;
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(SQueueSendNode) == 0x8);
+}
+
+==========================================================================================
+SSyncHeap.h
+==========================================================================================
+#pragma once
+#define WIN32_LEAN_AND_MEAN
+#include <windows.h>
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    template<class T>
+    struct SSyncHeap
+    {
+        T* first;             //0x00
+        int32_t allocCount;   //0x04
+        int32_t nodeCount;    //0x08
+        CRITICAL_SECTION cs;  //0x0C
+        // 0x24
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(SSyncHeap<void>) == 0x24);
+}
+
+==========================================================================================
+SSyncList.h
+==========================================================================================
+#pragma once
+#define WIN32_LEAN_AND_MEAN
+#include <windows.h>
+#include <shaiya/include/common.h>
+#include "SNode.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    template<class T>
+    struct SSyncList
+    {
+        T* head;              //0x00
+        T* cursor;            //0x04
+        CRITICAL_SECTION cs;  //0x08
+        int32_t count;        //0x20
+        SNode memHead;        //0x24
+        // 0x2C
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(SSyncList<void>) == 0x2C);
+}
+
+==========================================================================================
+SSyncMap.h
+==========================================================================================
+#pragma once
+#define WIN32_LEAN_AND_MEAN
+#include <windows.h>
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    // A red-black tree (see std::_Tree_node)
+    template<class K, class V>
+    struct TreeNode
+    {
+        TreeNode<K, V>* left;    //0x00
+        TreeNode<K, V>* parent;  //0x04
+        TreeNode<K, V>* right;   //0x08
+        K key;                   //0x0C
+        V value;                 //0x10, 0x2C (string)
+        char color;              //0x14, 0x30
+        bool isNil;              //0x15, 0x31
+        // PAD(2)
+        // 0x18, 0x32
+    };
+    #pragma pack(pop)
+
+    #pragma pack(push, 1)
+    template<class K, class V>
+    struct SSyncMap
+    {
+        CRITICAL_SECTION cs;   //0x00
+        PAD(24);
+        TreeNode<K, V>* head;  //0x30
+        int32_t count;         //0x34
+        PAD(16);
+        // 0x48
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(SSyncMap<uint32_t, void>) == 0x48);
+}
+
+==========================================================================================
+SSyncQueueBuffer.h
+==========================================================================================
+#pragma once
+#define WIN32_LEAN_AND_MEAN
+#include <windows.h>
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    struct SPacketBufferSend;
+
+    #pragma pack(push, 1)
+    struct SSyncQueueBuffer
+    {
+        SPacketBufferSend* front;  //0x00
+        SPacketBufferSend* back;   //0x04
+        CRITICAL_SECTION cs;       //0x08
+        int32_t count;             //0x20
+        // 0x24
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(SSyncQueueBuffer) == 0x24);
+}
+
+==========================================================================================
+SSyncQueueBufferPriority.h
+==========================================================================================
+#pragma once
+#define WIN32_LEAN_AND_MEAN
+#include <windows.h>
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    struct SQueuePrioritySendNode;
+
+    #pragma pack(push, 1)
+    struct SSyncQueueBufferPriority
+    {
+        SQueuePrioritySendNode* front;  //0x00
+        SQueuePrioritySendNode* back;   //0x04
+        int32_t totalLength;            //0x08
+        CRITICAL_SECTION cs;            //0x0C
+        int32_t count;                  //0x24
+        // 0x28
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(SSyncQueueBufferPriority) == 0x28);
+}
+
+==========================================================================================
+SSyncQueueBufferSend.h
+==========================================================================================
+#pragma once
+#define WIN32_LEAN_AND_MEAN
+#include <windows.h>
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    struct SQueueSendNode;
+
+    #pragma pack(push, 1)
+    struct SSyncQueueBufferSend
+    {
+        SQueueSendNode* front;  //0x00
+        SQueueSendNode* back;   //0x04
+        int32_t totalLength;    //0x08
+        CRITICAL_SECTION cs;    //0x0C
+        int32_t count;          //0x24
+        // 0x28
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(SSyncQueueBufferSend) == 0x28);
+}
+
+==========================================================================================
+SVector.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct SVector
+    {
+        float x;
+        float y;
+        float z;
+
+        static double EuclideanDistance(SVector* u, SVector* v);
+        static double Length(SVector* v);
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(SVector) == 0xC);
+}
+
+==========================================================================================
+ShopItem.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct ShopItem
+    {
+        uint8_t type;
+        uint8_t typeId;
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(ShopItem) == 0x2);
+}
+
+==========================================================================================
+SkillInfo.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include <shaiya/include/common/Attribute.h>
+#include <shaiya/include/common/Country.h>
+#include <shaiya/include/common/Grow.h>
+
+namespace shaiya
+{
+    enum struct SkillAbilityType : uint8_t
+    {
+        MaxHealth = 1,
+        MaxMana,
+        MaxStamina,
+        AbilityStrength,
+        AbilityReaction,
+        AbilityIntelligence,
+        AbilityWisdom,
+        AbilityDexterity,
+        AbilityLuck,
+        AddHpRecovery,
+        AddSpRecovery,
+        AddMpRecovery,
+        DecreaseSpCostPercentage,
+        DecreaseMpCostPercentage,
+        AbilityAttackRange,
+        AbilityAttackSpeed,
+        AbilityMoveSpeed,
+        AbilityCriticalHitRate,
+        DecreaseSkillResetTime,
+        AbilityHitRate,
+        AbilityRangedHitRate,
+        AbilityMagicHitRate,
+        AbilityAttackPower,
+        AbilityRangedAttackPower,
+        AbilityMagicPower,
+        AbilityAddDefense,
+        AbilityAddRangedDefense,
+        AbilityAddMagicDefense,
+        AbilityEvasionRate,
+        AbilityRangedEvasionRate,
+        AbilityMagicEvasionRate,
+        AttackBlinded,
+        RangedAttackBlinded,
+        Silenced,
+        MultiplyExp,
+        EternalEndurance,
+        PreventItemDrop,
+        PreventExpLoss,
+        WarehouseRecall,
+        WhiteTigerCharm,
+        BlueDragonCharm,
+        RedPhoenixCharm,
+        DoubleWarehouse,
+        IncreaseGoldDrop,
+        PreventEquipmentDrop,
+        ContinuousResurrection,
+        BattlefieldRune,
+        AbilityAbsorption,
+        GoddessCurse,
+        EnableEnterDungeon,
+        DisableEnterDungeon,
+        VitalityStrTraining,
+        VitalityRecTraining,
+        VitalityIntTraining,
+        VitalityWisTraining,
+        VitalityDexTraining,
+        VitalityLucTraining,
+        SubHpPercentage = 70,
+        SubSpPercentage,
+        SubMpPercentage,
+        AbilityAddDefensePercentage,
+        AbilityAddRangedDefensePercentage,
+        AbilityAddMagicResistancePercentage = 78,
+        MultiplyQuestExp = 87,
+        NpcSummon = 200
+    };
+
+    enum struct SkillStatusType : uint8_t
+    {
+        None,
+        Sleep,
+        Unconscious,
+        Silence,
+        Darkness,
+        Pause,
+        Slow,
+        Dying,
+        Death,
+        Poison,
+        Illness,
+        Delusion,
+        Doom,
+        Fear,
+        Dull,
+        Misfortune
+    };
+
+    enum struct SkillTargetType : uint8_t
+    {
+        None,
+        Trap,
+        Caster,
+        Target,
+        AlliesNearCaster,
+        Allies,
+        EnemiesNearCaster,
+        EnemiesNearTarget
+    };
+
+    #pragma pack(push, 1)
+    struct TypeValue
+    {
+        SkillAbilityType type;
+        PAD(1);
+        uint16_t value;
+    };
+    #pragma pack(pop)
+
+    #pragma pack(push, 1)
+    struct SkillInfo
+    {
+        uint16_t skillId;            //0x00
+        uint8_t skillLv;             //0x02
+        String<32> skillName;        //0x03
+        PAD(1);
+        uint16_t level;              //0x24
+        Faction country;             //0x26
+        bool fighter;                //0x27
+        bool defender;               //0x28
+        bool ranger;                 //0x29
+        bool archer;                 //0x2A
+        bool mage;                   //0x2B
+        bool priest;                 //0x2C
+        Grow grow;                   //0x2D
+        uint8_t skillPoints;         //0x2E
+        uint8_t typeShow;            //0x2F
+        uint8_t typeAttack;          //0x30
+        uint8_t typeEffect;          //0x31
+        uint16_t typeDetail;         //0x32
+        bool needOneHandedSword;     //0x34
+        bool needTwoHandedSword;     //0x35
+        bool needOneHandedAxe;       //0x36
+        bool needTwoHandedAxe;       //0x37
+        bool needDualWeapon;         //0x38
+        bool needSpear;              //0x39
+        bool needOneHandedBlunt;     //0x3A
+        bool needTwoHandedBlunt;     //0x3B
+        bool needReverseDagger;      //0x3C
+        bool needDagger;             //0x3D
+        bool needJavelin;            //0x3E
+        bool needStaff;              //0x3F
+        bool needBow;                //0x40
+        bool needCrossbow;           //0x41
+        bool needKnuckles;           //0x42
+        bool needShield;             //0x43
+        uint16_t needSP;             //0x44
+        uint16_t needMP;             //0x46
+        uint16_t readyTime;          //0x48
+        uint16_t resetTime;          //0x4A
+        uint8_t attackRange;         //0x4C
+        SkillStatusType statusType;  //0x4D
+        Attribute attribute;         //0x4E
+        PAD(1);
+        bool disable;                //0x50
+        PAD(1);
+        uint16_t prevSkillId;        //0x52
+        uint8_t successType;         //0x54
+        uint8_t successValue;        //0x55
+        SkillTargetType targetType;  //0x56
+        uint8_t applyRange;          //0x57
+        uint8_t multiAttack;         //0x58
+        PAD(3);
+        uint32_t keepTime;           //0x5C
+        uint8_t weapon1;             //0x60
+        uint8_t weapon2;             //0x61
+        uint8_t weaponValue;         //0x62
+        uint8_t bag;                 //0x63
+        uint16_t aggro;              //0x64
+        uint16_t damageType;         //0x66
+        uint16_t damageHP;           //0x68
+        uint16_t damageSP;           //0x6A
+        uint16_t damageMP;           //0x6C
+        uint8_t timeDamageType;      //0x6E
+        PAD(1);
+        uint16_t timeDamageHP;       //0x70
+        uint16_t timeDamageSP;       //0x72
+        uint16_t timeDamageMP;       //0x74
+        uint16_t damageAddHP;        //0x76
+        uint16_t damageAddSP;        //0x78
+        uint16_t damageAddMP;        //0x7A
+        // 0x7C
+        Array<TypeValue, 3> abilities;
+        uint16_t healHP;             //0x88
+        uint16_t healSP;             //0x8A
+        uint16_t healMP;             //0x8C
+        uint16_t timeHealHP;         //0x8E
+        uint16_t timeHealSP;         //0x90
+        uint16_t timeHealMP;         //0x92
+        uint8_t defenseType;         //0x94
+        uint8_t defenseValue;        //0x95 
+        uint8_t limitHP;             //0x96
+        uint8_t fixRange;            //0x97
+        uint16_t changeType;         //0x98
+        uint16_t changeLevel;        //0x9A
+        bool32_t itemLink;           //0x9C
+        PAD(4);
+        // 0xA4
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(SkillInfo) == 0xA4);
+}
+
+==========================================================================================
+StackStateMachine.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    template<class T, int = -1>
+    struct StackStateMachine
+    {
+        PAD(68);
+        // 0x44
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(StackStateMachine<void, -1>) == 0x44);
+}
+
+==========================================================================================
+Static.h
+==========================================================================================
+#pragma once
+#define WIN32_LEAN_AND_MEAN
+#include <windows.h>
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    struct Static
+    {
+        static void ConvTime(time32_t time/*eax*/, SYSTEMTIME* output/*ecx*/);
+        static time32_t ConvTime(SYSTEMTIME* time/*ecx*/);
+        static time32_t GetSystemTime();
+    };
+}
+
+==========================================================================================
+StoredPointItemInfo.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "BillingItemInfo.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct StoredPointItemInfo : BillingItemInfo
+    {
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(StoredPointItemInfo) == 0x3);
+}
+
+==========================================================================================
+Synergy.h
+==========================================================================================
+#pragma once
+#include <array>
+#include <cstdint>
+#include <map>
+#include <set>
+#include <vector>
+
+namespace shaiya
+{
+    using CharId = uint32_t;
+
+    struct CUser;
+
+    struct ItemSetSynergy
+    {
+        std::array<int32_t, 15> effects;
+    };
+
+    struct ItemSet
+    {
+        int32_t id; // ItemInfo.Drop
+        std::array<ItemSetSynergy, 13> synergies;
+    };
+
+    struct Synergy
+    {
+        static void subSynergies(CUser* user, const std::vector<ItemSetSynergy>& synergies);
+        static void addSynergies(CUser* user, const std::vector<ItemSetSynergy>& synergies);
+        static void getSynergies(CUser* user, std::vector<ItemSetSynergy>& synergies);
+    };
+
+    inline std::vector<ItemSet> g_itemSets{};
+    inline std::map<CharId, std::vector<ItemSetSynergy>> g_itemSetSynergies{};
+}
+
+==========================================================================================
+Target.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include "TargetType.h"
+
+namespace shaiya
+{
+    #pragma pack(push, 1)
+    struct Target
+    {
+        TargetType type;
+        uint32_t objectId;
+        // 0x8
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(Target) == 0x8);
+}
+
+==========================================================================================
+TargetType.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+
+namespace shaiya
+{
+    enum struct TargetType : int32_t
+    {
+        None,
+        User,
+        Mob
+    };
+}
+
+==========================================================================================
+TownMoveScroll.h
+==========================================================================================
+#pragma once
+#include <cstdint>
+#include <map>
+
+namespace shaiya
+{
+    inline std::map<int32_t/*MapID*/, bool> g_townMoveData{};
+}
+
+==========================================================================================
+UserHelper.h
+==========================================================================================
+#pragma once
+#include "MoveType.h"
+
+namespace shaiya
+{
+    struct ChaoticSquareRecipe;
+    struct CUser;
+    struct ItemInfo;
+    struct SVector;
+
+    struct UserHelper
+    {
+        /// <summary>
+        ///  CUser::IsBag (EP4)
+        /// </summary>
+        static bool IsBag(CUser* user, int bag, int slot);
+        static bool ItemCreate(CUser* user, ItemInfo* itemInfo, int count, int& outBag, int& outSlot);
+        static bool ItemRemove(CUser* user, int bag, int slot, int count);
+        static bool SetMovePosition(CUser* user, MoveType moveType, unsigned delay, int mapId, float x, float y, float z);
+        static bool RecipeRemove(CUser* user, const ChaoticSquareRecipe& recipe);
+    };
+}
+
+==========================================================================================
+UserInfo.h
+==========================================================================================
+#pragma once
+#include <shaiya/include/common.h>
+#include <shaiya/include/common/Country.h>
+#include <shaiya/include/common/Family.h>
+#include <shaiya/include/common/Grow.h>
+#include <shaiya/include/common/Job.h>
+#include <shaiya/include/common/Sex.h>
+#include "BillingItemInfo.h"
+#include "Quick.h"
+#include "SSyncList.h"
+
+namespace shaiya
+{
+    struct CItem;
+    struct CQuest;
+    struct CSkill;
+
+    using Inventory = Array<Array<CItem*, 24>, 6>;
+    using Warehouse = Array<CItem*, 240>;
+    using Bank = Array<BillingItemInfo, 240>;
+
+    template<size_t N>
+    using ItemQuality = std::array<uint16_t, N>;
+
+    template<size_t N>
+    using ItemQualityLv = std::array<uint8_t, N>;
+
+    #pragma pack(push, 1)
+    struct UserInfo
+    {
+        uint32_t charId;                    //0x128
+        uint8_t slot;                       //0x12C
+        Country country;                    //0x12D
+        Family family;                      //0x12E
+        Grow grow;                          //0x12F
+        Grow maxGrow;                       //0x130
+        uint8_t hair;                       //0x131
+        uint8_t face;                       //0x132
+        uint8_t size;                       //0x133
+        Job job;                            //0x134
+        Sex sex;                            //0x135
+        uint16_t level;                     //0x136
+        uint16_t statusPoints;              //0x138
+        uint16_t skillPoints;               //0x13A
+        uint32_t exp;                       //0x13C
+        uint32_t money;                     //0x140
+        uint32_t bankMoney;                 //0x144
+        uint32_t kills;                     //0x148
+        uint32_t deaths;                    //0x14C
+        uint32_t wins;                      //0x150
+        uint32_t losses;                    //0x154
+        uint32_t killLv;                    //0x158
+        uint32_t deathLv;                   //0x15C
+        uint16_t mapId;                     //0x160
+        uint16_t direction;                 //0x162
+        uint16_t honor;                     //0x164
+        int16_t vg;                         //0x166
+        uint8_t cg;                         //0x168
+        uint8_t og;                         //0x169
+        uint8_t ig;                         //0x16A
+        PAD(1);
+        uint16_t strength;                  //0x16C
+        uint16_t dexterity;                 //0x16E
+        uint16_t intelligence;              //0x170
+        uint16_t wisdom;                    //0x172
+        uint16_t reaction;                  //0x174
+        uint16_t luck;                      //0x176
+        int32_t maxHealth;                  //0x178
+        int32_t maxMana;                    //0x17C
+        int32_t maxStamina;                 //0x180
+        String<21> charName;                //0x184
+        ItemQualityLv<13> itemQualityLv;    //0x199
+        ItemQuality<13> itemQuality;        //0x1A6
+        Inventory inventory;                //0x1C0
+        Warehouse warehouse;                //0x400
+        Bank bank;                          //0x7C0
+        SSyncList<CSkill> applySkills;      //0xA90
+        int32_t skillCount;                 //0xABC
+        Array<CSkill*, 256> skills;         //0xAC0
+        int32_t quickSlotCount;             //0xEC0
+        Array<Quick, 128> quickSlots;       //0xEC4
+        SSyncList<CQuest> completedQuests;  //0x11C4
+        SSyncList<CQuest> quests;           //0x11F0
+        // 0x121C
+    };
+    #pragma pack(pop)
+
+    static_assert(sizeof(UserInfo) == 0x10F4);
+}

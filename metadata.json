@@ -1,0 +1,6 @@
+{
+  "name": "Shaiya JeClan Mobile",
+  "description": "Adaptación móvil táctil del cliente MMO Shaiya Episode 6 con interfaz original, chat, barras de habilidades, ventanas desplegables en barra inferior y mundo 3D de Bosque Ráfaga.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

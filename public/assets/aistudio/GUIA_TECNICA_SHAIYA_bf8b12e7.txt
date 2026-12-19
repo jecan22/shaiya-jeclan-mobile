@@ -1,0 +1,286 @@
+================================================================================
+SHAIYA JECLAN MOBILE - GUIA TECNICA COMPLETA (MENUS, OFFSETS, FUNCIONES Y RED)
+================================================================================
+
+1. RESUMEN DEL PROYECTO Y ESTADO ACTUAL
+--------------------------------------------------------------------------------
+Este proyecto implementa el cliente web / PWA / Android 10+ (Capacitor) de
+Shaiya JeClan Mobile usando los recursos reales (.bin, .ogg, .txt) ubicados en:
+  /public/shaiya/
+
+CONEXION AL SERVIDOR REAL (IP 100.100.143.4):
+  - Servidor por defecto configurado en `.env.example` y `src/net/shaiyaConfig.ts`:
+      Host: 100.100.143.4 | Puerto Login: 30800 | Puerto Game: 30810
+  - En Android APK (Capacitor), `ShaiyaTcpPlugin.java` abre sockets TCP directos
+    hacia `100.100.143.4:30800/30810`.
+  - En Navegador/PWA, `server.ts` levanta un puente WebSocket <-> TCP
+    (`/api/shaiya-ws` y `/api/shaiya-probe`) para comunicar las tramas binarias.
+  - Si `100.100.143.4` no es alcanzable desde la red actual (por ejemplo fuera
+    de Tailscale/LAN), el login muestra el error real de red y ofrece entrar
+    en Modo Local opcional para probar mundo 3D y UI.
+
+
+2. FLUJO DE PANTALLAS DE INICIO (StartupScreens.tsx + App.tsx)
+--------------------------------------------------------------------------------
+Archivos principales:
+  - src/components/StartupScreens.tsx
+  - src/App.tsx
+  - src/types/shaiya.ts
+
+Estados de pantalla (`StartupStage` en src/types/shaiya.ts):
+  'login' -> 'faction' (si no eligio pais) -> 'character' -> 'world'
+
+Persistencia local (`ACCOUNT_STORAGE_KEY = 'shaiya_jeclan_account_v1'`):
+  - loadStoredAccount() en src/App.tsx (linea 60):
+    Lee usuario, faccion elegida ('luz' | 'furia' | null), lista de personajes
+    y selectedCharacterId; ademas sincroniza `prefix`, `raceLabel`, `weaponUrl`,
+    `weaponClass`, `shieldUrl` y `armorTier` contra `RACE_CLASS_OPTIONS` para
+    evitar datos antiguos inconsistentes.
+
+A) Pantalla 1: LOGIN (usuario y contrasena)
+   - Componente: StartupScreens (stage === 'login')
+   - Campos: Usuario, Contrasena, Recordar cuenta.
+   - Musica de fondo: `bgm_login001.ogg` (`sfx.startMenuMusic('bgm_login001')`).
+   - Funcion: `onLoginSubmit(username, password, remember)` en App.tsx.
+     Si `chosenFaction` ya existe va directo a `'character'`, si no a `'faction'`.
+
+B) Pantalla 2: SELECCIONAR PAIS / FACCION
+   - Componente: StartupScreens (stage === 'faction')
+   - Opciones:
+     * 'luz'   -> Alianza de la Luz (Humanos y Elfos)
+     * 'furia' -> Union de la Furia (Vail y Deatheater)
+   - Funcion: `onSelectFaction(faction)` en App.tsx.
+     Filtra personajes de esa faccion y cambia `stage` a `'character'`.
+
+C) Pantalla 3: SELECCION Y CREACION DE PERSONAJES + PEDESTAL 3D
+   - Pedestal 3D interactivo: `CharacterPedestalPreview` (Three.js + WebGL2).
+     Carga en tiempo real el modelo base (`character_<prefix>.bin`), 4 piezas
+     de armadura (`upper`, `lower`, `hand`, `foot`), arma y escudo/arma secundaria,
+     ejecutando animaciones `IDLE` e `IDL1` con rotacion tactil.
+   - Musica de fondo: `bgm_select01.ogg`.
+   - Funciones conectadas:
+     * `onSelectCharacter(charId)`     -> selecciona ranura activa.
+     * `onCreateCharacter(name, opt)`  -> crea nuevo `SavedCharacter` (hasta 5).
+     * `onDeleteCharacter(charId)`     -> borra ranura tras confirmacion.
+     * `onChangeFactionRequest()`      -> vuelve a pantalla `'faction'`.
+     * `onBackToLogin()`               -> vuelve a pantalla `'login'`.
+     * `onEnterWorld()`                -> llama `applyCharacterToPlayer()`,
+       inicia musica de mundo (`bgm_map1.ogg`) y cambia `stage` a `'world'`.
+
+
+3. MENU DEL JUEGO, VENTANAS MINIMIZABLES, CHAT Y CONTROLES (HUD + GameWindows)
+--------------------------------------------------------------------------------
+Archivos principales:
+  - src/App.tsx
+  - src/components/HudComponents.tsx
+  - src/components/GameWindows.tsx
+  - src/components/VirtualJoystick.tsx
+  - src/game/ShaiyaWorldCanvas.tsx
+
+A) Ventanas minimizables en barra inferior (`WindowId` y `WindowStateMap`):
+   IDs: 'mall' | 'status' | 'inventory' | 'skill' | 'quest' | 'guild' | 'options'
+   Estados: 'open' | 'minimized' | 'closed'
+   Funciones en App.tsx:
+     - `toggleWindow(id)` / `minimizeWindow(id)` / `closeWindow(id)` / `focusWindow(id)`
+     - `zOrder` controla el orden visual al frente de ventanas flotantes.
+     - Barra inferior (`BottomDockBar`) permite restaurar/minimizar cada ventana
+       como en el cliente clasico de Shaiya, y colapsar la barra de acceso rapido.
+
+B) Chat multi-pestana (`ChatChannel`):
+   Canales: 'todo' | 'normal' | 'grupo' | 'gremio' | 'sistema'
+   - Funcion `appendChat(channel, text, color, sender)` y caja de envio en HUD.
+   - Soporta comandos/mensajes y muestra notificaciones de combate, loot,
+     misiones, portales y sistema.
+
+C) Ventanas y sistemas del juego:
+   - Status [T]: Asignacion de puntos STR/REC/INT/WIS/DEX/LUC (`handleAllocateStat`),
+     calculo de HP/MP/SP/ATK/Magic/DEF/Resist.
+   - Skills [K]: Kits por clase (`getClassSkillKit` en src/types/shaiya.ts),
+     subida de nivel de skill (`handleUpgradeSkill`), asignacion a hotbar 1-6.
+   - Inventario [I]: Pociones HP/MP (Z/X), cambio de arma, escudo y sets de
+     armadura Nv.1 / Nv.10 / Nv.20 y yelmo (`equipGearItem`).
+   - Item Mall: Catalogo por pestanas + vista previa 3D (`handleBuyMallItem`).
+   - Misiones / NPCs / Portales: `WORLD_NPCS`, `INITIAL_QUESTS`, `WORLD_PORTALS`
+     en `src/shaiya/npcPortalData.ts` y tienda NPC (`handleBuyNpcItem`).
+   - Opciones: Mute audio, sensibilidad de camara, controles tactiles, gestor de
+     gestos/emotes (`sentar`, `saludo`, `suplicar`, `triunfo`, `provocar`) y
+     boton de instalacion PWA (`PWAInstallButton`).
+
+
+4. FORMATOS BINARIOS (.bin), OFFSETS Y ESTRUCTURAS DE DATOS
+--------------------------------------------------------------------------------
+Todos los archivos binarios usan orden Little-Endian (`BinaryReader` en
+`src/shaiya/binUtils.ts`).
+
+A) TEXTURAS EMPAQUETADAS 16-BIT (`readShaiya16Texture` en src/shaiya/binUtils.ts)
+   Cabecera: 6 bytes
+     Offset +0x00 (1 byte uint8) : fmt (1 = RGBA4444, 0 = RGB565, 255 = sin textura)
+     Offset +0x01 (1 byte uint8) : reservado / padding
+     Offset +0x02 (2 bytes uint16): width (ancho en px)
+     Offset +0x04 (2 bytes uint16): height (alto en px)
+     Offset +0x06 (w*h*2 bytes)  : pixeles 16-bit LE
+       - fmt=1 RGBA4444: R=(v>>12)&0xF, G=(v>>8)&0xF, B=(v>>4)&0xF, A=v&0xF
+       - fmt=0 RGB565  : R=(v>>11)&0x1F, G=(v>>5)&0x3F, B=v&0x1F
+   Regla critica de canal Alfa (cutout):
+     - En `character_*.bin` (partes 0 cara y 2..5 cuerpo), `armor_*.bin`,
+       `item_*.bin` y `npc_*.bin`, el canal Alfa de RGBA4444 almacena mascara de
+       brillo especular/metalico, NO transparencia. Por ello `allowCutout = false`.
+     - Solo el cabello (`character_*.bin` textura indice 1) y el follaje de
+       arboles en `objects2_1.bin` usan `allowCutout = true` con sangrado RGB a
+       vecinos transparentes para evitar bordes negros.
+
+B) MODELOS DE PERSONAJE (`character_<prefix>.bin`, magic `'CHR1'` en chrLoader.ts)
+   - +0x00 (4 bytes): magic "CHR1"
+   - +0x04 (int32)  : `boneCount` (<= 72 huesos)
+   - Por cada hueso (68 bytes/hueso):
+       * int32 parentIndex (4 bytes)
+       * mat4x4 float32 bindPose column-major (64 bytes, tBind en indices 12..14)
+   - int32 `nClips` (ANIM_FPS = 30 fps)
+     Por cada clip:
+       * char[4] name ('IDLE','WALK','RUN_','SIT_','EM01','RDY_','ATK1','NRDY','NAT1','BRDY','BAT1','MRDY','MAT1','SWIM', etc.)
+       * int32 frameIni, int32 frameFin
+       * Por cada hueso:
+           - int32 nr rotKeyframes -> nr * (int32 frame + 4*float32 quat XYZW = 20 bytes)
+           - int32 nt transKeyframes -> nt * (int32 frame + 3*float32 vec3 XYZ = 16 bytes)
+   - int32 `nParts` (partes: 0=cara, 1=pelo, 2=torso, 3=piernas, 4=manos, 5=botas)
+     Por cada parte (`parseSkinnedPart`):
+       * int32 partBoneCount + float32[partBoneCount*16] `invBind` (64 bytes/hueso)
+       * int32 texIdx + int32 nv
+       * Por cada vertice (48 bytes/vertice):
+           +0x00 (12B): float32[3] position (X, Y, Z)
+           +0x0C (12B): float32[3] normal
+           +0x18 (12B): float32[3] boneWeights
+           +0x24 (3B+1B): uint8[3] boneIndices + 1 byte padding
+           +0x28 (8B): float32[2] uv
+       * int32 ni + uint16[ni] indices
+   - int32 `nTextures` -> secuencia de `readShaiya16Texture(...)`
+   - Nota de ejes y manos:
+       El personaje mira hacia `-Z` (nariz y pies en `-Z`), `+Y` es arriba.
+       Por convencion de huesos del cliente original:
+         * `leftHand`  (pesos de parte 4 con `x < 0`) es la mano principal que
+           ejecuta ataques de espada/báculo/lanza/maza/daga (`ATK1`).
+         * `rightHand` (pesos de parte 4 con `x > 0`) sostiene escudo y arco (`BRDY`).
+
+C) PIEZAS DE ARMADURA (`armor_<prefix>_<slot>_<tier>.bin`, magic `'ARM1'`)
+   - +0x00 (4 bytes): magic "ARM1"
+   - +0x04 (int32)  : partCount
+   - `parseSkinnedPart` + int32 nt + textura propia (`allowCutout = false`).
+   - Slots de armadura: 2=upper, 3=lower, 4=hand, 5=foot, 6=helmet.
+   - Respaldo automatico en `loadArmorPiece`: si falta `_20.bin`, intenta `_10.bin`
+     y luego `_1.bin` (necesario para `elwr`, que solo posee tiers 1 y 10).
+
+D) ARMAS Y ESCUDOS (`item_<cls>_*.bin`, magic `'WPN1'`)
+   - +0x00 (4 bytes): magic "WPN1"
+   - +0x04 (int32)  : nv
+   - Por cada vertice (20 bytes/vertice):
+       +0x00 (12B): float32[3] position
+       +0x0C (3B+1B): int8[3] normal (/127) + 1 byte padding
+       +0x10 (4B): uint16[2] float16 UV (`float16ToFloat32`)
+   - int32 ni + uint16[ni] indices
+   - Textura 16-bit (`readShaiya16Texture`, `allowCutout = false`)
+   - Ejes locales reales de las mallas `item_*.bin`:
+       * Todas las armas de mano (`01`,`02`,`05`,`06`,`07`,`09`,`12`) tienen su
+         agarre exacto en `(0, 0, 0)` y la punta/cabeza en `+Y`.
+       * Arco (`13`): agarre en `(0,0,0)`, palas verticales en `Y=[-0.63,+0.61]`,
+         curva de puntas hacia la cuerda en `+Z=[+0.01,+0.37]`.
+       * Escudo (`19`): cara en plano `X-Z` (`X=[0,+0.52]`), grosor/cara frontal en `+Y`.
+
+E) TERRENO, OBJETOS Y EFECTOS (`terrain_1.bin`, `objects2_1.bin`, `fx_1.bin`)
+   - `terrainLoader.ts`: carga mapa de alturas y texturas de `terrain_1.bin` /
+     `terrain_tex_1.bin`; `WATER_Y = 0.0` define el nivel del agua y natacion.
+   - `objectLoader.ts`: edificios, arboles y portales (`objects2_1.bin`).
+   - `effectLoader.ts`: particulas en tiempo real y ondas de agua (`fx_1.bin`).
+   - Tablas de texto: `mob_table.txt`, `mob_spawns.txt`, `mob_sound_map.txt`,
+     `npc_table.txt` (cargadas en `spawnLoader.ts` y `sfx.ts`).
+
+
+5. MAPEO CORREGIDO DE CLASES, RAZAS, ARMADURAS Y ARMAS
+--------------------------------------------------------------------------------
+Definido en `RACE_CLASS_OPTIONS` (`src/types/shaiya.ts`):
+
+ALIANZA DE LA LUZ ('luz'):
+  1. Luchador  (Humano)  -> prefix='humf', armadura Nv.20, arma='02' (item_02_02001)
+  2. Defensor  (Humano)  -> prefix='humf', armadura Nv.10, arma='01' (item_01_01111) + escudo '19' (item_19_19001)
+  3. Ranger    (Elfa)    -> prefix='elwr', armadura Nv.1,  arma='09' dual (item_09_09001 en ambas manos)
+  4. Arquero   (Elfa)    -> prefix='elwr', armadura Nv.10, arma='13' (item_13_13001)
+  5. Mago      (Elfo)    -> prefix='elmm', armadura Nv.20, arma='12' (item_12_12001)
+  6. Curandero (Humano)  -> prefix='humm', armadura Nv.20, arma='12' (item_12_st_h003)
+
+UNION DE LA FURIA ('furia'):
+  7. Guerrero  (Deatheater) -> prefix='demf', armadura Nv.20, arma='06' (item_06_06001)
+  8. Guardian  (Deatheater) -> prefix='demf', armadura Nv.10, arma='07' (item_07_07001) + escudo '19'
+  9. Asesino   (Vail)       -> prefix='viwr', armadura Nv.10, arma='09' (item_09_09001)
+ 10. Cazador   (Deatheater) -> prefix='demr', armadura Nv.20, arma='13' (item_13_13001)
+ 11. Pagano    (Vail)       -> prefix='vimm', armadura Nv.20, arma='12' (item_12_st_h003)
+ 12. Oraculo   (Vail)       -> prefix='viwr', armadura Nv.20, arma='12' (item_12_12001)
+
+Funciones clave de acoplamiento de armas (`src/shaiya/chrLoader.ts`):
+  - `loadChrModel(url)` -> deteccion de muñeca (`rightHand`, `leftHand`):
+      * Detecta el hueso real de la muñeca en la parte 4 (manos) buscando la
+        bifurcacion de 2 hijos (pulgar + dedos, cada uno con 1 falange final)
+        en lugar de usar el codo o la punta de los dedos.
+      * Evalua la animacion `IDLE` en el cuadro 0 para extraer `HandGripInfo`
+        (`thumbSign`, `palmX = 0.72 * fg.x`, `palmZ = 0.42 * ft.z`) directo
+        desde la pose anatómica de la mano en reposo.
+  - `computeWeaponAdj(model, weaponClass, leftBone)`:
+      * Coloca la empuñadura `(0.017, 0, 0.017)` en `(palmX, 0, palmZ)` dentro
+        del puño cerrado extraido de `IDLE`.
+      * Escudo (`19`): `+X_wpn = -X_w` (hacia el codo), `+Y_wpn = -Z_w` (exterior).
+      * Arco (`13`, `14`): palas (`+Y_wpn`) en direccion del pulgar (`thumbSign * Y_w`)
+        y vientre (`-Z_wpn`) hacia los nudillos (`+X_w`).
+      * Baculos (`12`): inclinados hacia arriba (`tilt = -1.05` hacia `-X_w`).
+      * Espadas/hachas/dagas (`01..09`): alineadas al pulgar con inclinacion
+        natural (`tilt = -0.18`) y filo hacia los nudillos (`+X_w`).
+  - `readyClipFor(cls)` / `attackPrefixFor(cls)`:
+      * '05','09','15' -> 'NRDY' / 'NAT'
+      * '13','14'      -> 'BRDY' / 'BAT'
+      * '12'           -> 'MRDY' / 'MAT'
+      * '02','04','06','08','11' -> 'SRDY' / 'SAT'
+      * '01','07',otros -> 'RDY_' / 'ATK'
+
+
+6. ANDROID 10+ (API 29+) Y PWA
+--------------------------------------------------------------------------------
+- `capacitor.config.ts`: appId `com.shaiya.jeclanmobile`, webDir `dist`.
+- `android/variables.gradle`: `minSdkVersion = 29` (Android 10+), `targetSdkVersion = 36`.
+- `android/app/build.gradle`: `aaptOptions { noCompress = ['bin', 'ogg', 'txt'] }`.
+- `android/app/src/main/AndroidManifest.xml`: OpenGL ES 3.0 requerido,
+  aceleracion por hardware, `sensorLandscape`, `WAKE_LOCK`.
+- `android/app/src/main/java/com/shaiya/jeclanmobile/MainActivity.java`:
+  pantalla completa inmersiva (API 29 y API 30+), `FLAG_KEEP_SCREEN_ON`,
+  reproduccion de audio WebView sin bloqueo, `domStorageEnabled`.
+- `vite.config.ts`: `VitePWA` con manifest landscape, iconos en `/public/`,
+  precache de shell y cache `CacheFirst` para `/shaiya/.*\.(bin|ogg|txt)$`.
+- `.github/workflows/android-apk.yml` y `npm run android:apk`: compilan el APK
+  Debug (`android/app/build/outputs/apk/debug/app-debug.apk`).
+
+
+7. CONEXION REAL AL SERVIDOR SHAIYA (100.100.143.4:30800 / 30810)
+--------------------------------------------------------------------------------
+Implementacion activa de red en `server.ts`, `android/.../ShaiyaTcpPlugin.java`
+y `src/net/`:
+
+1. Configuracion (`/.env.example` + `src/net/shaiyaConfig.ts`):
+     VITE_SHAIYA_HOST="100.100.143.4"
+     VITE_SHAIYA_LOGIN_PORT="30800"
+     VITE_SHAIYA_GAME_PORT="30810"
+   Desde la pantalla de Login se puede editar IP/puerto en caliente tocando la
+   etiqueta `100.100.143.4:30800`.
+
+2. Transporte TCP dual (`src/net/shaiyaTransport.ts`):
+   - En APK Android (`Capacitor.isNativePlatform()`): usa `ShaiyaTcpPlugin.java`
+     (Java `Socket` TCP nativo con `setTcpNoDelay(true)`).
+   - En Web/PWA: abre WebSocket binario a `/api/shaiya-ws?host=...&port=...`
+     servido por Express en `server.ts`, que reenvia bytes sin alterar por TCP.
+   - Diagnostico HTTP disponible en `GET /api/shaiya-probe`.
+
+3. Cifrado y Protocolo Shaiya (`src/net/shaiyaCrypto.ts` + `src/net/shaiyaClient.ts`):
+   - `0xA101` Handshake Login: RSA-1024 raw BigInt LE + HMAC-SHA256 -> AES-128-CTR.
+   - `0xA102` Autenticacion (`ps_login` puerto `30800`): UserUID + Identity UUID.
+   - `0xA201` / `0xA202` Lista y seleccion de servidor -> IP/Puerto Game (`30810`).
+   - `0xA301` Handshake Game Server (`ps_game` puerto `30810`).
+   - `0x0109` Pais (`0=luz`, `1=furia`), `0x0101` Ranuras, `0x0102` Crear PJ,
+     `0x0103` Borrar PJ, `0x0104` Entrar al Mundo.
+   - En mundo (`stage === 'world'`): movimiento `0x0501`, ataque/skills
+     `0x0503`/`0x0511`, pociones `0x020A` y chat `0x1101`/`0x1103`/`0x1104`.
+================================================================================

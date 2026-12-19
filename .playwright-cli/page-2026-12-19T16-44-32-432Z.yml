@@ -1,0 +1,27 @@
+- generic [ref=f1e3]:
+  - generic [ref=f1e4]: Cargando Erina (Bosque Ráfaga)...
+  - generic [ref=f1e6]:
+    - generic [ref=f1e7]:
+      - generic [ref=f1e9]:
+        - button "🇪🇸 ES" [ref=f1e13]
+        - button "🇬🇧 EN" [ref=f1e14]
+        - button "🇷🇴 RO" [ref=f1e15]
+      - img [ref=f1e16]:
+        - generic [ref=f1e17]: SHAIYA JECLAN
+        - generic [ref=f1e18]: MOBILE · EPISODE 6
+    - generic [ref=f1e19]:
+      - generic [ref=f1e20]:
+        - generic [ref=f1e21]: Iniciar Sesión
+        - button "Ajustes de IP y puertos" [ref=f1e22]
+      - generic [ref=f1e26]:
+        - generic [ref=f1e27]: Usuario
+        - textbox "Usuario" [ref=f1e28]: morg
+      - generic [ref=f1e29]:
+        - generic [ref=f1e30]: Contraseña
+        - textbox "Contraseña" [ref=f1e31]: "******"
+      - generic [ref=f1e32] [cursor=pointer]:
+        - checkbox "Recordar usuario en este dispositivo" [checked] [ref=f1e33]
+        - generic [ref=f1e34]: Recordar usuario en este dispositivo
+      - button "Conectar al Servidor" [ref=f1e35]
+      - button "Entrar en Modo Local (Sin conexión)" [ref=f1e36]
+    - paragraph [ref=f1e38]: Compatible con Android 10+, controles táctiles móviles y teclado/ratón
